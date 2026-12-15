@@ -1,0 +1,78 @@
+/* Lokale Lernfassung · Navy, Creme und Gold */
+:root{--canvas:#f7f3ea;--text:#1f2d48;--green:#1f3a60;--green-dark:#0a1628;--ink:#0a1628;--gold:#9c7730;--ochre:#765311;--line:#d6ccb4;--border:#b8ad95;--muted:#414f67;--lime:#f1e6cf;--focus:#715015;}
+body,body.home{background:#f7f3ea;color:var(--text);font:1rem/1.65 "Inter Variable",Inter,"Segoe UI",system-ui,sans-serif}
+html{font-size:112.5%}
+nav.wrap,.home nav.wrap{background:var(--ink);box-shadow:0 0 0 100vmax var(--ink);clip-path:inset(0 -100vmax);color:white;padding-block:22px;border:none;margin-bottom:32px}
+.home nav.wrap{margin-bottom:0}
+nav .logo,nav .navlinks a,.home nav .navlinks a{color:white;background:transparent}
+nav .logo svg{background:#f7f3ea;border-radius:50%;padding:5px;width:43px;height:43px}
+.logo svg path:first-child{fill:#1f3a60}.logo svg path:last-child{stroke:#92691e}
+nav .edition{background:none;color:#f5d592;padding:0;letter-spacing:.07em;font-size:16px}
+nav .navlinks a{font-size:18px;font-weight:550}
+nav .navlinks a:hover,nav .navlinks a[aria-current],.home nav .navlinks a:hover{color:#ffe0a2;border-bottom-color:#ebc77f;text-decoration:underline;text-decoration-color:#ebc77f;text-underline-offset:7px}
+nav .btn,.home nav .btn{font-size:18px;background:#f1e6cf;color:#0a1628;border:1px solid #f1e6cf;border-radius:8px}
+nav .btn:hover,.home nav .btn:hover{color:#0a1628;background:white}
+h1,h2,h3,.home .weg h2,.home .mehr h2{color:#0a1628;letter-spacing:-.03em;line-height:1.16;hyphens:none}
+a,.home .hilfe,.home .weg,.columns a,.box a:not(.btn),.lesen a,.block-entry a{color:#18355a;text-decoration-color:#996f25;text-decoration-thickness:2px}
+.home .aufmacher{padding-block:clamp(42px,5vw,76px)}
+.home .kicker,.home h1 em,.home .weg small,.home .weg:hover h2,.tag,.tile b,.tile small,.home .alpha{color:#765311}
+.home .kicker:before,.tag:before{background:#9c7730}
+.home .stern{animation:none}
+.home .by,.home .weg p,.fine,small,.muted,.sources{color:#414f67}
+.home .by strong{color:#1f2d48}
+.home .weg+.weg,.home .wege,.home .mehr a,footer.wrap,.columns a{border-color:#d6ccb4}
+.home .search,.search,.box .search{box-shadow:0 8px 26px #0a162810;border:1px solid #b8ad95;border-radius:12px}
+.search input,.search input::placeholder,.home .search input::placeholder,.hero .search input::placeholder{color:#34445f}
+.home .search button,.search .lime,.btn,button,.player button:not(.secondary){background:#1f3a60;border-color:#1f3a60;color:white;border-radius:8px}
+.home .search button:hover,.search .lime:hover:not(:disabled),button:hover:not(:disabled),.btn:hover,.player button:not(.secondary):hover:not(:disabled){background:#0a1628;color:#fff}
+button.secondary,button.secondary:hover:not(:disabled),.chip,.chip:hover{background:#fff;color:#152d50;border:1px solid #536682}
+button.secondary:hover:not(:disabled),.chip:hover{background:#e8ecf5}
+button:disabled,.player button:disabled:not(.secondary){background:#e9e9ea;color:#535963;border:1px solid #c5c6cb}
+.home .probe,.banner,.sage,.dashboard,.willkommen,.willkommen:hover{background:#ede6d2;color:#1f2d48}
+.home .probe{border-left:6px solid var(--gold);border-radius:10px}
+.hero,.hero.mini{background:#0a1628;border-radius:14px;border-bottom:4px solid var(--gold)}
+.hero h1,.hero p{color:#fff}.hero .tag{color:#ffdc95}.hero .art{opacity:1}
+.hero .tag:before{background:currentColor}
+.tile,.grid .tile:nth-child(n),.box,.paper,.panel,.entry{border:1px solid #d6ccb4;background:white;border-radius:12px}
+.grid .tile:nth-child(n){border-top:4px solid #9c7730}
+.icon{color:#1f3a60;background:#f7f3ea;border-color:#d6ccb4}
+.tile:hover,.entry:hover{border-color:#9c7730;box-shadow:0 10px 24px #17243b12}
+.entry,.entry:hover{color:#1f2d48}.entry h3{color:#142f53}.entry p,.block-entry p,.paper p{max-width:68ch}
+.box.sage,.dashboard.panel{background:#fff}.box.sand,.example,.prompt,.controls>summary,.controls[open]>summary{background:#f1e6cf;color:#1f2d48}
+.example,.prompt,.spielend{border-color:#9c7730}.example{border-radius:4px}
+.home .hilfe,.home .kicker,.home .by,.home .weg p,.home .search input,.home .search button,.home .search input::placeholder,small,.fine,.tag,.sources,.tile b,.tile small,.player button,.player p,.player label,.player summary,.player select,.small,.muted.small,.lesen button,.dashboard .muted,.crumb,.home .alpha,.chip,.willkommen span,.navlinks a,.search input,.search button,.search select,.hero .search input::placeholder{font-size:1rem}
+.actions button,.lesen a,.player label,summary,.az a{min-height:44px}
+input[type=radio],input[type=checkbox],#mitbeispiel{accent-color:#1f3a60;width:21px;height:21px}
+select,input[type=text]{border-color:#6b7485}
+details:not(.alpha){padding:12px 16px;background:#f1e6cf;border-radius:9px;color:#0a1628}
+details>summary{padding:7px 0;line-height:1.5}
+details:not(.alpha)>summary:after{content:" (Hier klicken zum Aufklappen)";font-weight:400}
+details[open]:not(.alpha)>summary:after{content:" (Hier klicken zum Zuklappen)"}
+.player{border:1px solid #c9bd9e;padding:18px}
+details .player{margin:10px 0}
+#stimme .actions{align-items:center}
+.kurs main.shell{max-width:47rem}
+.kurs .mini{padding:28px 32px}.kurs .mini h1{font-size:clamp(36px,4vw,47px)}
+.kurs .mini article{width:78%}
+.kurs .panel{padding:clamp(18px,3vw,34px)}
+#workspace .block-entry{padding:30px 0;border-bottom:1px solid #c6bda8}
+.block-entry>p.muted:not(.alias){color:#1f2d48;padding-left:17px;border-left:4px solid #9c7730;margin:20px 0}
+.block-entry>p.muted:not(.alias):before{content:"💡 Beispiel  ";font-weight:700}
+.block-entry details{margin:16px 0}
+#workspace .block-entry h3{font-size:1.55rem}
+#workspace .block-entry h3:before{content:"🧠 ";font-size:1.12rem}
+.legend{margin:18px 0}.legend p{margin:6px 0}nav a:focus-visible{outline:3px solid #c29232!important;box-shadow:0 0 0 5px white}
+.home .probe{row-gap:24px}
+@media(max-width:1190px){nav.wrap .navlinks{order:3;justify-content:center;width:100%}}
+@media(max-width:760px){.hero .art{display:none}.hero.mini article,.kurs .mini article{width:100%}.home nav.wrap,nav.wrap{padding:14px 0}nav.wrap .navlinks a{font-size:1rem;background:#182a47;color:#fff;padding:9px 3px;border-radius:6px;line-height:1.35;display:flex;justify-content:center;align-items:center}nav .logo{font-size:23px}nav .logo svg{width:32px;height:32px}nav.wrap .navlinks{gap:7px}nav.wrap .btn{font-size:1rem;padding:8px 10px}.home .aufmacher{padding-block:32px}.home .buch{top:85px;width:24%}.kurs .panel,.paper{padding:16px}.kurs .mini{padding:22px}.controls{padding:10px}.actions button{flex-grow:1}.paper .tag{font-size:1rem}.home .kicker{max-width:73%}.home .probe{display:block}.home .probe h2{margin-bottom:18px}}
+@media(max-width:520px){.home .buch{display:none}.home .kicker{max-width:none}.home .search input,.search input{flex-basis:100%}.home .search button,.search button{width:100%}.home .search svg,.search svg{display:none}.home .search input::placeholder{font-size:1rem}.home .probe{padding:18px}.navlinks a{min-width:0}}
+@media(max-width:415px){nav.wrap .logo{margin:auto}nav.wrap .btn{width:100%;font-size:1rem}.home nav.wrap .btn{font-size:1rem}.home .probe{padding:14px}.paper h1{font-size:34px}}
+@media(forced-colors:active){}
+.controls>summary:after,details>summary:after{font-weight:400}
+details.alpha>summary:after{content:" (Hier klicken zum Aufklappen)";font-weight:400}
+details.alpha[open]>summary:after{content:" (Hier klicken zum Zuklappen)"}
+.zu{margin-top:12px}nav.wrap .btn:focus-visible{outline:3px solid #e6b74e!important;outline-offset:3px}
+#workspace>button{margin:8px 8px 0 0}
+.weg .pfeil{color:#765311}
+.home .weg h2{color:#0a1628}
+@media(max-width:600px){.hero .search input,.home .search input{padding:9px 5px}.paper .tag{font-size:1rem}}

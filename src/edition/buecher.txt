@@ -1,0 +1,20 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Bücher · KI-Lexikon</title><meta name="description" content="Das KI-Lexikon von David Mirga als gedrucktes Buch."><link rel="stylesheet" href="/edition/stil.css"><link rel="stylesheet" href="/edition/lernen.css"><style>
+.wahl{max-width:980px;margin:auto}
+.wahl h1{font-size:clamp(34px,4.4vw,56px);text-wrap:balance}
+.wahl .search{max-width:690px;margin-top:12px}
+.wahl label,.wahl b,.wahl small{font-weight:650;font-size:1rem}
+.wahl .beispiel{margin:12px 0 0}
+.wahl .grid,.angebote .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.wahl .grid{margin:22px 0}
+.wahl .tile{gap:10px}
+.wahl .tile h2{font-size:clamp(25px,2.4vw,31px);margin:0}
+.wahl .tile b,.angebote .tile b{color:#19385c;text-decoration:underline;text-underline-offset:4px;font-size:1rem}
+.wahl .grid .tile:first-child{background:#fff8e9}
+.wahl .angebote{border-top:1px solid #baab8a;padding-top:30px}
+.wahl a:focus-visible,.wahl input:focus-visible{outline:3px solid #79520e;outline-offset:3px}
+@media(max-width:740px){.wahl .grid{grid-template-columns:1fr;gap:14px}.wahl .search input{flex-basis:100%}.wahl .search button{width:100%}.wahl .tile{padding:19px}}
+</style><link rel="stylesheet" href="/edition/david-mirga-c.css"><script src="/edition/ansicht.js"></script><link rel="canonical" href="https://kilexikon.com/buecher/"><link rel="icon" href="/favicon.svg"><link rel="stylesheet" href="/edition/site.css"></head><body><a class="skip" href="#inhalt">Zum Inhalt</a><div class="dm-top" role="banner"><div class="dm-bar"><a class="dm-brand" href="/" aria-label="KI-Lexikon 2027, Startseite">
+<svg viewBox="0 0 52 52" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true">
+<path d="M26 21Q19 14 4 15V41Q17 40 26 46Q35 40 48 41V15Q33 14 26 21V46M10 10Q19 10 26 17Q33 10 42 10M10 22Q18 22 21 25M10 28Q18 28 21 31M42 22Q34 22 31 25M42 28Q34 28 31 31"/>
+<path fill="currentColor" stroke="none" d="M26 0Q27 6 33 7Q27 8 26 14Q25 8 19 7Q25 6 26 0"/></svg>
+<div>KI-Lexikon<span>UPDATE 2027</span></div></a><button type="button" id="dm-theme" aria-pressed="false" hidden><span aria-hidden="true">☾</span>Dunkelmodus</button><nav class="navlinks" aria-label="Lexikon"><a href="/suche/">A–Z</a><a href="/suche/?bereich=Top" data-top>Top 600</a><a href="/fachjargon/">Berufe &amp; Fachjargon</a><a href="/kurs/">KI-Kurs</a><a aria-current="page" href="/buecher/">Bücher</a><a href="/einstieg/" class="start-here">Erste Schritte</a></nav></div></div><main id="inhalt" class="shell"><div class="wahl"><h1>Bücher</h1><article class="paper buch"><img src="/cover-lexikon.jpg" alt="Buchcover von David Mirga – Das erste große deutschsprachige KI-Lexikon"><div><span class="tag">David Mirga</span><h2>Das KI-Lexikon als Buch</h2><p>Lieber blättern als scrollen? Das Buch <cite>Das erste große deutschsprachige KI-Lexikon</cite> erklärt 5.000 Begriffe für Alltag und Beruf. Du findest darin unter anderem Stichwörter zu Bild und Video, Robotik und maschinellem Lernen.</p><p>Die gedruckte Ausgabe hat einen eigenen Redaktionsstand. Hier auf der Website kommen laufend Begriffe hinzu.</p><a class="buy" href="https://amzn.eu/d/haaOpPf" target="_blank" rel="noopener noreferrer">Buch bei Amazon ansehen ↗</a></div></article></div></main><div class="dm-end" role="contentinfo"><div class="dm-row"><a href="/">KI-Lexikon</a><a href="/ueber-den-autor/">David Mirga</a><a href="/buecher/">Bücher</a><a href="/suche/?bereich=Werkzeuge">Werkzeuge</a><a href="/lernen/">ISO 42001 Trainer</a><a href="/begriff-vorschlagen/">Begriff vorschlagen</a><a href="/kontakt/">Kontakt</a><a href="/credits/">Credits</a><a href="/changelog/">Änderungen</a><a href="/impressum/">Impressum</a><a href="/datenschutz/">Datenschutz</a></div></div></body></html>

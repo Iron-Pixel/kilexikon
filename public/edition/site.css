@@ -1,0 +1,23 @@
+body .dm-end .dm-row{display:flex;flex-wrap:wrap;justify-content:center;gap:.7rem 1.3rem;line-height:1.55}
+body .dm-end .dm-row a{font-size:1rem;margin:0}
+body .dm-top .dm-bar{flex-wrap:wrap}
+body .dm-top nav.navlinks{flex-wrap:wrap;align-items:stretch}
+body .dm-top nav.navlinks a{align-content:center;min-height:44px;text-align:center;line-height:1.35}
+@media(min-width:811px) and (max-width:1450px){body .dm-top nav.navlinks{flex:1 0 100%;order:3;justify-content:space-between;gap:.45rem}}
+@media(max-width:810px){body .dm-top nav.navlinks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));width:100%;order:3;gap:.4rem}body .dm-top nav.navlinks a:nth-child(n){grid-column:auto;white-space:normal;overflow-wrap:anywhere;padding:.5rem .3rem;font-size:1rem;display:flex;align-items:center;justify-content:center}}
+@media(max-width:570px){body .dm-top nav.navlinks{grid-template-columns:repeat(2,minmax(0,1fr))}}
+#pages:not([hidden]){display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:.6rem 1.15rem;margin:2rem auto;font-weight:650}
+#pages button,body .buch a.buy{font:inherit;font-weight:700;display:inline-block;background:#142e4b;color:#fff9e9;border:1px solid #dcb775;border-radius:12px;padding:.7rem 1.1rem;min-height:44px;cursor:pointer;text-decoration:none}
+#pages button:hover:not(:disabled),body .buch a.buy:hover{background:#26557d}
+#pages button:disabled{background:#ece8dd;color:#645e53;border-color:#938774;cursor:default}
+#total{scroll-margin-top:1.5rem}#pageno{font-size:1.06rem}
+.buch{display:grid;grid-template-columns:minmax(180px,32%) 1fr;gap:clamp(1.5rem,5vw,3rem);align-items:center;margin-top:1.5rem}
+.buch img{width:100%;height:auto;max-width:320px;margin:auto;box-shadow:0 12px 25px #0e213533}
+.buch h2,.duo h2{line-height:1.17;text-wrap:balance}
+.buch p,.duo p{font-size:1.14rem;line-height:1.65}
+.wahl .duo{margin-top:1.7rem;grid-template-columns:repeat(2,minmax(0,1fr))}
+.wahl .duo .tile{padding:clamp(1.15rem,3vw,2rem);display:flex;flex-direction:column}
+.wahl .duo .tile b{margin-top:auto}
+body .sources a,body h1,body .entry h3{overflow-wrap:anywhere}
+@media(max-width:680px){.buch,.wahl .duo{grid-template-columns:1fr}.buch img{max-width:210px}#pages #pageno{order:-1;width:100%;text-align:center}}
+[hidden]{display:none!important}

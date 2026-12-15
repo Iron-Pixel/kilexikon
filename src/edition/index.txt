@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>KI auf gut Deutsch · KI-Lexikon 2027</title>
+<meta name="description" content="KI-Begriffe auf Deutsch und Englisch nachschlagen, Beispiele aus 36 Arbeitsbereichen entdecken und Erklärungen anhören. Kostenloses KI-Lexikon von David Mirga.">
+<style>
+:root{--ink:#0c1a31;--gold:#f3ce88;--paper:#fbf6e9;--bronze:#735017;--rule:#ccbc9c;--serif:Georgia,"Times New Roman",serif;font:112.5%/1.53 "Segoe UI",system-ui,sans-serif;color:var(--ink);background:var(--paper)}
+*{box-sizing:border-box}
+body,h1,h2,p,blockquote{margin:0}
+body{background:linear-gradient(115deg,#fffdf7,transparent 65%)}
+a{color:inherit;text-underline-offset:.24em;text-decoration-thickness:.08em}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer}
+a,button,input{touch-action:manipulation}
+:focus-visible{outline:3px solid #fff;box-shadow:0 0 0 6px #956115;outline-offset:1px}
+[hidden]{display:none!important}
+.frame{width:min(90%,1250px);margin:auto}
+.skip{position:absolute;top:-8rem;left:1rem;background:white;padding:1rem;z-index:10}
+.skip:focus{top:1rem}
+.mast,.stage{background:var(--ink);color:var(--paper)}
+header,.brand,header nav,.meta,.pager,.browse,footer{display:flex;align-items:center}
+header,.meta,.pager,footer{justify-content:space-between}
+header{gap:1rem;padding:1.15rem 0;border-bottom:1px solid #857455;flex-wrap:wrap}
+.brand{font:700 1.6rem/1.1 var(--serif);letter-spacing:-.04em;text-decoration:none;gap:.6rem}
+.brand svg{width:2.55rem;height:2.55rem;color:var(--gold)}
+.brand span{display:block;color:var(--gold);font:600 .91rem/1.4 "Segoe UI",sans-serif;letter-spacing:.09em}
+header nav{gap:clamp(1rem,2.7vw,2.4rem)}
+header nav a{min-height:46px;display:flex;align-items:center;justify-content:center;text-decoration:none;font-weight:600;line-height:1.3}
+.jobs{flex-direction:column}
+.jobs span{font-size:.92rem;color:var(--gold);font-weight:500}
+header nav a:last-child{border:1px solid #dbb878;border-radius:6px;color:var(--gold);padding:.6rem 1rem}
+header nav a:hover,.browse a:hover{color:white;text-decoration:underline;text-decoration-color:var(--gold)}
+.stage{background:radial-gradient(ellipse at 82% 55%,#1e3657 0,transparent 53%),var(--ink);border-bottom:5px solid #c69e59;overflow:clip}
+.hero{display:grid;grid-template-columns:1.18fr 1fr;gap:7%;align-items:center;padding:clamp(2.6rem,6vw - 18px,4.6rem) 0}
+.hero>*{min-width:0}
+.kicker,.meta{font-weight:650;letter-spacing:.065em}
+.kicker{display:flex;align-items:center;gap:.7rem;color:var(--gold)}
+.kicker:before{content:"";width:2.3rem;height:1px;background:currentColor}
+h1,h2,.route b{font-family:var(--serif);font-weight:400;line-height:1.1;text-wrap:balance}
+h1{font-size:clamp(3.7rem,7.3vw,6.1rem);letter-spacing:-.055em;line-height:.98;margin:1.25rem 0 1.1rem}
+h1 em{color:var(--gold)}
+.intro{font-size:1.13rem;max-width:37ch;text-wrap:pretty;margin-bottom:1.55rem}
+.intro strong{font-weight:700;white-space:nowrap}
+form{display:flex;background:#fffefb;border-radius:9px;padding:.38rem;gap:.35rem;color:var(--ink);box-shadow:0 8px 26px #050b1855}
+input{flex:1;min-width:0;padding:.62rem;border:0;border-radius:5px;background:transparent}
+input:focus-visible{outline:2px solid #916418;outline-offset:-2px;box-shadow:none}
+input::placeholder{color:#495469;opacity:1}
+form button,.cta,.pager button{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;border:0;background:var(--ink);color:white;padding:.7rem 1.1rem;font-weight:650;text-decoration:none;border-radius:6px;min-height:48px}
+form button{background:var(--gold);color:var(--ink)}
+form button:hover{background:#ffdfa3}
+form svg{width:1.2rem;height:1.2rem}
+.browse{gap:.65rem 1.45rem;margin-top:1.15rem;flex-wrap:wrap}
+.browse a{text-decoration-color:#c49c59}
+.deck{position:relative;isolation:isolate;margin:0 1rem 0 .4rem}
+.deck:before,.deck:after{content:"";position:absolute;inset:0;border-radius:14px;z-index:-1;transform-origin:70% 75%}
+.deck:before{background:#bd9452;transform:rotate(4.5deg) translate(.4rem,-.4rem);box-shadow:0 16px 54px #04091088}
+.deck:after{background:#eadab9;transform:rotate(2.2deg) translate(.2rem,-.2rem);border:1px solid #a68b55}
+.sheet{position:relative;padding:clamp(1.45rem,2.65vw,2.15rem);background:linear-gradient(120deg,#fffdf7,#faf2de);color:var(--ink);border-radius:14px;outline:1px solid #c7ac75;outline-offset:-9px;box-shadow:0 8px 25px #0a162835}
+.sheet:before{content:"";position:absolute;top:0;right:7%;width:1.55rem;height:2.25rem;background:#996c26;clip-path:polygon(0 0,100% 0,100% 100%,50% 70%,0 100%)}
+.meta{border-bottom:1px solid var(--rule);padding:0 0 .72rem;color:var(--bronze);font-size:.94rem;flex-wrap:wrap;gap:.5rem}
+:is(#counter,.previous-count){margin-right:19%;letter-spacing:.02em;font-variant-numeric:tabular-nums}
+.samples{display:grid}
+.sample{grid-area:1/1;min-width:0;font-size:1.1rem;display:flex;flex-direction:column;align-items:start}
+.sample[inert]{visibility:hidden}
+.word{font-size:clamp(2rem,3.85vw,3.15rem);letter-spacing:-.04em;margin:.85rem 0 .6rem;overflow-wrap:anywhere}
+blockquote{border-left:3px solid #b68b43;padding-left:.9rem;font:italic 1.14rem/1.45 var(--serif);margin:.95rem 0 1.2rem;color:#37425a}
+.sample a{font-size:1rem;font-weight:650;margin-top:auto;text-decoration-color:#9c7730}
+.pager{border-top:1px solid var(--rule);padding-top:.95rem;margin-top:1rem;gap:.45rem;flex-wrap:wrap}
+.pager button:first-child{border:2px solid var(--ink);color:var(--ink);background:var(--gold);min-width:54px;padding:.2rem;font-size:1.55rem;font-weight:750}
+.pager button:first-child:hover{background:#eadab9}
+.pager button:last-child:hover,.cta:hover{background:#294468}
+.paths{padding:clamp(2rem,4vw,3.5rem) 0;display:grid;grid-template-columns:.94fr 1.35fr;gap:6%}
+.first{border:1px solid #bea577;padding:clamp(1.4rem,3vw,2.5rem);background:#f5ebd4;align-self:start;border-radius:10px}
+.hand,.more h2{font-size:clamp(1.85rem,3vw,2.5rem);letter-spacing:-.035em}
+.first p{margin:1rem 0 1.3rem}
+.first small,.more small{display:block;color:#444d5d;font-size:.95rem;margin-top:.75rem}
+.routes{display:grid}
+.route{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:1.2rem;text-decoration:none;padding:1.3rem 0}
+.route:first-child{padding-top:0;grid-template-columns:auto 1fr}
+.route+.route{border-top:1px solid var(--rule)}
+.route svg{width:2.55rem;color:var(--bronze)}
+.route b{font-size:clamp(1.35rem,2.15vw,1.66rem);letter-spacing:-.026em;display:block;margin-bottom:.5rem}
+.route i{font-style:normal;font-size:1.45rem;color:var(--bronze)}
+.route:hover b,.more a:hover,.sample a:hover{color:var(--bronze);text-decoration:underline}
+.more{display:grid;grid-template-columns:1fr 1fr 1fr;gap:2.6rem;padding:2.45rem 0;border-block:1px solid var(--rule)}
+.more h2{font-size:2rem}
+.more a{font-weight:700;display:inline-block;margin-bottom:.45rem}
+footer{padding:1.5rem 0 2.5rem;gap:1rem;flex-wrap:wrap}
+@media(max-width:1060px){header nav{width:100%;justify-content:space-between;gap:.5rem}.hero{gap:5%}.more{gap:1.5rem}.route{gap:.7rem}form svg{display:none}.deck{margin-left:0}}
+@media(max-width:890px){.frame{width:min(90%,680px)}.hero,.paths,.more{grid-template-columns:1fr;gap:0}.hero{padding:1.75rem 0 2rem}.deck{margin:3.3rem .8rem 0 0}.first{margin-bottom:2rem}.more{gap:1.65rem}h1{font-size:clamp(3rem,12.4vw,5rem)}.word{font-size:clamp(1.8rem,8vw,2.6rem)}.deck:before{transform:rotate(3deg) translate(.4rem,-.5rem)}.deck:after{transform:rotate(1.5deg) translate(.2rem,-.25rem)}}
+@media(max-width:660px){header{padding:.9rem 0;gap:.8rem}header nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.3rem}header nav a{background:#1b304d;border-radius:5px;text-align:center;padding:.3rem;font-size:.96rem}header nav a:last-child{grid-column:1/-1}.kicker{letter-spacing:.015em;font-size:.96rem}.kicker:before{width:1rem}.intro{font-size:1.06rem}.route,.route:first-child{grid-template-columns:1fr auto}.route svg{display:none}.route:first-child{grid-template-columns:1fr}.sample{font-size:1rem}.meta{letter-spacing:.02em}.pager button{padding:.45rem .8rem}.browse{gap:.5rem 1rem}.first{padding:1.25rem}.cta{width:100%}}
+@media(max-width:480px){form{display:grid;grid-template-columns:1fr}input{width:100%}form svg{display:block}.sheet{padding:1.3rem}.sheet:before{right:7%;height:1.8rem;width:1.12rem}.pager button:last-child{padding-inline:.6rem}:is(#counter,.previous-count){margin-right:17%}.brand{font-size:1.4rem}}
+@media(max-width:370px){.word{font-size:7.7vw}.kicker:before{display:none}.sheet{padding:1.1rem}.pager button:last-child{font-size:.94rem}.intro strong{white-space:normal}}
+@media(forced-colors:active){button,.cta{border:2px solid}}
+.register{padding:1.3rem 0;border-top:1px solid var(--rule)}
+.register summary{cursor:pointer;font-weight:650}
+.register div{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:1rem}
+.register a{min-width:46px;min-height:46px;display:grid;place-items:center;border:1px solid var(--bronze);border-radius:6px;text-decoration:none}
+.register a:hover{color:white;background:var(--ink)}
+
+.stage .kicker{font-size:clamp(1rem,1.35vw,1.12rem);line-height:1.38;letter-spacing:.01em;text-wrap:balance;max-width:48ch}
+.stage .kicker:before{flex:none}
+.stage h1{margin:.75rem 0}
+.dm-platform{font:600 clamp(1.1rem,1.65vw,1.32rem)/1.35 var(--dm-sans)}
+.dm-update{font-weight:650;color:var(--dm-gold);margin:.35rem 0 .45rem;text-wrap:balance}
+.stage .intro{font-size:1rem;line-height:1.45;max-width:48ch;margin-bottom:1.1rem;text-wrap:balance}
+.stage .intro a,.stage .intro a strong{color:var(--dm-gold);white-space:nowrap;text-decoration-color:currentColor}
+.stage .intro a:hover strong{color:white}
+@media(max-width:660px){.stage .kicker:before{display:none}.stage h1{margin:.65rem 0}.stage .hero{padding-top:1.4rem}}
+@media(min-width:891px) and (max-height:800px){.stage h1{font-size:clamp(3.55rem,6.45vw,5.2rem);margin:.55rem 0}.stage .intro{margin-bottom:.8rem}}
+
+.deck .meta{position:relative;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.65rem;letter-spacing:.015em;line-height:1.32;padding-right:2.8rem}
+.deck .meta>span:first-child{text-wrap:balance}
+.deck :is(#counter,.previous-count){margin:0;white-space:nowrap}
+.deck .word-lead{font:500 .94rem/1.35 var(--dm-sans);margin-top:.7rem;color:var(--dm-muted)}
+.deck .sample .word{margin-top:.1rem}
+@media(max-width:480px){.deck .meta{padding-right:1.75rem;gap:.4rem}}
+@media(max-width:370px){.deck .meta{grid-template-columns:1fr;gap:.25rem}}
+.deck .sample .dm-example-label{color:var(--dm-bronze);font:650 .94rem/1.3 var(--dm-sans);letter-spacing:.025em;margin:.7rem 0 .25rem}
+.deck .sample blockquote{margin-top:0}
+
+.deck{touch-action:pan-y pinch-zoom}
+.deck>.sheet{z-index:1;transform-origin:50% 80%}
+.deck>.previous-sheet{position:absolute;inset:0;pointer-events:none;z-index:0}
+</style>
+<link rel="stylesheet" href="/edition/david-mirga-c.css"><script src="/edition/ansicht.js"></script><link rel="canonical" href="https://kilexikon.com/"><link rel="icon" href="/favicon.svg"><link rel="stylesheet" href="/edition/site.css"></head>
+<body class="dm-home">
+<a class="skip" href="#wort">Direkt zur Suche</a>
+<div class="dm-top" role="banner"><div class="dm-bar"><a class="dm-brand" href="/" aria-label="KI-Lexikon 2027, Startseite" aria-current="page">
+<svg viewBox="0 0 52 52" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true">
+<path d="M26 21Q19 14 4 15V41Q17 40 26 46Q35 40 48 41V15Q33 14 26 21V46M10 10Q19 10 26 17Q33 10 42 10M10 22Q18 22 21 25M10 28Q18 28 21 31M42 22Q34 22 31 25M42 28Q34 28 31 31"/>
+<path fill="currentColor" stroke="none" d="M26 0Q27 6 33 7Q27 8 26 14Q25 8 19 7Q25 6 26 0"/></svg>
+<div>KI-Lexikon<span>UPDATE 2027</span></div></a><button type="button" id="dm-theme" aria-pressed="false" hidden><span aria-hidden="true">☾</span>Dunkelmodus</button><nav class="navlinks" aria-label="Lexikon"><a href="/suche/">A–Z</a><a href="/suche/?bereich=Top" data-top>Top 600</a><a href="/fachjargon/">Berufe &amp; Fachjargon</a><a href="/kurs/">KI-Kurs</a><a href="/buecher/">Bücher</a><a href="/einstieg/" class="start-here">Erste Schritte</a></nav></div></div>
+<main>
+<div class="stage"><div class="hero frame" id="inhalt">
+<section aria-labelledby="title">
+<p class="kicker">Das erste große deutschsprachige KI-Lexikon der neuen KI-Ära seit 2022</p>
+<h1 id="title">KI auf<br><em>gut Deutsch.</em></h1>
+<p class="dm-platform">KI-Begriffe von A bis Z nachschlagen und verstehen.</p>
+<p class="dm-update">Drittes großes Update · Ausgabe 2027</p>
+<p class="intro">Ein kostenloses, ehrenamtliches Bildungsprojekt von <a href="/ueber-den-autor/" rel="author"><strong>David Mirga</strong></a></p>
+<form action="/suche/" method="get" role="search">
+<input type="search" id="wort" name="q" placeholder="Welches Wort suchst du?" aria-label="Begriff auf Deutsch oder Englisch suchen" required>
+<button type="submit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M15 15l7 7"/></svg>Suchen</button>
+</form>
+<div class="browse"><a href="/suche/">Von A bis Z</a><a href="/suche/?bereich=Top">Top 600 KI-Begriffe</a></div>
+</section>
+<section class="deck" aria-label="Sechs Wörter zum Durchblättern">
+<div class="sheet">
+<div class="meta"><span>Ein Blick ins KI-Lexikon</span><span id="counter" hidden>01 / 06</span></div>
+<div class="word-lead">Was bedeutet der Begriff</div>
+<div class="samples" id="examples" aria-live="polite" aria-atomic="true">
+<article class="sample">
+<h2 class="word">Prompt</h2><p>Das ist die Frage oder der Auftrag, den du einer KI gibst.</p><div class="dm-example-label">Beispiel</div><blockquote>„Schreib mir eine freundliche Absage für das Treffen am Freitag.“</blockquote>
+<a href="/begriff/prompt/" aria-label="Prompt nachlesen und anhören">Nachlesen &amp; anhören →</a></article>
+<article class="sample" hidden>
+<h2 class="word">Halluzination</h2><p>Eine KI stellt etwas als Tatsache hin, das falsch oder unbelegt ist.</p><div class="dm-example-label">Beispiel</div><blockquote>Sie nennt dir ein Buch mit Titel und Autor. Das Buch gibt es gar nicht.</blockquote>
+<a href="/begriff/halluzination-hallucination/" aria-label="Halluzination nachlesen und anhören">Nachlesen &amp; anhören →</a></article>
+<article class="sample" hidden>
+<h2 class="word">Bias</h2><p>Das Wort steht für eine systematische Verzerrung im Ergebnis.</p><div class="dm-example-label">Beispiel</div><blockquote>Eine Spracherkennung macht bei einem bestimmten Dialekt immer wieder mehr Fehler.</blockquote>
+<a href="/begriff/bias-verzerrung/" aria-label="Bias nachlesen und anhören">Nachlesen &amp; anhören →</a></article>
+<article class="sample" hidden>
+<h2 class="word">Deepfake</h2><p>Ein Bild, ein Ton oder ein Video wirkt echt, obwohl KI es erzeugt oder verändert hat.</p><div class="dm-example-label">Beispiel</div><blockquote>Du siehst jemanden etwas sagen, das er nie gesagt hat.</blockquote>
+<a href="/begriff/deepfake/" aria-label="Deepfake nachlesen und anhören">Nachlesen &amp; anhören →</a></article>
+<article class="sample" hidden>
+<h2 class="word">KI-Agent</h2><p>Er kann für ein Ziel mehrere Schritte selbst auswählen und ausführen.</p><div class="dm-example-label">Beispiel</div><blockquote>Er prüft freigegebene Kalender und schlägt zwei gemeinsame Termine vor.</blockquote>
+<a href="/begriff/ki-agenten-ki-agenten/" aria-label="KI-Agent nachlesen und anhören">Nachlesen &amp; anhören →</a></article>
+<article class="sample" hidden>
+<h2 class="word">Feasibility</h2><p>Feasibility heißt Machbarkeit. Lässt sich die Idee im Betrieb umsetzen?</p><div class="dm-example-label">Beispiel</div><blockquote>Kann unser KI-Assistent auf die richtigen Unterlagen zugreifen? Und darf er das auch?</blockquote>
+<a href="/begriff/feasibility/" aria-label="Feasibility nachlesen und anhören">Nachlesen &amp; anhören →</a></article>
+</div>
+<div class="pager" hidden>
+<button type="button" aria-label="Vorheriges Wort" aria-controls="examples">←</button>
+<button type="button" aria-controls="examples">Nächstes Wort →</button>
+</div>
+</div>
+</section>
+</div>
+</div><div class="frame"><div class="paths">
+<section class="first" id="anfang">
+
+<h2 class="hand">Noch nie eine KI benutzt?</h2>
+<p>Im kostenlosen Kurs für absolute Anfänger stellst du ChatGPT deine erste Frage und prüfst die Antwort. Du brauchst kein Vorwissen. Jeder Schritt wird dir erklärt.</p>
+<a class="cta" href="https://www.caie.at/kurs/" target="_blank" rel="noopener noreferrer">KI sicher im Alltag nutzen ↗</a>
+<small>Der Kurs öffnet sich auf caie.at in einem neuen Tab.</small>
+</section>
+<nav class="routes" aria-label="Weitere Wege durch das Lexikon">
+<a class="route" href="/suche/?bereich=Schnellstart">
+<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round" aria-hidden="true"><path d="M3 9Q14 5 24 12Q34 5 45 9V39Q34 35 24 42Q14 35 3 39ZM24 12V42"/><path d="M31 9V24L35 20L39 23V8" fill="#ecd39d"/></svg>
+<span><b>100 KI-Begriffe zum Mitreden</b>Vom Prompt bis zum KI-Agenten. Finde die Wörter, die dir im Alltag und im Beruf begegnen.<strong style="display:block;margin-top:.5rem;color:var(--bronze)">Jetzt entdecken <span aria-hidden="true">→</span></strong></span></a>
+<a class="route" href="/fachjargon/">
+<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round" aria-hidden="true"><path d="M16 15V8H32V15M4 15H44V41H4ZM4 24L24 29L44 24"/><rect x="20" y="24" width="8" height="9" fill="#ecd39d"/></svg>
+<span><b>Was heißt das in meinem Beruf?</b>Vom Verkauf bis zur Pflege findest du Beispiele aus 36 Arbeitsbereichen.</span><i aria-hidden="true">→</i></a>
+<a class="route" href="/kurs/">
+<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round" aria-hidden="true"><path d="M7 9L35 4L41 35L13 40Z" fill="#ecd39d"/><rect x="5" y="12" width="31" height="31" rx="4" fill="#fcf9f1"/><path d="M12 27L18 33L30 21" stroke-width="3.5"/></svg>
+<span><b>KI-Kurs</b>Starte mit dem Anfängerkurs oder lies den Ratgeber „Angst vor KI“.</span><i aria-hidden="true">→</i></a>
+</nav>
+</div>
+<details class="register"><summary>Alle Anfangsbuchstaben</summary><div><a href="/a-z/a/">A</a><a href="/a-z/b/">B</a><a href="/a-z/c/">C</a><a href="/a-z/d/">D</a><a href="/a-z/e/">E</a><a href="/a-z/f/">F</a><a href="/a-z/g/">G</a><a href="/a-z/h/">H</a><a href="/a-z/i/">I</a><a href="/a-z/j/">J</a><a href="/a-z/k/">K</a><a href="/a-z/l/">L</a><a href="/a-z/m/">M</a><a href="/a-z/n/">N</a><a href="/a-z/o/">O</a><a href="/a-z/p/">P</a><a href="/a-z/q/">Q</a><a href="/a-z/r/">R</a><a href="/a-z/s/">S</a><a href="/a-z/t/">T</a><a href="/a-z/u/">U</a><a href="/a-z/v/">V</a><a href="/a-z/w/">W</a><a href="/a-z/x/">X</a><a href="/a-z/y/">Y</a><a href="/a-z/z/">Z</a><a href="/a-z/0/">0–9</a></div></details>
+</div>
+</main>
+<div class="dm-end" role="contentinfo"><div class="dm-row"><a href="/">KI-Lexikon</a><a href="/ueber-den-autor/">David Mirga</a><a href="/buecher/">Bücher</a><a href="/suche/?bereich=Werkzeuge">Werkzeuge</a><a href="/lernen/">ISO 42001 Trainer</a><a href="/begriff-vorschlagen/">Begriff vorschlagen</a><a href="/kontakt/">Kontakt</a><a href="/credits/">Credits</a><a href="/changelog/">Änderungen</a><a href="/impressum/">Impressum</a><a href="/datenschutz/">Datenschutz</a></div></div>
+<script>
+const cards = Array.from(document.querySelectorAll('.sample'));
+const pager = document.querySelector('.pager');
+const count = document.querySelector('#counter');
+let current = 0;
+function selectWord(delta) {
+  current = (current + delta + cards.length) % cards.length;
+  cards.forEach((card, i) => {
+    card.hidden = false;
+    card.toggleAttribute('inert', i !== current);
+    card.setAttribute('aria-hidden', String(i !== current));
+  });
+  count.textContent = [current + 1, cards.length].map(n => String(n).padStart(2, '0')).join(' / ');
+}
+// Ohne Animationsunterstützung bleibt die normale Bedienung erhalten.
+const deck = pager.closest?.('.deck');
+const sheet = deck?.querySelector('.sheet');
+const motion = globalThis.matchMedia?.('(prefers-reduced-motion: reduce)') ?? {matches:true};
+let used = false;
+let hovering = false;
+let visible = false;
+let timer, hint, outgoing, incoming, swipe;
+let firstHint = true;
+const canHint = () => visible && !used && !hovering && !document.hidden &&
+  !motion.matches && !deck.matches(':focus-within');
+
+function pauseHint() {
+  if (timer !== undefined) clearTimeout(timer);
+  hint?.cancel();
+}
+function scheduleHint() {
+  pauseHint();
+  if (!canHint()) return;
+  function showHint() {
+    if (!canHint()) return;
+    firstHint = false;
+    hint = sheet.animate([
+      {transform:'none'},
+      {transform:'translate(-2px,-5px) rotate(-1.1deg)',offset:.15},
+      {transform:'translate(2px,-4px) rotate(.9deg)',offset:.35},
+      {transform:'translate(-1px,-3px) rotate(-.72deg)',offset:.55},
+      {transform:'translate(1px,-2px) rotate(.48deg)',offset:.75},
+      {transform:'none'}
+    ], {duration:420,easing:'linear'});
+    timer = setTimeout(showHint, 52000);
+  }
+  timer = setTimeout(showHint, firstHint ? 15000 : 52000);
+}
+function interact() {
+  used = true;
+  pauseHint();
+}
+function settle() {
+  outgoing?.cancel();
+  incoming?.cancel();
+  if (ghost) ghost.hidden = true;
+}
+let ghost;
+function turn(delta, side = delta) {
+  interact();
+  settle();
+  if (!sheet?.animate || motion.matches) {
+    selectWord(delta);
+    return;
+  }
+  if (!ghost) {
+    ghost = sheet.cloneNode(true);
+    ghost.classList.add('previous-sheet');
+    ghost.setAttribute('inert','');
+    ghost.setAttribute('aria-hidden','true');
+    ghost.querySelector('#counter').classList.add('previous-count');
+    ghost.querySelectorAll('[id],[aria-live],[aria-controls]').forEach(node => {
+      node.removeAttribute('id');
+      node.removeAttribute('aria-live');
+      node.removeAttribute('aria-controls');
+    });
+    deck.append(ghost);
+  }
+  ghost.querySelector('.previous-count').textContent = count.textContent;
+  ghost.querySelectorAll('.sample').forEach((el,i) => {
+    el.toggleAttribute('inert', i !== current);
+    el.setAttribute('aria-hidden',String(i !== current));
+  });
+  ghost.hidden = false;
+  selectWord(delta);
+  const travel = side * Math.min(sheet.clientWidth * .30, 138);
+  outgoing = ghost.animate([
+    {transform:'none',opacity:1,zIndex:2},
+    {transform:'translateX('+travel+'px) translateY(-9px) rotate('+(side*7)+'deg)',opacity:1,zIndex:2,offset:.46,boxShadow:'0 16px 30px #0409104d'},
+    {transform:'translateX('+travel+'px) translateY(-9px) rotate('+(side*7)+'deg)',opacity:1,zIndex:0,offset:.47},
+    {transform:'translateX(6px) rotate(2deg) scale(.97)',opacity:0,zIndex:0}
+  ],{duration:500,easing:'ease-in-out'});
+  incoming = sheet.animate([
+    {transform:'translateX(5px) rotate(2deg) scale(.975)'},
+    {transform:'translateX('+(-travel*.14)+'px) rotate('+(-side*1.6)+'deg)',offset:.46},
+    {transform:'none'}
+  ],{duration:500,easing:'ease-in-out'});
+  const animation = outgoing;
+  animation.onfinish = () => { if (outgoing === animation) ghost.hidden = true; };
+}
+pager.querySelector('button:first-child').addEventListener('click', () => turn(-1));
+pager.querySelector('button:last-child').addEventListener('click', () => turn(1));
+selectWord(0);
+pager.hidden = count.hidden = false;
+if (deck) {
+  deck.addEventListener('pointerenter', e => {
+    if (e.pointerType === 'mouse' || e.pointerType === 'pen') {
+      hovering = true;
+      pauseHint();
+    }
+  });
+  deck.addEventListener('pointerleave', () => { hovering = false; scheduleHint(); });
+  deck.addEventListener('focusin', interact);
+  deck.addEventListener('pointerdown', e => {
+    interact();
+    swipe = null;
+    if (!e.isPrimary || e.pointerType !== 'touch' || e.target.closest('a,button')) return;
+    swipe = {x:e.clientX,y:e.clientY,id:e.pointerId};
+    deck.setPointerCapture?.(e.pointerId);
+  });
+  deck.addEventListener('pointercancel', () => { swipe = null; });
+  deck.addEventListener('pointerup', e => {
+    if (!swipe || swipe.id !== e.pointerId) return;
+    const dx = e.clientX - swipe.x, dy = e.clientY - swipe.y;
+    swipe = null;
+    if (Math.abs(dx) >= 48 && Math.abs(dx) > Math.abs(dy)*1.6)
+      turn(dx < 0 ? 1 : -1, Math.sign(dx));
+  });
+  const refresh = () => {
+    if (motion.matches || document.hidden) { settle(); swipe = null; }
+    scheduleHint();
+  };
+  document.addEventListener('visibilitychange', refresh);
+  motion.addEventListener?.('change', refresh);
+  if (sheet.animate && 'IntersectionObserver' in window) {
+    const observer = new IntersectionObserver(([entry]) => {
+      visible = entry.isIntersecting && entry.intersectionRatio >= .45;
+      scheduleHint();
+    }, {threshold:[0,.45]});
+    observer.observe(deck);
+  }
+}
+</script>
+</body>
+</html>
