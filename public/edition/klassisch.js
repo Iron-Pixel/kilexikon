@@ -14,8 +14,7 @@
     back.className = 'layout-back';
     back.textContent = 'Zur Ansicht 2027';
     const bar = document.querySelector('.dm-top .dm-bar, header .header-nav');
-    const display = document.querySelector('.lex-display');
-    (display || bar)?.append(back);
+    bar?.append(back);
     const register = document.querySelector('.dm-home details.register');
     const paths = document.querySelector('.dm-home .paths');
     const home = register?.parentNode;
@@ -25,8 +24,7 @@
       root.classList.toggle('klassisch', on);
       button.hidden = false;
       button.textContent = on ? 'Zur Ansicht 2027' : 'Klassische Ansicht 2025';
-      back.hidden = !display && !on;
-      back.textContent = button.textContent;
+      back.hidden = !on;
       if (register && paths && home && paths.parentNode === home) {
         if (on && register.nextSibling !== paths) {
           wasOpen = register.open;
@@ -38,11 +36,10 @@
         }
       }
     }
-    function change(event) {
+    function change() {
       const on = !root.classList.contains('klassisch');
       try { localStorage.setItem(key, on ? 'klassisch' : '2027'); } catch {}
       apply(on);
-      if (event.currentTarget === back && display) return;
       const target = on && bar ? back : document.querySelector('.dm-brand, .header-nav a');
       target?.focus({preventScroll:true});
       window.scrollTo({top:0,behavior:'instant'});

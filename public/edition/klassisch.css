@@ -64,33 +64,31 @@ body .dm-end .lex-partners a{color:#fff}
 .lex-partners .lex-in{font:bold 35px/48px Arial,sans-serif;letter-spacing:-1px;text-align:center;background:#0a66c2;color:white;padding:0}
 body .lex-partners a:hover span:last-child{text-decoration:underline;text-underline-offset:.2em}
 .lex-partners a:focus-visible{outline:3px solid currentColor;outline-offset:4px}
-.dm-top .lex-display{display:inline-flex;align-items:center;gap:.65rem;flex:none;color:white}
-.dm-top .lex-clock{font:600 1rem/1.3 "Segoe UI",system-ui,sans-serif;font-variant-numeric:tabular-nums;letter-spacing:.03em}
+/* Kompakte Ortszeit in der bisherigen Kopfzeile */
+.dm-top .lex-display{display:inline-flex;align-items:center;gap:.55rem;flex:none;color:white}
+.dm-top .lex-clock{
+  box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;
+  min-height:2rem;padding:.18rem .43rem;border:1px solid #af9569;border-radius:6px;
+  background:#080f1c;color:#ffda8d;font:700 1.01rem/1.1 Consolas,"Courier New",monospace;
+  letter-spacing:.035em;font-variant-numeric:tabular-nums;white-space:nowrap;
+  box-shadow:inset 0 2px 4px #0008;text-shadow:0 0 5px #ffb84735
+}
+body .dm-end button[data-layout-toggle]{border:1px solid #f3ce88;color:#ffe1a3}
+body .dm-end button[data-layout-toggle]:hover{background:#ffffff14}
 @media(min-width:1251px){.dm-top .lex-display{order:3}}
-@media(max-width:620px){.lex-partners{flex-direction:column;align-items:flex-start}.dm-top .lex-display{gap:.4rem}}
-@media(max-width:500px){body .dm-top .dm-bar{justify-content:center}body .dm-top .lex-display{width:100%;justify-content:center;gap:1rem}}
-/* Turmuhr und Wechsel der Darstellung */
-body .dm-top .dm-bar .lex-display{
-  display:grid;grid-template-columns:auto auto auto;align-items:center;
-  gap:.28rem .7rem;max-width:100%;width:fit-content;justify-content:center
-}
-body .dm-top .lex-display .lex-dial{width:3.55rem;height:3.55rem;display:block}
-body .dm-top .lex-display .lex-clock{font-size:1.13rem;letter-spacing:.015em}
-body .dm-top .lex-display #dm-theme{order:0}
-body .dm-top .lex-display button.layout-back{
-  grid-column:1/-1;background:transparent;color:#ffe1a3;border:1px solid #e6bc74;
-  font-size:.96rem;line-height:1.25;padding:.42rem .55rem;min-height:44px
-}
-body .dm-top .lex-display button.layout-back:hover{background:#ffffff12}
-html.klassisch body .dm-top .lex-display button.layout-back{background:#fffaf0;color:#403270;border-color:#fffaf0}
 @media(max-width:620px){
-  body .dm-top .dm-bar .lex-display{gap:.22rem .45rem}
-  body .dm-top .lex-display .lex-dial{width:2.9rem;height:2.9rem}
-  body .dm-top .lex-display .lex-clock{font-size:1rem}
-  body .dm-top .dm-bar{justify-content:center;padding-block:.65rem}
+ .lex-partners{flex-direction:column;align-items:flex-start}
+ .dm-top .lex-display{gap:.35rem}
+ body .dm-top .dm-bar{padding-block:.55rem;gap:.45rem .25rem}
+ body .dm-top .dm-brand{font-size:1.16rem;gap:.32rem}
+ body .dm-top .dm-brand svg{width:1.7rem;height:1.7rem}
 }
-@media(max-width:350px){
-  body .dm-top .dm-bar .lex-display{grid-template-columns:auto minmax(0,1fr);justify-items:center}
-  body .dm-top .lex-display .lex-dial{grid-row:1/3;width:3.9rem;height:3.9rem}
-  body .dm-top .lex-display #dm-theme{grid-column:2}
+@media(max-width:490px){
+ body .dm-top #dm-theme,body .dm-top #dm-theme:hover{font-size:0;gap:0;min-width:44px;min-height:44px;justify-content:center;padding:0}
+ body .dm-top #dm-theme span{display:inline-block;font-size:1.4rem}
+ .dm-top .lex-clock{font-size:.96rem;padding:.2rem .32rem}
+}
+@media(max-width:370px){
+ body .dm-top .dm-brand svg{display:none}
+ body .dm-top .dm-brand{font-size:1.04rem}
 }
