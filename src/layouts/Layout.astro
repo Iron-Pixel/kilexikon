@@ -1,4 +1,5 @@
 ---
+import { partnerLinks } from '../partner';
 import CookieBanner from '../components/CookieBanner.astro';
 interface Props {
   title: string;
@@ -368,9 +369,9 @@ const { title, description = "Das erste deutschsprachige KI-Lexikon mit über 5.
     </div>
     
     <footer>
+      <Fragment set:html={partnerLinks} />
       <p>
         © 2025 <strong>David Mirga</strong> | 
-        <a href="https://www.linkedin.com/in/david-mirga-847336134/" target="_blank" rel="noopener noreferrer">LinkedIn</a> | 
         <a href="https://davidmirga.com" target="_blank" rel="noopener noreferrer">davidmirga.com</a>
       </p>
       <p style="margin-top: 10px;">

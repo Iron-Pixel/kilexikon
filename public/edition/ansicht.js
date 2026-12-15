@@ -20,6 +20,28 @@ if (document.body) for (const panel of document.querySelectorAll('body.kurs deta
     panel.append(close);
   }
     const button = document.querySelector('#dm-theme');
+    if (!button) return;
+    const display = document.createElement('div');
+    display.className = 'lex-display';
+    const clock = document.createElement('time');
+    clock.className = 'lex-clock';
+    clock.title = 'Ortszeit auf deinem Gerät';
+    button.before(display);
+    display.append(button,clock);
+    const format = new Intl.DateTimeFormat('de-AT',{hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
+    let timer;
+    function tick(){
+      clearTimeout(timer);
+      if (document.hidden) return;
+      const now = new Date();
+      clock.dateTime = now.toISOString();
+      clock.textContent = format.format(now);
+      timer = setTimeout(tick,60000 - now.getTime() % 60000 + 30);
+    }
+    document.addEventListener('visibilitychange',tick);
+    window.addEventListener('pageshow',tick);
+    window.addEventListener('pagehide',()=>clearTimeout(timer));
+    tick();
     const sync = () => {
       root.classList.toggle('dm-dark', dark);
       button.setAttribute('aria-pressed', String(dark));
