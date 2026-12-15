@@ -1,10 +1,10 @@
 ---
-import { readFileSync } from 'node:fs';
+import { edition } from '../edition-page';
 import paths from '../edition/routen.json';
 
 export function getStaticPaths() {
   return Object.entries(paths).filter(([route]) => route && !route.startsWith('begriff/')).map(([route,file])=>({params:{bereich:route},props:{file}}));
 }
-const page = readFileSync('src/edition/'+Astro.props.file,'utf8');
+const page = edition(Astro.props.file);
 ---
 <Fragment set:html={page} />

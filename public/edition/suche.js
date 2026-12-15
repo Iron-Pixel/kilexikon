@@ -21,7 +21,7 @@ function render(scroll=false){
  page=Math.min(pages,Math.max(1,Number.isSafeInteger(page)?page:1));
  const i=(page-1)*step;
  $('#results').replaceChildren();
- for(const {x,score} of hits.slice(i,i+step)){let a=document.createElement('a');a.className='entry';a.href=urls[x.id];for(let [tag,v] of [['small',(area.value==='Schnellstart'?x.thema100:area.value==='Top'?x.auswahl:(x.top?'Top 600 · ':'')+(x.rubrik||x.art))+(score===4?' · Im Text':score===2?' · Verwandter Ausdruck':'')],['h3',x.titel+' →'],['p',x.text]]){let el=document.createElement(tag);el.textContent=v;a.append(el)}$('#results').append(a)}
+ for(const {x,score} of hits.slice(i,i+step)){let a=document.createElement('a');a.className='entry';a.href=urls[x.id];for(let [tag,v] of [['small',(x.top?(x.start?'Top 100 · ':'Top 600 · '):'')+(area.value==='Schnellstart'?x.thema100:area.value==='Top'?x.auswahl:(x.rubrik||x.art))+(score===4?' · Im Text':score===2?' · Verwandter Ausdruck':'')],['h3',x.titel+' →'],['p',x.text]]){let el=document.createElement(tag);el.textContent=v;a.append(el)}$('#results').append(a)}
  $('#ai-auftakt').hidden=!(page===1&&!q.value.trim()&&((area.value==='Top'&&!group.value)||area.value==='Alle Bereiche'));
  bar.hidden=pages<=1;$('#back').disabled=page===1;$('#next').disabled=page===pages;
  $('#pageno').textContent='Seite '+page+' von '+pages;
@@ -40,8 +40,8 @@ function run(scroll=false){
  $('#auswahlbox').hidden=group.disabled=!top;
  if(basic&&topic.value)hits=hits.filter(({x})=>x.thema100===topic.value);
  if(top&&group.value)hits=hits.filter(({x})=>x.auswahl===group.value);
- document.querySelectorAll('.navlinks a').forEach(a=>{if(top?a.hasAttribute('data-top'):!basic&&a.getAttribute('href')==='/suche/')a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
- const title=basic?'100 KI-Begriffe zum Mitreden':top?'Top 600 KI-Begriffe':'Begriffe nachschlagen';
+ document.querySelectorAll('.navlinks a').forEach(a=>{if(top?a.hasAttribute('data-top'):basic?a.hasAttribute('data-start'):a.getAttribute('href')==='/suche/')a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+ const title=basic?'Top 100 KI-Begriffe zum Mitreden':top?'Top 600 KI-Begriffe':'Begriffe nachschlagen';
  $('h1').textContent=title; document.title=title+' · KI-Lexikon';
  $('#guide').textContent=basic?'Zehn Themen mit je zehn Begriffen. Wähle ein Thema oder suche direkt nach einem Wort.':top?'600 redaktionell ausgewählte Begriffe. Wähle eine Gruppe oder suche direkt nach einem Wort.':'Gib ein Wort ein oder wähle einen Anfangsbuchstaben.';
  if(!q.value.trim()){

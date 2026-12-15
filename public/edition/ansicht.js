@@ -11,7 +11,7 @@
 
 // Keep long reading panels easy to close from the bottom.
 if (document.body) for (const panel of document.querySelectorAll('body.kurs details, body:has(.reading) details, body:has(.controls) details, details.alpha')) {
-    if (panel.closest('#workspace') || panel.querySelector(':scope > .zu')) continue;
+    if (panel.matches('.rank') || panel.closest('#workspace') || panel.querySelector(':scope > .zu')) continue;
     const close = document.createElement('button');
     close.type = 'button';
     close.className = 'secondary zu';

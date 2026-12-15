@@ -1,5 +1,5 @@
 ---
-import { readFileSync } from 'node:fs';
+import { edition } from '../../edition-page';
 import paths from '../../edition/routen.json';
 import terms from '../../data/lexikon-data.json';
 import Bestand from '../../components/Bestand.astro';
@@ -9,7 +9,7 @@ export function getStaticPaths() {
   return routes;
 }
 const file = Astro.props.file;
-const page = file ? readFileSync('src/edition/'+file,'utf8') : '';
+const page = file ? edition(file) : '';
 const old = !file && terms.find(t=>t.slug===Astro.params.slug);
 ---
 {old ? <Bestand term={old} metaDescription={old.definition}/> : <Fragment set:html={page}/>}

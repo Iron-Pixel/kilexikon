@@ -1,5 +1,5 @@
 ---
-import { readFileSync } from 'node:fs';
-const page = readFileSync('src/edition/index.txt','utf8');
+import { edition } from '../edition-page';
+const page = edition('index.txt');
 ---
 <Fragment set:html={page} />
