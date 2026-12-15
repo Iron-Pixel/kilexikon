@@ -21,6 +21,7 @@ const { title, description = "Das erste deutschsprachige KI-Lexikon mit über 5.
     <meta name="google-site-verification" content="8Oec97pGF09bwm62sULYv8WTVfNW2aFmqBjbFUDwGwA" />
 
     <!-- SEO -->
+    {Astro.url.pathname.replace(/\/$/, '') === '/begriff/rogue-server-mcb-rockball' && <meta name="robots" content="noindex" />}
     <title>{title}</title>
     <link rel="canonical" href={Astro.url.href} />
     
