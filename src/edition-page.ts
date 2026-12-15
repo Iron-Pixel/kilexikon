@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs';
 import hundred from './hundred.json';
 
-const mainNav = '<nav class="navlinks" aria-label="Lexikon"><a href="/suche/">A–Z</a><a href="/suche/?bereich=Schnellstart" data-start title="100 KI-Begriffe zum Mitreden" aria-label="Top 100 KI-Begriffe zum Mitreden">Top 100</a><a href="/suche/?bereich=Top" data-top title="Top 600 KI-Begriffe" aria-label="Top 600 KI-Begriffe">Top 600</a><a href="/fachjargon/" aria-label="Berufe und Fachjargon">Berufe<span class="nav-long"> &amp; Fachjargon</span></a><a href="/kurs/">KI-Kurs</a><a href="/buecher/">Bücher</a></nav>';
+const mainNav = '<nav class="navlinks" aria-label="Lexikon"><a href="/suche/">A–Z</a><a href="/suche/?bereich=Schnellstart" data-start title="100 KI-Begriffe zum Mitreden" aria-label="Top 100 KI-Begriffe zum Mitreden">Top 100</a><a href="/suche/?bereich=Top" data-top title="Top 600 KI-Begriffe" aria-label="Top 600 KI-Begriffe">Top 600</a><a href="/fachjargon/" aria-label="Berufe und Fachjargon">Berufe<span class="nav-long"> &amp; Fachjargon</span></a><a href="/kurs/">KI-Kurs</a><a href="/buecher/">Bücher</a><a href="https://www.caie.at/de/ki-woche" class="br-news" title="Wöchentliche KI-Nachrichten von CAIE" aria-label="KI-Woche – wöchentliche KI-Nachrichten bei CAIE, öffnet in neuem Tab" target="_blank" rel="noopener noreferrer">KI-Woche ↗</a></nav>';
 const selected = new Set(hundred);
 export function edition(file:string) {
   let s=readFileSync('src/edition/'+file,'utf8');
