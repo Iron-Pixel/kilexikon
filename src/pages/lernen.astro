@@ -4,7 +4,7 @@ import Layout from '../layouts/Layout.astro';
 
 <Layout
   title="Vokabel-Trainer | KI-Lexikon"
-  description="Lerne KI-Fachvokabeln interaktiv: ISO 42001 Fachbegriffe und Business English mit Audio-Aussprache und automatischer Fehlerwiederholung."
+  description="Lerne KI-Fachvokabeln interaktiv: ISO 42001 Fachbegriffe und Business English mit Audio-Aussprache und Wiederholung auf Wunsch."
 >
   <style>
     .trainer-tabs {
@@ -155,32 +155,31 @@ import Layout from '../layouts/Layout.astro';
 
   <h2 class="section-title">Vokabel-Trainer</h2>
   <p style="color:#666; margin-bottom:25px; line-height:1.7;">
-    Teste dein Wissen zu KI-Fachbegriffen – mit Audioaussprache und automatischer Fehlerwiederholung.
+    Teste dein Wissen zu KI-Fachbegriffen – mit Audioaussprache und Wiederholung auf Wunsch.
     Wähle eines der beiden Module:
   </p>
 
   <!-- Tab Navigation -->
   <div class="trainer-tabs">
     <button id="tab-iso" class="trainer-tab active" onclick="switchTab('iso')">
-      📋 ISO 42001 Fachvokabeln
+      📋 KI-Management und ISO 42001
     </button>
     <button id="tab-biz" class="trainer-tab" onclick="switchTab('biz')">
-      Hilfsvokabeln (Business English)
+      Geschäftsenglisch
     </button>
   </div>
 
   <!-- Module Description -->
   <div id="module-desc" class="module-desc">
-    <strong>ISO 42001 Fachvokabeln:</strong> Rund 200 englische KI-Management-Begriffe aus der ISO 42001 Norm –
-    mit Audioaussprache und deutschen Übersetzungen. Ideal zur Zertifizierungsvorbereitung.
+    <strong>KI-Management und ISO/IEC 42001</strong> · 242 englische Begriffe rund um die Norm und ihre Anwendung. Die Übersetzungen sind Lernhilfen von David Mirga.
   </div>
 
   <!-- START SCREEN -->
   <div id="start-screen" style="text-align:center; padding:40px 20px;">
     <div id="start-icon" style="font-size:3rem; margin-bottom:15px;">📋</div>
-    <h3 id="start-title" style="font-size:1.5rem; color:#1f2937; margin-bottom:10px;">ISO 42001 Audio-Trainer</h3>
+    <h3 id="start-title" style="font-size:1.5rem; color:#1f2937; margin-bottom:10px;">KI-Management auf Englisch</h3>
     <p id="start-subdesc" style="color:#6b7280; margin-bottom:8px;">Englischer Begriff wird vorgelesen → Wähle die deutsche Bedeutung</p>
-    <p style="color:#9ca3af; font-size:0.85rem; margin-bottom:30px;">Stelle sicher, dass dein Ton aktiviert ist.</p>
+    <p style="color:#455468; font-size:1rem; margin-bottom:30px;">Vorlesen funktioniert mit der Sprachausgabe deines Geräts. Du kannst auch ohne Ton üben.</p>
     <button class="start-btn" onclick="startGame()">▶ Training starten</button>
   </div>
 
@@ -245,8 +244,8 @@ import Layout from '../layouts/Layout.astro';
       { t: "AIMS Scope Document", d: "Geltungsbereich-Dokument (+: Scope-Dokument)" },
       { t: "Analysis", d: "Analyse / Auswertung" },
       { t: "Annex A", d: "Normativer Referenzkatalog" },
-      { t: "Annex B", d: "Informative Leitlinien" },
-      { t: "Annex C.2", d: "Risikoquellen und KI-Risiken" },
+      { t: "Annex B", d: "Normative Anleitung zur Umsetzung der KI-Maßnahmen" },
+      { t: "Annex C.2", d: "Mögliche Ziele im Umgang mit KI" },
       { t: "Annex A.4", d: "Ressourcen für KI-Systeme" },
       { t: "Annex D.2", d: "Integration mit anderen ISO-Normen" },
       { t: "Audit", d: "Prüfung / Systematische Überprüfung" },
@@ -394,7 +393,7 @@ import Layout from '../layouts/Layout.astro';
       { t: "Outcome", d: "Ergebnis / Resultat / Output" },
       { t: "Outsourced Process", d: "Ausgelagerter Prozess / Fremdvergebener Prozess" },
       { t: "Overfitting / Underfitting", d: "Überanpassung / Unteranpassung" },
-      { t: "PDCA-Zyklus", d: "Plan-Do-Check-Act / Deming-Zyklus" },
+      { t: "PDCA cycle", d: "Planen, umsetzen, prüfen, verbessern" },
       { t: "Planning of changes", d: "Änderungsplanung / Change Management" },
       { t: "Presumption of Conformity", d: "Konformitätsvermutung / Vermutete Normkonformität" },
       { t: "Preventive Action", d: "Vorbeugemaßnahme / Präventivmaßnahme" },
@@ -430,7 +429,7 @@ import Layout from '../layouts/Layout.astro';
       { t: "Robustness", d: "Robustheit / Widerstandsfähigkeit" },
       { t: "Root Cause Analysis", d: "Ursachenanalyse / Grundursachenermittlung" },
       { t: "Scope", d: "Geltungsbereich / Anwendungsbereich" },
-      { t: "Shall / Should / May", d: "Muss / Sollte / Kann – Normsprache" },
+      { t: "Shall / Should / May", d: "Muss / sollte / darf (Anforderung, Empfehlung, Erlaubnis)" },
       { t: "Stage 1 Audit / Stage 2 Audit", d: "Stufe-1-Audit / Stufe-2-Audit" },
       { t: "Stakeholder", d: "Interessengruppe / Anspruchsgruppe" },
       { t: "Statement of Applicability", d: "Erklärung zur Anwendbarkeit (SoA)" },
@@ -666,12 +665,12 @@ import Layout from '../layouts/Layout.astro';
       // Module Description
       var desc = document.getElementById('module-desc');
       if (tab === 'iso') {
-        desc.innerHTML = '<strong>ISO 42001 Fachvokabeln:</strong> Rund 200 englische KI-Management-Begriffe aus der ISO 42001 Norm – mit Audioaussprache und deutschen Übersetzungen. Ideal zur Zertifizierungsvorbereitung.';
+        desc.innerHTML = '<strong>KI-Management und ISO/IEC 42001</strong> · 242 englische Begriffe rund um die Norm und ihre Anwendung. Die Übersetzungen sind Lernhilfen von David Mirga.';
         document.getElementById('start-icon').innerText = '📋';
-        document.getElementById('start-title').innerText = 'ISO 42001 Audio-Trainer';
+        document.getElementById('start-title').innerText = 'KI-Management auf Englisch';
         document.getElementById('start-subdesc').innerText = 'Englischer Begriff wird vorgelesen → Wähle die deutsche Bedeutung';
       } else {
-        desc.innerHTML = '<strong>Hilfsvokabeln – Business English (Modul 1–6):</strong> Rund 165 englische Verben, Nomen und Adjektive aus dem Business-Kontext – falls dein Englisch etwas eingerostet ist.';
+        desc.innerHTML = '<strong>Geschäftsenglisch</strong> · 166 Wörter für den Berufsalltag.';
         document.getElementById('start-icon').innerText = '🇬🇧';
         document.getElementById('start-title').innerText = 'Business English Trainer';
         document.getElementById('start-subdesc').innerText = 'Englisches Wort wird vorgelesen → Wähle die deutsche Bedeutung';
@@ -686,7 +685,7 @@ import Layout from '../layouts/Layout.astro';
     // AUDIO
     // ============================================================
     function speakEnglish(text) {
-      if ('speechSynthesis' in window) {
+      if (window.speechSynthesis && window.SpeechSynthesisUtterance) {
         window.speechSynthesis.cancel();
         var utterance = new SpeechSynthesisUtterance(text);
         utterance.lang = 'en-US';
@@ -712,12 +711,14 @@ import Layout from '../layouts/Layout.astro';
     function startGame() {
       document.getElementById('start-screen').style.display = 'none';
       document.getElementById('quiz-interface').style.display = 'block';
+      if (!document.getElementById('question-label')) rebuildQuizUI();
       document.getElementById('question-label').innerText =
         activeTab === 'iso' ? 'Englischer Fachbegriff' : 'Englisch';
       initApp();
     }
 
     function initApp() {
+      if (!document.getElementById('mode-indicator')) rebuildQuizUI();
       mistakes = [];
       markedItems = [];
       currentPool = fullDatabase.slice();
@@ -738,6 +739,7 @@ import Layout from '../layouts/Layout.astro';
 
     function startRound(modeTitle) {
       score = 0;
+      document.getElementById('score').innerText = '0';
       questionIndex = 0;
       shuffle(currentPool);
       document.getElementById('mode-indicator').innerText = modeTitle;
@@ -763,12 +765,10 @@ import Layout from '../layouts/Layout.astro';
       speakEnglish(currentQuestion.t);
 
       var answers = [currentQuestion.d];
-      var wrongAnswer, safety = 0;
-      do {
-        wrongAnswer = fullDatabase[Math.floor(Math.random() * fullDatabase.length)].d;
-        safety++;
-      } while (wrongAnswer === currentQuestion.d && safety < 100);
-      answers.push(wrongAnswer);
+      var alternatives = fullDatabase.filter(function(item) {
+        return !item.d.includes(currentQuestion.d) && !currentQuestion.d.includes(item.d);
+      });
+      answers.push(alternatives[Math.floor(Math.random() * alternatives.length)].d);
       shuffle(answers);
 
       var container = document.getElementById('options-container');
@@ -780,6 +780,7 @@ import Layout from '../layouts/Layout.astro';
           '<span style="font-weight:900;font-size:1.2rem;color:#667eea;margin-right:12px;min-width:25px;">' + letter + '</span>' +
           '<span>' + ans + '</span>';
         var isCorrect = (ans === currentQuestion.d);
+        btn.dataset.correct = String(isCorrect);
         btn.onclick = function() { checkAnswer(btn, isCorrect); };
         container.appendChild(btn);
       });
@@ -812,7 +813,7 @@ import Layout from '../layouts/Layout.astro';
         btn.classList.add('wrong');
         mistakes.push(currentQuestion);
         buttons.forEach(function(b) {
-          if (b.innerText.indexOf(currentQuestion.d) !== -1) b.classList.add('correct');
+          if (b.dataset.correct === 'true') b.classList.add('correct');
         });
       }
       document.getElementById('next-btn').style.display = 'block';

@@ -8,15 +8,15 @@ export function edition(file:string) {
   s=s.replace(/<nav class="navlinks"[^>]*>.*?<\/nav>/s, original=>{
     const current=original.match(/aria-current="page" href="([^"]+)"/)?.[1];
     return current?mainNav.replace('href="'+current+'"','aria-current="page" href="'+current+'"'):mainNav;
-  }).replace('<a href="/ueber-den-autor/">David Mirga</a>','<a href="/ueber-den-autor/">David Mirga</a><a href="/einstieg/">Erste Schritte</a><a href="/auswahl/">Über die Auswahl</a>');
+  }).replace('<a href="/ueber-den-autor/">David Mirga</a>','<a href="/ueber-den-autor/">David Mirga</a><a href="/einstieg/">Erste Schritte</a><a href="/auswahl/">Was bedeuten Top 100 und Top 600?</a>');
   if(file.startsWith('az-')){
     s=s.replace(/<a href="([^"]+)" class="">([^<]*)<span class="dm-auswahl">Top 600<\/span>/g,(all,href,label)=>selected.has(href)?'<a href="'+href+'" class="">'+label+'<span class="dm-auswahl gold">Top 100</span>':all);
   }
   if(s.includes('<article class="paper"') && s.includes('<span class="dm-auswahl">Top 600</span>')){
     const canonical=s.match(/rel="canonical" href="https:\/\/kilexikon.com([^"]+)"/)?.[1]||'';
     const gold=selected.has(canonical), rank=gold?'100':'600';
-    const copy=gold?'Für den Einstieg in Gespräche über KI. Dieser Begriff gehört auch zu den Top 600.':'Dieser Begriff gehört zur erweiterten Auswahl für Alltag, Beruf und Technik. Du findest hier ein Beispiel und einen Quellenhinweis.';
-    const badge='<details class="rank'+(gold?' gold':'')+'"><summary aria-label="Top '+rank+' – Auswahl erklären"><span>Top '+rank+'</span><span class="rank-info" aria-hidden="true">i</span></summary><div class="rank-pop"><strong>'+(gold?'Top 100 zum Mitreden':'Top 600 zum Vertiefen')+'</strong><p>'+copy+'</p><a href="/auswahl/#top-'+rank+'">Wie wählen wir die Begriffe aus? →</a></div></details>';
+    const copy=gold?'Eines der 100 wichtigsten Wörter für den Einstieg. Es gehört auch zu den Top 600.':'Zu diesem Begriff findest du auch ein Beispiel und eine Quelle.';
+    const badge='<details class="rank'+(gold?' gold':'')+'"><summary aria-label="Top '+rank+' – Auswahl erklären"><span>Top '+rank+'</span><span class="rank-info" aria-hidden="true">i</span></summary><div class="rank-pop"><strong>'+(gold?'Top 100 zum Mitreden':'Top 600 zum Vertiefen')+'</strong><p>'+copy+'</p><a href="/auswahl/#top-'+rank+'">Was bedeuten Top 100 und Top 600? →</a></div></details>';
     s=s.replace('<span class="dm-auswahl">Top 600</span>','').replace(/<h1>.*?<\/h1>/s,title=>'<div class="term-head">'+title+badge+'</div>').replace('</body>','<script src="/edition/auswahl.js"></script></body>');
   }
   if(file.startsWith('wort-')||file.startsWith('ki-2027-')){
@@ -28,5 +28,5 @@ export function edition(file:string) {
       return '<script type="application/ld+json">'+JSON.stringify(obj).replace(/</g,'\\u003c')+'</script>';
     });
   }
-  return s
+  return s.replace('>Werkzeuge</a>', '>Die Top KI-Tools 2026</a>').replace('>ISO 42001 Trainer</a>', '>Englisch üben · ISO 42001</a>')
 }

@@ -76,6 +76,7 @@ function render(scroll=false){
  const step=area.value==='Top'?50:area.value==='Schnellstart'?10:25;
  const pages=Math.max(1,Math.ceil(hits.length/step));
  page=Math.min(pages,Math.max(1,Number.isSafeInteger(page)?page:1));
+ $('#tools2026').hidden=area.value!=='Werkzeuge'||page!==1||!!letter||!!query.trim();
  pageChoice(step,pages);const i=(page-1)*step;
  $('#results').replaceChildren();
  for(const {x,score} of hits.slice(i,i+step)){let a=document.createElement('a');a.className='entry';a.href=urls[x.id];for(let [tag,v] of [['small',(x.top?(x.start?'Top 100 · ':'Top 600 · '):'')+(area.value==='Schnellstart'?x.thema100:area.value==='Top'?x.auswahl:(x.rubrik||x.art))+(score===4?' · Im Text':score===2?' · Verwandter Ausdruck':'')],['h3',x.titel+' →'],['p',x.text]]){let el=document.createElement(tag);el.textContent=v;a.append(el)}$('#results').append(a)}
@@ -114,9 +115,11 @@ function run(scroll=false){
  if(basic&&topic.value)hits=hits.filter(({x})=>x.thema100===topic.value);
  if(top&&group.value)hits=hits.filter(({x})=>x.auswahl===group.value);
  document.querySelectorAll('.navlinks a').forEach(a=>{if(top?a.hasAttribute('data-top'):basic?a.hasAttribute('data-start'):a.getAttribute('href')==='/suche/')a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
- const title=basic?'Top 100 KI-Begriffe zum Mitreden':top?'Top 600 KI-Begriffe':'Begriffe nachschlagen';
+ const tools=area.value==='Werkzeuge';
+ const title=tools?'Die Top KI-Tools 2026':basic?'Top 100 KI-Begriffe zum Mitreden':top?'Top 600 KI-Begriffe':'Begriffe nachschlagen';
  $('h1').textContent=title; document.title=title+' · KI-Lexikon';
- $('#guide').textContent=basic?'Zehn Themen mit je zehn Begriffen. Wähle ein Thema oder suche direkt nach einem Wort.':top?'Wähle einen Anfangsbuchstaben, eine Gruppe oder suche direkt in den 600 Begriffen.':'Gib ein Wort ein oder wähle einen Anfangsbuchstaben.';
+ $('#selection').hidden=tools;
+ $('#guide').textContent=tools?'Alle Einträge zu Tools, Anbietern und Technik durchsuchen':basic?'Zehn Themen mit je zehn Begriffen. Wähle ein Thema oder suche direkt nach einem Wort.':top?'Wähle einen Anfangsbuchstaben, eine Gruppe oder suche direkt in den 600 Begriffen.':'Gib ein Wort ein oder wähle einen Anfangsbuchstaben.';
  updateLetters(top,basic);
  if(!query.trim()){
   if(basic) hits.sort((a,b)=>a.x.folge100-b.x.folge100);
