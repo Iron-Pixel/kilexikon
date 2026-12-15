@@ -28,5 +28,5 @@ export function edition(file:string) {
       return '<script type="application/ld+json">'+JSON.stringify(obj).replace(/</g,'\\u003c')+'</script>';
     });
   }
-  return s.replace('>Werkzeuge</a>', '>Die Top KI-Tools 2026</a>').replace('>ISO 42001 Trainer</a>', '>Englisch üben · ISO 42001</a>')
+  return s.replace('</head>', '<link rel="stylesheet" href="/edition/klassisch.css"><script src="/edition/klassisch.js"></script></head>').replace('>Werkzeuge</a>', '>Die Top KI-Tools 2026</a><button type="button" data-layout-toggle hidden>Klassische Ansicht</button>').replace('>ISO 42001 Trainer</a>', '>Englisch üben · ISO 42001</a>')
 }

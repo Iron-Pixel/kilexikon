@@ -1,0 +1,56 @@
+/* Das gleiche Lexikon in der klassischen, kompakten Darstellung. */
+body button[data-layout-toggle], body button.layout-back {
+  font:600 1rem/1.35 "Segoe UI",system-ui,sans-serif;
+  min-height:44px; padding:.48rem .9rem; border:1px solid currentColor;
+  border-radius:7px; color:inherit; background:transparent; cursor:pointer;
+  max-width:100%; vertical-align:middle; white-space:normal;
+}
+body button[data-layout-toggle]:hover, body button.layout-back:hover {text-decoration:underline;text-underline-offset:.2em}
+body button[data-layout-toggle]:focus-visible, body button.layout-back:focus-visible {outline:3px solid currentColor;outline-offset:3px}
+body button.layout-back {background:white;color:#43317e;border-color:white}
+body button.layout-back[hidden],body button[data-layout-toggle][hidden] {display:none!important}
+html.klassisch {
+  --dm-serif:"Segoe UI",system-ui,sans-serif;
+  --dm-width:1160px; --dm-radius:8px; --dm-space:clamp(1rem,2.5vw,1.75rem);
+}
+html.klassisch:not(.dm-dark) {
+  --dm-paper:#f6f7fb;--dm-page:white;--dm-line:#c5cce0;--dm-bronze:#493687;
+  --dm-parchment:#edf0fd;--dm-muted:#424961;--dm-navy:#222943;--dm-navy-light:#393778;
+}
+html.klassisch body .dm-top,html.klassisch body>header {
+  background:linear-gradient(135deg,#4559b5,#68418b);color:white;
+}
+html.klassisch body .dm-top .dm-bar {border:none;padding-block:.85rem}
+html.klassisch .dm-top :is(.dm-brand,.dm-brand span,.dm-brand svg,.navlinks a,#dm-theme) {color:white}
+html.klassisch .dm-top .navlinks a:is(:hover,[aria-current]) {background:#30275e;color:white}
+html.klassisch .dm-end {background:#28274a;color:white}
+html.klassisch body main :is(h1,h2,h3,.hand,.word) {font-family:var(--dm-serif);letter-spacing:normal}
+html.klassisch body main h1 {font-size:clamp(1.7rem,3.8vw,2.55rem);line-height:1.2}
+html.klassisch body.dm-home .stage {background:linear-gradient(135deg,#4559b5,#68418b);border:0;color:white}
+html.klassisch .dm-home .stage .hero {display:block;text-align:center;padding:1.2rem 0 1.65rem;max-width:780px}
+html.klassisch .dm-home .stage :is(.deck,.kicker,.dm-update,.browse) {display:none}
+html.klassisch .dm-home .stage h1 {margin:0;color:white}
+html.klassisch .dm-home .stage h1 br {display:none}
+html.klassisch .dm-home .stage h1 em {color:white;font-style:normal}
+html.klassisch .dm-home .stage h1 em::before {content:" "}
+html.klassisch .dm-home .stage .dm-platform {color:white;margin:.6rem auto 1rem}
+html.klassisch .dm-home .stage form {margin:auto;box-shadow:none}
+html.klassisch .dm-home .register {border:0;padding:1.15rem 0}
+html.klassisch .dm-home .register div {display:grid;grid-template-columns:repeat(auto-fit,minmax(46px,1fr));gap:.5rem}
+html.klassisch:not(.dm-dark) .dm-home .register a {background:white;color:#413585;border:1px solid #989fcb;font-weight:600}
+html.klassisch:not(.dm-dark) .dm-home .register a:hover {background:#493687;color:white}
+html.klassisch .dm-home .paths {padding:1rem 0 1.75rem}
+html.klassisch body:not(.dm-home) :is(.paper,.entry,.grid .tile:nth-child(n)) {border-radius:8px;box-shadow:none}
+html.klassisch body main .entry {padding:.8rem 1rem}
+html.klassisch body main .entry h3 {margin:.1rem 0;font-size:1.16rem}
+html.klassisch:not(.dm-dark) body main :is(.entry h3,.tile h2,.term-head h1) {color:#423485}
+html.klassisch body:not(.dm-home) main.shell {padding-block:1.1rem}
+html.klassisch body main .hero.mini .art {display:none}
+html.klassisch body main .hero.mini {display:block}
+@media(max-width:810px){
+  html.klassisch body .dm-top .dm-bar {gap:.6rem}
+  html.klassisch body .dm-top .layout-back {flex-basis:100%}
+}
+html.klassisch .dm-home .stage .intro {margin:.5rem auto 1rem;color:white}
+html.klassisch .dm-home .stage .intro a strong {color:white}
+html.klassisch .dm-home .stage .dm-platform {margin-bottom:0}
