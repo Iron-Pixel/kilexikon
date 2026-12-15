@@ -138,10 +138,22 @@ function run(scroll=false){
  if(top&&group.value)hits=hits.filter(({x})=>x.auswahl===group.value);
  document.querySelectorAll('.navlinks a').forEach(a=>{if(top?a.hasAttribute('data-top'):basic?a.hasAttribute('data-start'):a.getAttribute('href')==='/suche/')a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
  const tools=area.value==='Werkzeuge';
- const title=selected?'Tools · '+selected[0]:tools?'Die Top KI-Tools 2026':basic?'Top 100 KI-Begriffe zum Mitreden':top?'Top 600 KI-Begriffe':'Begriffe nachschlagen';
+ const title=selected?'Tools · '+selected[0]:tools?'Die Top KI-Tools 2026':basic?'Top 100 KI-Begriffe':top?'Top 600 KI-Begriffe':'Begriffe nachschlagen';
  $('h1').textContent=title; document.title=title+' · KI-Lexikon';
- $('#selection').hidden=tools;
- $('#guide').textContent=selected?'Zehn ausgewählte Werkzeuge für diesen Bereich. Links mit ↗ öffnen eine externe Seite.':tools?'Alle Einträge zu Tools, Anbietern und Technik durchsuchen':basic?'Zehn Themen mit je zehn Begriffen. Wähle ein Thema oder suche direkt nach einem Wort.':top?'Wähle einen Anfangsbuchstaben, eine Gruppe oder suche direkt in den 600 Begriffen.':'Gib ein Wort ein oder wähle einen Anfangsbuchstaben.';
+ const guide=$('#guide');
+ const selection=$('#selection');
+ selection.hidden=tools;
+ selection.textContent=basic||top?'Wie wurden die Begriffe ausgewählt?':'Was bedeuten Top 100 und Top 600?';
+ if(basic||top){
+   const teaser=document.createElement('strong');
+   teaser.textContent=basic?'Die wichtigsten KI-Begriffe zum Mitreden und Verstehen.':'Für alle, die bei KI genauer Bescheid wissen wollen.';
+   const explanation=basic
+     ? 'Diese 100 Begriffe begegnen dir im Beruf, in den Nachrichten und im Alltag immer wieder. In zehn Themen lernst du zum Beispiel, was ein Prompt ist und warum ein Chatbot manchmal Fakten erfindet.'
+     : 'Die Top 600 enthalten die Top 100 und 500 weitere Begriffe, die in der KI-Debatte und in verschiedenen Berufen wichtig sind. Zu jedem Begriff findest du eine Erklärung, ein Praxisbeispiel und eine Quelle zum Weiterlesen.';
+   guide.replaceChildren(teaser,document.createElement('br'),explanation);
+ }else{
+   guide.textContent=selected?'Zehn ausgewählte Werkzeuge für diesen Bereich. Links mit ↗ öffnen eine externe Seite.':tools?'Alle Einträge zu Tools, Anbietern und Technik durchsuchen':'Gib ein Wort ein oder wähle einen Anfangsbuchstaben.';
+ }
  updateLetters(top,basic);if(inTools)alphabet.hidden=true;
  if(!query.trim()){
   if(basic) hits.sort((a,b)=>a.x.folge100-b.x.folge100);
