@@ -19,5 +19,14 @@ export function edition(file:string) {
     const badge='<details class="rank'+(gold?' gold':'')+'"><summary aria-label="Top '+rank+' – Auswahl erklären"><span>Top '+rank+'</span><span class="rank-info" aria-hidden="true">i</span></summary><div class="rank-pop"><strong>'+(gold?'Top 100 zum Mitreden':'Top 600 zum Vertiefen')+'</strong><p>'+copy+'</p><a href="/auswahl/#top-'+rank+'">Wie wählen wir die Begriffe aus? →</a></div></details>';
     s=s.replace('<span class="dm-auswahl">Top 600</span>','').replace(/<h1>.*?<\/h1>/s,title=>'<div class="term-head">'+title+badge+'</div>').replace('</body>','<script src="/edition/auswahl.js"></script></body>');
   }
+  if(file.startsWith('wort-')||file.startsWith('ki-2027-')){
+    const canonical=s.match(/rel="canonical" href="([^"]+)"/)?.[1];
+    if(canonical)s=s.replace(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/,(_,body)=>{
+      const obj=JSON.parse(body);
+      obj.url=canonical; obj.inLanguage='de';
+      obj.inDefinedTermSet={...obj.inDefinedTermSet,url:'https://kilexikon.com/'};
+      return '<script type="application/ld+json">'+JSON.stringify(obj).replace(/</g,'\\u003c')+'</script>';
+    });
+  }
   return s
 }
