@@ -8,7 +8,7 @@ export function edition(file:string) {
   s=s.replace(/<nav class="navlinks"[^>]*>.*?<\/nav>/s, original=>{
     const current=original.match(/aria-current="page" href="([^"]+)"/)?.[1];
     return current?mainNav.replace('href="'+current+'"','aria-current="page" href="'+current+'"'):mainNav;
-  }).replace('<a href="/ueber-den-autor/">David Mirga</a>','<a href="/ueber-den-autor/">David Mirga</a><a href="/einstieg/">Erste Schritte</a><a href="/auswahl/">Was bedeuten Top 100 und Top 600?</a>');
+  }).replace('<a href="/ueber-den-autor/">David Mirga</a>','<a href="/ueber-den-autor/">Über den Autor</a><a href="/einstieg/">Erste Schritte</a><a href="/auswahl/">Was bedeuten Top 100 und Top 600?</a>');
   if(file.startsWith('az-')){
     s=s.replace(/<a href="([^"]+)" class="">([^<]*)<span class="dm-auswahl">Top 600<\/span>/g,(all,href,label)=>selected.has(href)?'<a href="'+href+'" class="">'+label+'<span class="dm-auswahl gold">Top 100</span>':all);
   }
