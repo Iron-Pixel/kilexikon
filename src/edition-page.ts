@@ -6,6 +6,18 @@ const mainNav = '<nav class="navlinks" aria-label="Lexikon"><a href="/suche/">A�
 const selected = new Set(hundred);
 export function edition(file:string) {
   let s=readFileSync('src/edition/'+file,'utf8');
+  if(file==='fachjargon.txt'||file.startsWith('fach-')){
+    const overview=file==='fachjargon.txt';
+    const end=overview?'</article></section>':'</header>';
+    const note=overview
+      ? 'Die 36 Arbeitsbereiche, Begriffe und Tools sind eine redaktionelle Auswahl zur Orientierung. Sie decken nicht alle Berufe und Anwendungen ab. Die Nennung eines Tools ist keine Kaufempfehlung.'
+      : 'Die Begriffe und Beispiele bieten einen Einstieg in diesen Arbeitsbereich. Die redaktionelle Auswahl erhebt keinen Anspruch auf Vollständigkeit.';
+    s=s.replace(end,'<p class="selection-note"><strong>Zur Auswahl</strong> · '+note+'</p>'+end)
+      .replace(/(<h2>Top 10 Tools<\/h2><p>.*?)<\/p>/,'$1 Die Nennung eines Tools ist keine Kaufempfehlung. Funktionen und Preise können sich ändern.</p>');
+  }
+  if(file==='auswahl.txt'){
+    s=s.replace('</h1>','</h1><p class="selection-note">Die Top 100 und Top 600 sind eine redaktionelle Auswahl zur Orientierung. Sie erheben keinen Anspruch auf Vollständigkeit und sind keine wissenschaftlich ermittelte Rangliste.</p>');
+  }
   s=s.replace(/<nav class="navlinks"[^>]*>.*?<\/nav>/s, original=>{
     const current=original.match(/aria-current="page" href="([^"]+)"/)?.[1];
     return current?mainNav.replace('href="'+current+'"','aria-current="page" href="'+current+'"'):mainNav;

@@ -279,9 +279,10 @@ function run(scroll=false){
    const explanation=basic
      ? 'Diese 100 Begriffe begegnen dir im Beruf, in den Nachrichten und im Alltag immer wieder. In zehn Themen lernst du zum Beispiel, was ein Prompt ist und warum ein Chatbot manchmal Fakten erfindet.'
      : 'Die Top 600 enthalten die Top 100 und 500 weitere Begriffe, die in der KI-Debatte und in verschiedenen Berufen wichtig sind. Zu jedem Begriff findest du eine Erklärung, ein Praxisbeispiel und eine Quelle zum Weiterlesen.';
-   guide.replaceChildren(teaser,document.createElement('br'),explanation);
+   guide.replaceChildren(teaser,document.createElement('br'),explanation+' Die Liste ist eine redaktionelle Auswahl und keine Rangliste.');
  }else{
-   guide.textContent=selected?'Zehn ausgewählte Werkzeuge für diesen Bereich. Links mit ↗ öffnen eine externe Seite.':tools?'Alle Einträge zu Tools, Anbietern und Technik durchsuchen':'Gib ein Wort ein oder wähle einen Anfangsbuchstaben.';
+   guide.textContent=selected?'Zehn ausgewählte Werkzeuge für diesen Bereich. Links mit ↗ öffnen eine externe Seite.':tools?'Hier findest du Tools, Anbieter und Technik für unterschiedliche Aufgaben.':'Gib ein Wort ein oder wähle einen Anfangsbuchstaben.';
+   if(tools) guide.append(' Die redaktionelle Auswahl ist keine vollständige Marktübersicht und keine Kaufempfehlung. Funktionen und Preise können sich ändern.');
  }
  updateLetters(top,basic);if(inTools)alphabet.hidden=true;
  if(!query.trim()){
