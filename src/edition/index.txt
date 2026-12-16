@@ -126,6 +126,17 @@ footer{padding:1.5rem 0 2.5rem;gap:1rem;flex-wrap:wrap}
 .deck{touch-action:pan-y pinch-zoom}
 .deck>.sheet{z-index:1;transform-origin:50% 80%}
 .deck>.previous-sheet{position:absolute;inset:0;pointer-events:none;z-index:0}
+.stage .tour-link{display:inline-flex;align-items:center;gap:.6rem;min-height:44px;margin-top:.7rem;font-weight:650;color:#ffda95;text-decoration:underline;text-underline-offset:.2em}
+.stage .tour-link:hover{color:white}
+.tour-link span:first-child{display:grid;place-items:center;flex:none;width:2rem;height:2rem;border-radius:50%;background:#ffda95;color:#0c1a31}
+.tour-link span:last-child{white-space:nowrap;color:white;font-weight:500}
+#rundgang{width:min(96vw,1280px,calc((100dvh - 5rem)*16/9));max-width:96vw;padding:0;border:1px solid #aa9366;border-radius:12px;background:#0c1a31;color:white}
+#rundgang::backdrop{background:rgba(4,11,23,.88)}
+#rundgang .tour-head{display:flex;justify-content:space-between;align-items:center;gap:.5rem;padding:.4rem .8rem}
+#rundgang button{background:transparent;border:none;color:#ffda95;font-weight:650;min-height:44px}
+#rundgang video{display:block;width:100%;aspect-ratio:16/9;background:black}
+html:has(#rundgang[open]){overflow:hidden}
+html.klassisch .stage .tour-link{color:white}
 </style>
 <link rel="stylesheet" href="/edition/david-mirga-c.css"><script src="/edition/ansicht.js"></script><link rel="canonical" href="https://kilexikon.com/"><link rel="icon" href="/favicon.svg"><link rel="stylesheet" href="/edition/site.css"></head>
 <body class="dm-home">
@@ -147,6 +158,7 @@ footer{padding:1.5rem 0 2.5rem;gap:1rem;flex-wrap:wrap}
 <input type="search" id="wort" name="q" placeholder="Welches Wort suchst du?" aria-label="Begriff auf Deutsch oder Englisch suchen" required>
 <button type="submit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M15 15l7 7"/></svg>Suchen</button>
 </form>
+<a class="tour-link" href="/rundgang/ki-lexikon.mp4"><span aria-hidden="true">▶</span>Video-Rundgang starten <span>1:28 Min.</span></a>
 <nav class="choose-path" aria-label="Dein Einstieg">
 <a href="/einstieg/"><strong>Ich bin neu bei KI</strong><span>Was ist ChatGPT? Was ist ein Prompt?</span></a>
 <a href="/top-100/"><strong>Ich möchte mitreden</strong><span>Die 100 wichtigsten Begriffe kennenlernen</span></a>
@@ -349,6 +361,31 @@ if (deck) {
       scheduleHint();
     }, {threshold:[0,.45]});
     observer.observe(deck);
+  }
+}
+</script>
+<dialog id="rundgang" aria-label="Rundgang durch das KI-Lexikon">
+  <div class="tour-head"><strong>KI-Lexikon</strong><button type="button" autofocus>Schließen ×</button></div>
+  <video controls playsinline preload="none" aria-label="Rundgang durch das KI-Lexikon mit eingeblendeten Untertiteln"></video>
+</dialog>
+<script>
+{
+  const link = document.querySelector('.tour-link');
+  const dialog = document.getElementById('rundgang');
+  const film = dialog.querySelector('video');
+  if (dialog.showModal && film.canPlayType('video/mp4')) {
+    link.setAttribute('aria-haspopup', 'dialog');
+    link.addEventListener('click', event => {
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      dialog.showModal();
+      if (!film.src) film.src = link.href;
+      film.play().catch(() => {
+        if (dialog.open && film.error) location.assign(link.href);
+      });
+    });
+    dialog.querySelector('button').addEventListener('click', () => dialog.close());
+    dialog.addEventListener('close', () => film.pause());
   }
 }
 </script>
