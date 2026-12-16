@@ -11,6 +11,10 @@ export function edition(file:string) {
     return current?mainNav.replace('href="'+current+'"','aria-current="page" href="'+current+'"'):mainNav;
   }).replace('<a href="/ueber-den-autor/">David Mirga</a>','<a href="/ueber-den-autor/">Über den Autor</a><a href="/einstieg/">Erste Schritte</a><a href="/auswahl/">Was bedeuten Top 100 und Top 600?</a>');
   if(file.startsWith('az-')){
+    const letter=file.slice(3,-4);
+    const label=letter==='0'?'mit Zahlen':'mit '+letter;
+    s=s.replace(/<title>.*?<\/title>/,'<title>KI-Begriffe '+label+' · KI-Lexikon</title>')
+       .replace(/<meta name="description" content="[^"]*">/, '<meta name="description" content="KI-Begriffe '+label+' von A bis Z nachschlagen. Die Markierungen zeigen, welche Begriffe zu den Top 100 und Top 600 gehören.">');
     s=s.replace(/<a href="([^"]+)" class="">([^<]*)<span class="dm-auswahl">Top 600<\/span>/g,(all,href,label)=>selected.has(href)?'<a href="'+href+'" class="">'+label+'<span class="dm-auswahl gold">Top 100</span>':all);
   }
   if(s.includes('<article class="paper"') && s.includes('<span class="dm-auswahl">Top 600</span>')){
@@ -29,5 +33,6 @@ export function edition(file:string) {
       return '<script type="application/ld+json">'+JSON.stringify(obj).replace(/</g,'\\u003c')+'</script>';
     });
   }
+  s=s.replaceAll('/suche/?bereich=Schnellstart"', '/top-100/"').replaceAll('/suche/?bereich=Top"', '/top-600/"');
   return s.replace('<div class="dm-end" role="contentinfo">', match=>match+partnerLinks).replace('</head>', '<link rel="stylesheet" href="/edition/klassisch.css"><script src="/edition/klassisch.js"></script></head>').replace('>Werkzeuge</a>', '>Die Top KI-Tools 2026</a><button type="button" data-layout-toggle hidden>Klassische Ansicht 2025</button>').replace('>ISO 42001 Trainer</a>', '>Englisch üben · ISO 42001</a>')
 }

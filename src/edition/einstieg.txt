@@ -36,7 +36,7 @@
 <p>Was ist ein Prompt? Was macht ein Chatbot? Such dir aus 100 Begriffen ein Wort aus und lies die Erklärung oder hör sie dir an.</p><b>Zu den 100 Begriffen zum Mitreden →</b></a>
 <a class="tile" href="/fachjargon/"><small>Berufe &amp; Themen</small><h2>Im Job mitreden</h2>
 <p>Wähle deinen Bereich, etwa Verkauf oder Pflege. An Beispielen aus dem Arbeitsalltag erfährst du, was die Fachwörter bedeuten.</p><b>Meinen Bereich finden →</b></a>
-<a class="tile" href="https://www.caie.at/de/kurse/angst-vor-jobverlust-ki" target="_blank" rel="noopener noreferrer"><small>Beruf und Zukunft</small><h2>Angst vor KI</h2><p>Was ändert sich in deinem Beruf? Zwei Übungen helfen dir bei der Orientierung.</p><b>Zum Ratgeber auf caie.at ↗</b></a>
+<a class="tile" href="https://www.caie.at/de/kurse/angst-vor-jobverlust-ki" target="_blank" rel="noopener noreferrer"><small>Ratgeber von David Mirga</small><h2>Angst vor Jobverlust wegen KI?</h2><p>Was ändert sich in deinem Beruf? Zwei Übungen helfen dir bei der Orientierung.</p><b>Zum Ratgeber auf caie.at ↗</b></a>
 </div>
 <p>Lieber stöbern? <a href="/suche/?bereich=Top">Top 600 KI-Begriffe ansehen</a></p>
 </div></main><div class="dm-end" role="contentinfo"><div class="dm-row"><a href="/">KI-Lexikon</a><a href="/ueber-den-autor/">David Mirga</a><a href="/buecher/">Bücher</a><a href="/suche/?bereich=Werkzeuge">Werkzeuge</a><a href="/lernen/">ISO 42001 Trainer</a><a href="/begriff-vorschlagen/">Begriff vorschlagen</a><a href="/kontakt/">Kontakt</a><a href="/credits/">Credits</a><a href="/changelog/">Änderungen</a><a href="/impressum/">Impressum</a><a href="/datenschutz/">Datenschutz</a></div></div></body></html>

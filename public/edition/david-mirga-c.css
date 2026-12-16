@@ -99,7 +99,11 @@ body:not(.dm-home) button,body:not(.dm-home) input,body:not(.dm-home) select{fon
 @media(max-width:480px){.dm-top .dm-bar{gap:.65rem .35rem}.dm-top #dm-theme{font-size:.92rem;padding:.45rem}.dm-top .dm-brand{font-size:1.22rem;gap:.36rem}.dm-top .dm-brand svg{width:1.8rem}}
 @media(max-width:375px){.dm-top #dm-theme span{display:none}.dm-top .dm-brand{font-size:1.09rem}.dm-top .dm-brand span{font-size:.82rem}}
 @media screen and (forced-colors:none){
-html.dm-dark{color-scheme:dark;--dm-line:#596982;--dm-ribbon:#deb56e;--dm-bronze:#f3ce88;--dm-muted:#cbd5e3;--line:#596982;--muted:#cbd5e3;--text:#f7f2e8;--focus:#ffdc95;background:#0a1424}
+html.dm-dark{color-scheme:dark;
+ --dm-page:#15263e;--dm-parchment:#223651;
+ --dm-line:#596982;--dm-ribbon:#deb56e;--dm-bronze:#f3ce88;--dm-muted:#cbd5e3;--line:#596982;--muted:#cbd5e3;--text:#f7f2e8;--focus:#ffdc95;background:#0a1424}
+html.dm-dark body:not(.dm-home) main :is(.entry h3,.paper .lead){color:#f7f2e8}
+html.dm-dark body:not(.dm-home) main :is(.controls>summary,.controls[open]>summary,.example,.prompt,.banner,.dashboard.panel){color:#f8eaca}
 html.dm-dark body{background:#0a1424;color:#f7f2e8}
 html.dm-dark body main :is(h1,h2,h3,h4,p,li,small,summary,label,.legend,.tag,.crumb,.fine,.muted,.hand,.word,.lead,.route,.example,.intro strong,.meta,blockquote,.prompt,.entry,.sheet,.first,.tile,.register,.box,.sources,.controls,.player,.dashboard,.panel){color:#f7f2e8}
 html.dm-dark body main :is(a,a:hover,a b,a small,.tile b,.meta,.route i,.tag,.word,.kicker,.crumb a,.entry small,.sheet a,.register a,.tile small,.box a){color:#ffda93;text-decoration-color:#e4b761}

@@ -52,6 +52,7 @@ window.Lesen=(()=>{
   const running=queue.length>0;
   start.hidden=!page.length;start.disabled=!available.length;
   pause.disabled=stop.disabled=!running;
+  document.querySelectorAll('[data-reading-stop]').forEach(button=>{button.disabled=!running});
   back.disabled=!running||n===0;forward.disabled=!running||n+1>=queue.length;
   pause.textContent=held?'Fortsetzen':'Pause';
   if(highlight)highlight.classList.remove('spielend');
@@ -98,6 +99,11 @@ window.Lesen=(()=>{
  function buttons(box,x){
   const row=document.createElement('div');row.className='actions lesen';
   row.append(action('Begriff anhören',()=>read([x],'wort'),title(x)),action('Mit Erklärung anhören',()=>read([x]),title(x)));
+  const halt=document.createElement('button');
+  halt.type='button';halt.className='secondary';halt.dataset.readingStop='';
+  halt.textContent='Stopp';halt.disabled=!queue.length;
+  halt.onclick=()=>end();
+  row.append(halt);
   const a=document.createElement('a');a.textContent='Zur Wiedergabe';a.href='#stimme';row.append(a);box.append(row)
  }
  try{

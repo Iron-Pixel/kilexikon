@@ -42,6 +42,7 @@ const jump=$('#jump');
 function first(x){const c=fold(x.titel)[0];return /[0-9]/.test(c)?'0':c}
 function linkFor(n,initial=letter){
  const u=new URL(location.href);
+ if(document.querySelector('.searchpage').dataset.collection) u.pathname='/suche/';
  for(const [k,v] of Object.entries({q:query,branche:area.value==='Werkzeuge'?industry.value:'',bereich:area.value==='Alle Bereiche'?'':area.value,gruppe:group.disabled?'':group.value,thema:topic.disabled?'':topic.value,buchstabe:initial,seite:n>1?String(n):''}))v?u.searchParams.set(k,v):u.searchParams.delete(k);
  return u
 }
@@ -125,6 +126,8 @@ function expandIndex(){
 function run(scroll=false){
  if(needFull(area.value)){topic.disabled=group.disabled=true;expandIndex();return}
  hits=find(query,area.value);
+ const register=document.querySelector('#top-register');
+ if(register) register.hidden=area.value!==document.querySelector('.searchpage').dataset.collection || !!query || !!letter || !!group.value || !!topic.value;
  const basic=area.value==='Schnellstart',top=area.value==='Top';
  const inTools=area.value==='Werkzeuge';
  industry.disabled=$('#br-filter').hidden=!inTools;
@@ -163,6 +166,8 @@ function run(scroll=false){
 }
 function restore(){
  const params=new URLSearchParams(location.search);
+ const initialMode=document.querySelector('.searchpage').dataset.collection;
+ if(initialMode && !location.pathname.startsWith('/suche/') && !params.has('bereich')) params.set('bereich',initialMode);
  for(const [el,k] of [[area,'bereich'],[topic,'thema'],[group,'gruppe'],[industry,'branche']]){el.value=params.get(k)||'';if(el.selectedIndex<0)el.selectedIndex=0}
  letter=(params.get('buchstabe')||'').toLowerCase();q.value=query=params.get('q')||'';page=Number(params.get('seite'))||1;run()
 }

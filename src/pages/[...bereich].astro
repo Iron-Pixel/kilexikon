@@ -1,10 +1,13 @@
 ---
 import { edition } from '../edition-page';
+import { collection } from '../collection';
 import paths from '../edition/routen.json';
 
 export function getStaticPaths() {
-  return Object.entries(paths).filter(([route]) => route && !route.startsWith('begriff/')).map(([route,file])=>({params:{bereich:route},props:{file}}));
+  const pages = Object.entries(paths).filter(([route]) => route && !route.startsWith('begriff/')).map(([route,file])=>({params:{bereich:route},props:{file}}));
+  return pages.concat(['top-100','top-600'].map(bereich=>({params:{bereich},props:{file:bereich}})));
 }
-const page = edition(Astro.props.file);
+const file=Astro.props.file;
+const page = file==='top-100' || file==='top-600' ? collection(file) : edition(file);
 ---
 <Fragment set:html={page} />

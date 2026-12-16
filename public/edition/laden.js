@@ -1,7 +1,7 @@
 // Immer nur den für den Einstieg benötigten Wortbestand laden.
 (()=>{
  const status=document.querySelector('#total');
- const mode=new URLSearchParams(location.search).get('bereich');
+ const mode=new URLSearchParams(location.search).get('bereich') || document.querySelector('.searchpage').dataset.collection;
  const load=path=>new Promise((resolve,reject)=>{
   const script=document.createElement('script');
   script.src='/edition/'+path; script.onload=resolve;script.onerror=reject;

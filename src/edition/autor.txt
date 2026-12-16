@@ -1,0 +1,67 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>David Mirga – Autor des KI-Lexikons | Wien</title><meta name="description" content="David Mirga ist KI-Autor und diplomierter KI-Manager aus Wien. Hier findest du seine Bücher, seine Beiträge für CAIE und die wöchentlichen KI Presse News."><link rel="stylesheet" href="/edition/stil.css"><link rel="stylesheet" href="/edition/lernen.css"><style>
+.autor{max-width:48rem;margin:0 auto;overflow-wrap:anywhere;line-height:1.65}
+.autor h1{margin:.15em 0;line-height:1.14;font-size:clamp(2.2rem,6vw,3.8rem)}
+.autor h2,.autor h3{line-height:1.3;margin:1.3em 0 .45em}
+.autor p{margin:.65em 0}
+.autor .profile-links{display:flex;flex-wrap:wrap;gap:.45rem 1.25rem;margin:1rem 0 1.6rem;border-bottom:1px solid var(--dm-line);padding-bottom:1rem}
+.autor .profile-links a,.autor summary{font-weight:700;display:inline-flex;align-items:center;min-height:44px}
+.autor details{margin:1rem 0;padding:.65rem 1rem;border:1px solid var(--dm-line);border-radius:.7rem}
+.autor summary{display:list-item;cursor:pointer;line-height:1.5;padding:.55rem 0}
+.autor li{margin:.6rem 0}
+</style><script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfilePage","url":"https://kilexikon.com/ueber-den-autor/","mainEntity":{"@type":"Person","name":"David Mirga","url":"https://www.davidmirga.com/ueber-mich","sameAs":["https://www.linkedin.com/in/david-mirga-847336134/"],"memberOf":{"@type":"Organization","name":"Center for AI and Ethics (Europe)","url":"https://www.caie.at/de/team"}}}</script><link rel="stylesheet" href="/edition/david-mirga-c.css"><script src="/edition/ansicht.js"></script><link rel="canonical" href="https://kilexikon.com/ueber-den-autor/"><link rel="icon" href="/favicon.svg"><link rel="stylesheet" href="/edition/site.css"></head><body><a class="skip" href="#inhalt">Zum Inhalt</a><div class="dm-top" role="banner"><div class="dm-bar"><a class="dm-brand" href="/" aria-label="KI-Lexikon 2027, Startseite">
+<svg viewBox="0 0 52 52" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true">
+<path d="M26 21Q19 14 4 15V41Q17 40 26 46Q35 40 48 41V15Q33 14 26 21V46M10 10Q19 10 26 17Q33 10 42 10M10 22Q18 22 21 25M10 28Q18 28 21 31M42 22Q34 22 31 25M42 28Q34 28 31 31"/>
+<path fill="currentColor" stroke="none" d="M26 0Q27 6 33 7Q27 8 26 14Q25 8 19 7Q25 6 26 0"/></svg>
+<div>KI-Lexikon<span>UPDATE 2027</span></div></a><button type="button" id="dm-theme" aria-pressed="false" hidden><span aria-hidden="true">☾</span>Dunkelmodus</button><nav class="navlinks" aria-label="Lexikon"><a href="/suche/">A–Z</a><a href="/suche/?bereich=Top" data-top>Top 600</a><a href="/fachjargon/">Berufe &amp; Fachjargon</a><a href="/kurs/">KI-Kurs</a><a href="/buecher/">Bücher</a><a href="/einstieg/" class="start-here">Erste Schritte</a></nav></div></div><main id="inhalt" class="shell"><div class="autor">
+<p class="kicker">Über den Autor</p><h1>David Mirga</h1>
+<p class="lead">Autor des KI-Lexikons und diplomierter KI-Manager aus Wien</p>
+<p>Ehrenamtliches Vorstandsmitglied beim <a href="https://www.caie.at/de/team">Center for AI and Ethics (Europe)</a> in Wien.</p>
+<div class="profile-links"><a href="https://www.davidmirga.com/">David Mirgas Website ↗</a><a href="https://www.davidmirga.com/blog">Mein KI-Blog ↗</a><a href="https://www.linkedin.com/in/david-mirga-847336134/">LinkedIn ↗</a></div>
+<article class="content-section">
+    <h2>Warum ich dieses Lexikon schreibe</h2>
+    <p>Ich habe Maurer gelernt, Unternehmen aufgebaut und später über soziale Medien Fachkräfte für Autohäuser und Werkstätten gesucht. Aus dieser Zeit habe ich eine Frage mitgenommen. Was hilft den Menschen, die morgen mit einer neuen Technik arbeiten sollen?</p>
+    <p>Manchmal reicht schon eine verständliche Erklärung. Wenn in einer Besprechung jemand von einem <a href="/begriff/prompt/">Prompt</a> spricht, kannst du hier kurz nachschlagen und gleich wieder mitreden.</p>
+    <h3>Woran ich arbeite</h3>
+    <p>Für die wöchentlichen <a href="https://www.caie.at/de/ki-woche">KI Presse News</a> verantworte ich Konzept und Redaktion. Zu den Meldungen findest du die Originalquellen, damit du dir selbst ein Bild machen kannst.</p>
+    <p>Was ist eine Arbeitsstunde wert, wenn KI die Arbeit in der halben Zeit erledigt? Darüber schreibe ich im <a href="https://www.caie.at/de/blog/wer-ki-nutzt-schafft-sich-ab-wer-ki-nicht-nutzt-auch">CAIE-Blog</a>. Auf meinem eigenen Blog geht es unter anderem darum, <a href="https://www.davidmirga.com/blog/ki-bewerbungsprozess-bewerber/">wie Bewerber KI in der Personalauswahl erleben</a>.</p>
+  </article>
+<h2>Meine Bücher</h2>
+    <ul>
+      <li>
+        <strong>Digitales Recruiting kinderleicht</strong> (2023/24) – Praxishandbuch für moderne Personalgewinnung.
+      </li>
+      <li>
+        <strong>KI – endlich einfach erklärt</strong> (2024/25, 2. Ausgabe) – seit 2026 nicht mehr im Handel erhältlich.
+      </li>
+      <li>
+        <strong>Das erste große deutschsprachige KI-Lexikon</strong> (2025) – Nachschlagewerk für alle Bereiche 
+        der Künstlichen Intelligenz.
+      </li>
+      <li>
+        <strong>Der ultimative KI-Kompass</strong> (2025) – das Praxisbuch für alle, die relevant bleiben wollen.
+      </li>
+    </ul>
+<p><a href="/buecher/">Zu den Büchern und zum kostenlosen KI-Kompass →</a></p>
+<details><summary>Vorwort zur Buchausgabe des KI-Lexikons</summary>
+    <p>
+      Künstliche Intelligenz verändert unsere Welt in einem Tempo, das selbst Experten manchmal den Atem raubt. 
+      Mit jeder neuen Entwicklung entstehen Begriffe, die gestern noch unbekannt waren und heute bereits zum Alltag gehören. 
+      Wer soll da noch den Überblick behalten?
+    </p>
+    <p>
+      Warum in dieser Zeit noch Bücher schreiben, wo fast niemand mehr Bücher liest, hat ein Bekannter zu mir gemeint? 
+      Und vor allem: wofür ein Wörterbuch, wenn wir doch jeden Begriff im Internet finden können? So etwas wird wahrscheinlich 
+      in der Masse und Flut von täglichen Buchveröffentlichungen und Content untergehen. Ja, mag sein. Offen gesagt habe ich 
+      mir diese Fragen nie gestellt. Ich wollte einen Ort haben, wo viele Begriffe gesammelt vorliegen und auch jeder darauf 
+      zugreifen kann – eine Erweiterung für mein KI/AI-Buch für Anfänger. Hier ist es:
+    </p>
+    <p><strong>Das erste große deutschsprachige KI-Lexikon / Wörterbuch.</strong></p>
+    <p>
+      Dieses Wörterbuch soll eine praktische Hilfestellung bieten, falls sie mal benötigt wird. Es deckt alle Bereiche rund um 
+      KI ab: ob Foto, Video, Robotik, Agenten, Automatisation, AI Act, Machine Learning und viele mehr. Die Begriffe sind so 
+      erklärt, dass sowohl Einsteiger als auch Fortgeschrittene davon profitieren können.
+    </p>
+  </details>
+<h2>Vermisst du einen Begriff?</h2>
+<p>Das Lexikon wächst mit den Fragen seiner Leserinnen und Leser. Wenn dir ein Begriff fehlt, <a href="/begriff-vorschlagen/">schlag ihn mir gerne vor</a>.</p>
+</div></main><div class="dm-end" role="contentinfo"><div class="dm-row"><a href="/">KI-Lexikon</a><a href="/ueber-den-autor/">David Mirga</a><a href="/buecher/">Bücher</a><a href="/suche/?bereich=Werkzeuge">Werkzeuge</a><a href="/lernen/">ISO 42001 Trainer</a><a href="/begriff-vorschlagen/">Begriff vorschlagen</a><a href="/kontakt/">Kontakt</a><a href="/credits/">Credits</a><a href="/changelog/">Änderungen</a><a href="/impressum/">Impressum</a><a href="/datenschutz/">Datenschutz</a></div></div></body></html>
