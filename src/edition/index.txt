@@ -126,10 +126,36 @@ footer{padding:1.5rem 0 2.5rem;gap:1rem;flex-wrap:wrap}
 .deck{touch-action:pan-y pinch-zoom}
 .deck>.sheet{z-index:1;transform-origin:50% 80%}
 .deck>.previous-sheet{position:absolute;inset:0;pointer-events:none;z-index:0}
-.stage .tour-link{display:inline-flex;align-items:center;gap:.6rem;min-height:44px;margin-top:.7rem;font-weight:650;color:#ffda95;text-decoration:underline;text-underline-offset:.2em}
-.stage .tour-link:hover{color:white}
-.tour-link span:first-child{display:grid;place-items:center;flex:none;width:2rem;height:2rem;border-radius:50%;background:#ffda95;color:#0c1a31}
-.tour-link span:last-child{white-space:nowrap;color:white;font-weight:500}
+
+body.dm-home .dm-top .lex-display{align-items:stretch;order:3}
+body.dm-home .dm-top .lex-clock{order:1;border-radius:8px}
+body.dm-home .dm-top #dm-theme{order:2}
+body.dm-home .dm-top nav.navlinks{order:4;flex-basis:100%;justify-content:space-between}
+.dm-top .tour-link{display:flex;align-items:center;justify-content:center;gap:10px;white-space:nowrap;line-height:1.15;text-decoration:none;background:#192e49;border:1px solid #d4ae69;border-radius:8px;padding:0 14px;color:#ffda95;height:46px;font-size:17px}
+.dm-top .tour-link:hover,.dm-top .tour-link:focus-visible{background:#284565}
+.dm-top .tour-image svg{display:block;width:30px;height:30px}
+.dm-top .tour-link .duration{font-size:15px;color:white;border-left:1px solid #8190a4;padding-left:10px}
+@media not all and (max-width:890px){
+.hero.frame{grid-template-rows:63px 1fr;row-gap:3.25rem}
+.hero>section:first-of-type{grid-column:1;grid-row:1/3;align-self:start}
+.hero>.deck{grid-column:2;grid-row:2;align-self:start}
+}
+@media(max-width:890px){.hero.frame:before{content:"";height:calc(63px + 1.25rem)}}
+@media(max-width:960px){.dm-top .tour-link .duration{display:none}}
+@media(max-width:850px){.dm-top .tour-link strong span{display:none}}
+@media(max-width:690px){
+body.dm-home .dm-top #dm-theme{font-size:0;gap:0;min-width:44px;padding:0;justify-content:center}
+body.dm-home .dm-top #dm-theme span{font-size:1.32rem}
+}
+@media(max-width:515px){
+.dm-top .tour-link strong{display:none}
+.dm-top .tour-link{width:44px;padding:0}
+}
+@media(max-width:490px){.dm-top .tour-link{height:44px}}
+@media(max-width:410px){
+body.dm-home .dm-top .dm-brand svg{display:none}
+body.dm-home .dm-top .lex-display{gap:4px}
+}
 #rundgang{width:min(96vw,1280px,calc((100dvh - 5rem)*16/9));max-width:96vw;padding:0;border:1px solid #aa9366;border-radius:12px;background:#0c1a31;color:white}
 #rundgang::backdrop{background:rgba(4,11,23,.88)}
 #rundgang .tour-head{display:flex;justify-content:space-between;align-items:center;gap:.5rem;padding:.4rem .8rem}
@@ -145,7 +171,7 @@ html.klassisch .stage .tour-link{color:white}
 <svg viewBox="0 0 52 52" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true">
 <path d="M26 21Q19 14 4 15V41Q17 40 26 46Q35 40 48 41V15Q33 14 26 21V46M10 10Q19 10 26 17Q33 10 42 10M10 22Q18 22 21 25M10 28Q18 28 21 31M42 22Q34 22 31 25M42 28Q34 28 31 31"/>
 <path fill="currentColor" stroke="none" d="M26 0Q27 6 33 7Q27 8 26 14Q25 8 19 7Q25 6 26 0"/></svg>
-<div>KI-Lexikon<span>UPDATE 2027</span></div></a><button type="button" id="dm-theme" aria-pressed="false" hidden><span aria-hidden="true">☾</span>Dunkelmodus</button><nav class="navlinks" aria-label="Lexikon"><a href="/suche/">A–Z</a><a href="/suche/?bereich=Top" data-top>Top 600</a><a href="/fachjargon/">Berufe &amp; Fachjargon</a><a href="/kurs/">KI-Kurs</a><a href="/buecher/">Bücher</a><a href="/einstieg/" class="start-here">Erste Schritte</a></nav></div></div>
+<div>KI-Lexikon<span>UPDATE 2027</span></div></a><a class="tour-link" href="/rundgang/ki-lexikon.mp4" aria-label="Video-Rundgang starten, 1 Minute 28 Sekunden" title="Video-Rundgang starten"><span class="tour-image" aria-hidden="true"><svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="30" fill="#ffda95" stroke="#fff1ce" stroke-width="2"/><path d="M25 18 47 32 25 46Z" fill="#0c1a31"/></svg></span><strong>Video<span>-Rundgang starten</span></strong><span class="duration">1:28 Min.</span></a><button type="button" id="dm-theme" aria-pressed="false" hidden><span aria-hidden="true">☾</span>Dunkelmodus</button><nav class="navlinks" aria-label="Lexikon"><a href="/suche/">A–Z</a><a href="/suche/?bereich=Top" data-top>Top 600</a><a href="/fachjargon/">Berufe &amp; Fachjargon</a><a href="/kurs/">KI-Kurs</a><a href="/buecher/">Bücher</a><a href="/einstieg/" class="start-here">Erste Schritte</a></nav></div></div>
 <main>
 <div class="stage"><div class="hero frame" id="inhalt">
 <section aria-labelledby="title">
@@ -158,7 +184,6 @@ html.klassisch .stage .tour-link{color:white}
 <input type="search" id="wort" name="q" placeholder="Welches Wort suchst du?" aria-label="Begriff auf Deutsch oder Englisch suchen" required>
 <button type="submit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M15 15l7 7"/></svg>Suchen</button>
 </form>
-<a class="tour-link" href="/rundgang/ki-lexikon.mp4"><span aria-hidden="true">▶</span>Video-Rundgang starten <span>1:28 Min.</span></a>
 <nav class="choose-path" aria-label="Dein Einstieg">
 <a href="/einstieg/"><strong>Ich bin neu bei KI</strong><span>Was ist ChatGPT? Was ist ein Prompt?</span></a>
 <a href="/top-100/"><strong>Ich möchte mitreden</strong><span>Die 100 wichtigsten Begriffe kennenlernen</span></a>
