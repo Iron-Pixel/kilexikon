@@ -25,7 +25,7 @@
 <label for="q">Ein Wort nachschlagen</label>
 <div class="search"><input type="search" name="q" id="q" placeholder="Deutsch oder Englisch"><button class="lime" type="submit">Suchen</button></div>
 </form>
-<p class="beispiel">Zum Ausprobieren: <a href="/begriff/feasibility/">Was bedeutet Feasibility?</a></p>
+<div class="questions"><a href="/begriff/chatgpt-chat-gpt-chatgpt/">Was ist ChatGPT?</a><a href="/begriff/prompt/">Was ist ein Prompt?</a><a href="/begriff/halluzination-hallucination/">Warum erfindet eine KI manchmal Antworten?</a></div>
 </section>
 <div class="grid">
 <a class="tile" href="https://www.caie.at/kurs/" target="_blank" rel="noopener noreferrer">

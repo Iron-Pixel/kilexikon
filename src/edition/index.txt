@@ -147,7 +147,12 @@ footer{padding:1.5rem 0 2.5rem;gap:1rem;flex-wrap:wrap}
 <input type="search" id="wort" name="q" placeholder="Welches Wort suchst du?" aria-label="Begriff auf Deutsch oder Englisch suchen" required>
 <button type="submit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M15 15l7 7"/></svg>Suchen</button>
 </form>
-<div class="browse"><a href="/einstieg/">Erste Schritte</a><a href="/suche/">Von A bis Z</a><a href="/suche/?bereich=Top">Top 600 KI-Begriffe</a></div>
+<nav class="choose-path" aria-label="Dein Einstieg">
+<a href="/einstieg/"><strong>Ich bin neu bei KI</strong><span>Was ist ChatGPT? Was ist ein Prompt?</span></a>
+<a href="/top-100/"><strong>Ich möchte mitreden</strong><span>Die 100 wichtigsten Begriffe kennenlernen</span></a>
+<a href="/fachjargon/"><strong>KI in meinem Beruf</strong><span>Begriffe, Beispiele und Tools aus 36 Arbeitsbereichen</span></a>
+<a href="https://www.caie.at/de/kurse/angst-vor-jobverlust-ki" target="_blank" rel="noopener noreferrer" aria-label="Ich habe Angst, wegen KI meinen Job zu verlieren. Zum Ratgeber mit zwei Übungen auf caie.at, öffnet in einem neuen Tab"><strong>Ich habe Angst, wegen KI meinen Job zu verlieren</strong><span>Zum Ratgeber mit zwei Übungen auf caie.at</span></a>
+</nav><div id="saved"></div>
 </section>
 <section class="deck" aria-label="Sechs Wörter zum Durchblättern">
 <div class="sheet">

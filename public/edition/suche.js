@@ -10,7 +10,75 @@ let list=makeList(window.LEX);
 function directoryEntries(){
  return list.filter(x=>x.art==='Werkzeuge'||directory.tasks[x.id]).concat(externalTools);
 }
+function searchTerm(input) {
+ const plain = input.trim().replace(/^(?:was (?:ist|sind|bedeutet|heißt|heisst)|wer ist)\s+(?:(?:ein|eine|der|die|das)\s+)?/i,'').replace(/[?!.]+$/,'').trim();
+ return plain || input.trim();
+}
+function oneEdit(a,b) {
+ if (Math.abs(a.length-b.length)>1 || a===b) return false;
+ if (a.length>b.length) return oneEdit(b,a);
+ let i=0;
+ while (i<a.length && a[i]===b[i]) i++;
+ if (a.length!==b.length) return a.slice(i)===b.slice(i+1);
+ if (a.slice(i+1)===b.slice(i+1)) return true;
+ return a[i]===b[i+1] && a[i+1]===b[i] && a.slice(i+2)===b.slice(i+2);
+}
+const hint = document.createElement('div');
+hint.className='search-hint';
+document.getElementById('total').before(hint);
+// Zwei Fehler nur bei längeren Wörtern mit gemeinsamem Anfang oder Ende.
+function withinTwoEdits(a,b) {
+ if (Math.min(a.length,b.length)<6 || Math.abs(a.length-b.length)>2) return false;
+ if (!b.startsWith(a.slice(0,2)) && !b.endsWith(a.slice(-3))) return false;
+ let previous=Array.from({length:b.length+1},(_,i)=>i);
+ let older;
+ for (let i=1;i<=a.length;i++) {
+   const row=[i];
+   for (let j=1;j<=b.length;j++) {
+     const replacement=previous[j-1]+Number(a[i-1]!==b[j-1]);
+     row[j]=Math.min(previous[j]+1,row[j-1]+1,replacement);
+     if (i>1 && j>1 && a[i-1]===b[j-2] && a[i-2]===b[j-1]) {
+       row[j]=Math.min(row[j],older[j-2]+1);
+     }
+   }
+   if (Math.min(...row)>2) return false;
+   older=previous;
+   previous=row;
+ }
+ return previous[b.length]<=2;
+}
+function suggestion() {
+ hint.replaceChildren();
+ hint.hidden=true;
+ if (hits.length || area.value!=='Alle Bereiche') return;
+ const input=fold(searchTerm(query));
+ if (input.length<5 || input.length>48 || /\d/.test(input)) return;
+ const matches=new Map();
+ for (const x of list) {
+   const name=x.n[0];
+   if (name.length>=5 && !/\d/.test(name) && oneEdit(input,name)) matches.set(name,x.titel);
+   if (matches.size>1) return;
+ }
+ if (!matches.size && input.length>=6) {
+   for (const x of list) {
+     const name=x.n[0];
+     if (!/\d/.test(name) && withinTwoEdits(input,name)) matches.set(name,x.titel);
+     if (matches.size>1) return;
+   }
+ }
+ if (matches.size!==1) return;
+ const link=document.createElement('a');
+ link.textContent=matches.values().next().value;
+ const url=linkFor(1,'');
+ url.searchParams.set('q',link.textContent);
+ link.href=url.href;
+ hint.append('Meintest du „',link,'“?');
+ hint.hidden=false;
+}
 function find(term,area,letter=''){
+ term=searchTerm(term);
+ const spelling=term.toLowerCase().replace(/ae/g,'ä').replace(/oe/g,'ö').replace(/ue/g,'ü');
+ if (spelling!==term.toLowerCase() && !list.some(x=>x.n.includes(fold(term))) && list.some(x=>x.n.includes(fold(spelling)))) term=spelling;
  const k=fold(term),words=term.trim().split(/\s+/).map(fold).filter(Boolean);
  const result=[];
  if(term.trim()&&!k)return result;
@@ -25,11 +93,25 @@ function find(term,area,letter=''){
  if(score===9&&tools&&k.length>=3&&fold(use||'').includes(k))score=4;
  if(score<9)result.push({x,score});
  }
- return result.sort((a,b)=>a.score-b.score||(k||a.x.titel===b.x.titel?Number(b.x.top)-Number(a.x.top):0)||a.x.titel.localeCompare(b.x.titel,'de'));
+ const exactTitle = x => x.n[0]===k && x.art==='Lexikon';
+ return result.sort((a,b)=>a.score-b.score || Number(exactTitle(b.x))-Number(exactTitle(a.x)) || (k||a.x.titel===b.x.titel?Number(b.x.top)-Number(a.x.top):0)||a.x.titel.localeCompare(b.x.titel,'de'));
 }
 let urls=window.LEX_URLS;
 const $=s=>document.querySelector(s), q=$('#q'),area=$('#area'),group=$('#auswahl'),topic=$('#thema100'),bar=$('#pages');
 let hits=[],page=1,letter='',query='';
+let expanded=false;
+const more=document.createElement('button');
+more.type='button';
+more.className='remember';
+more.hidden=true;
+$('#results').after(more);
+more.onclick=()=>{
+ expanded=!expanded;
+ render();
+ save();
+ if (expanded) $('.other-results')?.scrollIntoView({block:'start'});
+ else $('#total').scrollIntoView({block:'start'});
+};
 const alphabet=$('.searchpage .az'), originalLetters=alphabet.innerHTML;
 const allLetters=document.createElement('a');
 allLetters.textContent='Alle';
@@ -42,6 +124,8 @@ const jump=$('#jump');
 function first(x){const c=fold(x.titel)[0];return /[0-9]/.test(c)?'0':c}
 function linkFor(n,initial=letter){
  const u=new URL(location.href);
+ if (expanded && area.value==='Alle Bereiche') u.searchParams.set('mehr','1');
+ else u.searchParams.delete('mehr');
  if(document.querySelector('.searchpage').dataset.collection) u.pathname='/suche/';
  for(const [k,v] of Object.entries({q:query,branche:area.value==='Werkzeuge'?industry.value:'',bereich:area.value==='Alle Bereiche'?'':area.value,gruppe:group.disabled?'':group.value,thema:topic.disabled?'':topic.value,buchstabe:initial,seite:n>1?String(n):''}))v?u.searchParams.set(k,v):u.searchParams.delete(k);
  return u
@@ -93,14 +177,56 @@ function render(scroll=false){
  $('#tools2026').hidden=!!industry.value||area.value!=='Werkzeuge'||page!==1||!!letter||!!query.trim();
  pageChoice(step,pages);const i=(page-1)*step;
  $('#results').replaceChildren();
+ suggestion();
+ const leading=hits[0];
+ const direct=!!query.trim() && leading?.score===0 && area.value==='Alle Bereiche';
+ more.hidden=true;
+ let foldedCount=0;
  for(const {x,score} of hits.slice(i,i+step)){let a=document.createElement('a');a.className='entry';a.href=x.link||urls[x.id];
  if(x.link){a.target='_blank';a.rel='noopener noreferrer'}
  const usage=area.value==='Werkzeuge'?directory.tasks[x.id]?.[industry.value]:'';
  for(let [tag,v] of [['small',(x.top?(x.start?'Top 100 · ':'Top 600 · '):'')+(area.value==='Schnellstart'?x.thema100:area.value==='Top'?x.auswahl:(x.link?'Externe Quelle':(x.rubrik||x.art)))+(score===4?' · Im Text':score===2?' · Verwandter Ausdruck':'')],['h3',x.titel+(x.link?' ↗':' →')],['p',usage||x.text]]){let el=document.createElement(tag);el.textContent=v;a.append(el)}$('#results').append(a)}
+ if (direct && page===1) {
+   const cards=Array.from($('#results').children);
+   const primary=cards[0];
+   primary.classList.add('direct-answer');
+   primary.querySelector('small').prepend('Direkter Treffer · ');
+   const variants=cards.slice(1).filter((card,index)=>hits[index+1].x.n[0]===leading.x.n[0]);
+   if (variants.length) {
+     const section=document.createElement('details');
+     section.className='variants';
+     const summary=document.createElement('summary');
+     summary.textContent=leading.x.titel+' in weiteren Bereichen ('+variants.length+')';
+     section.append(summary,...variants);
+     primary.after(section);
+   }
+   if (cards.length>variants.length+1) {
+     const heading=document.createElement('h2');
+     heading.className='other-results';
+     heading.textContent='Weitere Treffer';
+     primary.parentElement.querySelector(':scope > .entry:not(.direct-answer)').before(heading);
+     const count=hits.length-variants.length-1;
+     more.hidden=false;
+     more.textContent=expanded?'Weitere Treffer ausblenden':count===1?'Einen weiteren Treffer zeigen':count+' weitere Treffer zeigen';
+     more.setAttribute('aria-expanded',String(expanded));
+     if (!expanded) {
+       foldedCount=count;
+       heading.hidden=true;
+       for (const card of cards.slice(1)) {
+         if (card.parentElement===$('#results')) card.hidden=true;
+       }
+     }
+   }
+ }
  $('#ai-auftakt').hidden=!(page===1&&!letter&&!query.trim()&&((area.value==='Top'&&!group.value)||area.value==='Alle Bereiche'));
  bar.hidden=pages<=1;$('#back').disabled=page===1;$('#next').disabled=page===pages;
  $('#pageno').textContent='Seite '+page+' von '+pages;
  $('#total').textContent=(letter?'Anfangsbuchstabe '+letter.toUpperCase()+' · ':'')+(hits.length?(hits.length===1?'1 Ergebnis':hits.length+' Ergebnisse'+(pages>1?' · '+(i+1)+' bis '+Math.min(i+step,hits.length):'')):'Kein Treffer. Versuche ein anderes Wort oder wähle alle Bereiche.');
+ if (foldedCount) {
+   bar.hidden=true;
+   $('#total').textContent='Passender Eintrag';
+ }
+ if (!hint.hidden) $('#total').textContent='Kein genauer Treffer für „'+query+'“.';
  if(scroll){$('#total').focus({preventScroll:true});$('#total').scrollIntoView({block:'start'})}
 }
 function save(){
@@ -166,12 +292,14 @@ function run(scroll=false){
 }
 function restore(){
  const params=new URLSearchParams(location.search);
+ expanded=params.get('mehr')==='1'||Number(params.get('seite'))>1;
  const initialMode=document.querySelector('.searchpage').dataset.collection;
  if(initialMode && !location.pathname.startsWith('/suche/') && !params.has('bereich')) params.set('bereich',initialMode);
  for(const [el,k] of [[area,'bereich'],[topic,'thema'],[group,'gruppe'],[industry,'branche']]){el.value=params.get(k)||'';if(el.selectedIndex<0)el.selectedIndex=0}
  letter=(params.get('buchstabe')||'').toLowerCase();q.value=query=params.get('q')||'';page=Number(params.get('seite'))||1;run()
 }
 function change(e){
+ expanded=false;
  if(e?.target===industry)q.value='';
  if(e?.target===area)industry.value='';
  query=q.value;letter='';page=1;run();save()}
