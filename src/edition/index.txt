@@ -131,30 +131,39 @@ body.dm-home .dm-top .lex-display{align-items:stretch;order:3}
 body.dm-home .dm-top .lex-clock{order:1;border-radius:8px}
 body.dm-home .dm-top #dm-theme{order:2}
 body.dm-home .dm-top nav.navlinks{order:4;flex-basis:100%;justify-content:space-between}
-.dm-top .tour-link{display:flex;align-items:center;justify-content:center;gap:10px;white-space:nowrap;line-height:1.15;text-decoration:none;background:#192e49;border:1px solid #d4ae69;border-radius:8px;padding:0 14px;color:#ffda95;height:46px;font-size:17px}
-.dm-top .tour-link:hover,.dm-top .tour-link:focus-visible{background:#284565}
-.dm-top .tour-image svg{display:block;width:30px;height:30px}
-.dm-top .tour-link .duration{font-size:15px;color:white;border-left:1px solid #8190a4;padding-left:10px}
+
+body.dm-home .dm-top .lex-display{display:inline-grid;grid-template-columns:1fr auto 1fr}
+body.dm-home .dm-top #dm-theme{justify-content:center}
+.dm-top .tour-link{display:flex;align-items:center;justify-content:center;gap:7px;white-space:nowrap;line-height:1.15;text-decoration:none;color:#ffda95;min-height:44px;font-size:16px;border-radius:8px;margin-left:auto}
+.lex-display .tour-link{margin:0}
+.dm-top .tour-link:hover,.dm-top .tour-link:focus-visible{color:#fff;background:#ffffff0d}
+.dm-top .tour-image svg{display:block;width:25px;height:25px}
 @media not all and (max-width:890px){
 .hero.frame{grid-template-rows:63px 1fr;row-gap:3.25rem}
 .hero>section:first-of-type{grid-column:1;grid-row:1/3;align-self:start}
 .hero>.deck{grid-column:2;grid-row:2;align-self:start}
 }
 @media(max-width:890px){.hero.frame:before{content:"";height:calc(63px + 1.25rem)}}
-@media(max-width:960px){.dm-top .tour-link .duration{display:none}}
-@media(max-width:850px){.dm-top .tour-link strong span{display:none}}
-@media(max-width:690px){
+
+@media(max-width:720px){
 body.dm-home .dm-top #dm-theme{font-size:0;gap:0;min-width:44px;padding:0;justify-content:center}
 body.dm-home .dm-top #dm-theme span{font-size:1.32rem}
-}
-@media(max-width:515px){
 .dm-top .tour-link strong{display:none}
-.dm-top .tour-link{width:44px;padding:0}
+.dm-top .tour-link{width:44px}
+.dm-top .tour-image svg{width:30px;height:30px}
 }
-@media(max-width:490px){.dm-top .tour-link{height:44px}}
 @media(max-width:410px){
 body.dm-home .dm-top .dm-brand svg{display:none}
 body.dm-home .dm-top .lex-display{gap:4px}
+}
+.dm-home .stage .choose-path a:is(:hover,:focus-visible){background:#203b5a;border-color:#efc57f}
+.dm-home .stage .choose-path a:hover strong{text-decoration:none}
+@media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+ .dm-home .choose-path a{transition:translate .25s ease,background-color .25s ease,border-color .25s ease,box-shadow .25s ease}
+ .dm-home .choose-path a::after{transition:translate .25s ease}
+ .dm-home .choose-path a:hover{translate:0 -2px;box-shadow:0 5px 12px #020a1845}
+ .dm-home .choose-path a:hover::after{translate:4px 0}
+ .dm-home .choose-path a[target]:hover::after{translate:3px -3px}
 }
 #rundgang{width:min(96vw,1280px,calc((100dvh - 5rem)*16/9));max-width:96vw;padding:0;border:1px solid #aa9366;border-radius:12px;background:#0c1a31;color:white}
 #rundgang::backdrop{background:rgba(4,11,23,.88)}
@@ -171,7 +180,7 @@ html.klassisch .stage .tour-link{color:white}
 <svg viewBox="0 0 52 52" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true">
 <path d="M26 21Q19 14 4 15V41Q17 40 26 46Q35 40 48 41V15Q33 14 26 21V46M10 10Q19 10 26 17Q33 10 42 10M10 22Q18 22 21 25M10 28Q18 28 21 31M42 22Q34 22 31 25M42 28Q34 28 31 31"/>
 <path fill="currentColor" stroke="none" d="M26 0Q27 6 33 7Q27 8 26 14Q25 8 19 7Q25 6 26 0"/></svg>
-<div>KI-Lexikon<span>UPDATE 2027</span></div></a><a class="tour-link" href="/rundgang/ki-lexikon.mp4" aria-label="Video-Rundgang starten, 1 Minute 28 Sekunden" title="Video-Rundgang starten"><span class="tour-image" aria-hidden="true"><svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="30" fill="#ffda95" stroke="#fff1ce" stroke-width="2"/><path d="M25 18 47 32 25 46Z" fill="#0c1a31"/></svg></span><strong>Video<span>-Rundgang starten</span></strong><span class="duration">1:28 Min.</span></a><button type="button" id="dm-theme" aria-pressed="false" hidden><span aria-hidden="true">☾</span>Dunkelmodus</button><nav class="navlinks" aria-label="Lexikon"><a href="/suche/">A–Z</a><a href="/suche/?bereich=Top" data-top>Top 600</a><a href="/fachjargon/">Berufe &amp; Fachjargon</a><a href="/kurs/">KI-Kurs</a><a href="/buecher/">Bücher</a><a href="/einstieg/" class="start-here">Erste Schritte</a></nav></div></div>
+<div>KI-Lexikon<span>UPDATE 2027</span></div></a><a class="tour-link" href="/rundgang/ki-lexikon.mp4" aria-label="Video-Rundgang starten, 1 Minute 28 Sekunden" title="Video-Rundgang starten"><span class="tour-image" aria-hidden="true"><svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="30" fill="#ffda95" stroke="#fff1ce" stroke-width="2"/><path d="M25 18 47 32 25 46Z" fill="#0c1a31"/></svg></span><strong>Video-Rundgang</strong></a><button type="button" id="dm-theme" aria-pressed="false" hidden><span aria-hidden="true">☾</span>Dunkelmodus</button><nav class="navlinks" aria-label="Lexikon"><a href="/suche/">A–Z</a><a href="/suche/?bereich=Top" data-top>Top 600</a><a href="/fachjargon/">Berufe &amp; Fachjargon</a><a href="/kurs/">KI-Kurs</a><a href="/buecher/">Bücher</a><a href="/einstieg/" class="start-here">Erste Schritte</a></nav></div></div>
 <main>
 <div class="stage"><div class="hero frame" id="inhalt">
 <section aria-labelledby="title">
@@ -396,6 +405,9 @@ if (deck) {
 <script>
 {
   const link = document.querySelector('.tour-link');
+  document.addEventListener('DOMContentLoaded', () => {
+    document.querySelector('.dm-top .lex-display')?.prepend(link);
+  });
   const dialog = document.getElementById('rundgang');
   const film = dialog.querySelector('video');
   if (dialog.showModal && film.canPlayType('video/mp4')) {
