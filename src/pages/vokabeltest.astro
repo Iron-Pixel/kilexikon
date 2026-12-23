@@ -1,0 +1,133 @@
+---
+import { readFileSync } from 'node:fs';
+import Layout from '../layouts/Layout.astro';
+import vocabulary from '../data/lernwortschatz.json';
+
+const source = readFileSync('public/edition/auszug.js', 'utf8').replaceAll('\r\n', '\n');
+const [items, links] = source.split(';\nwindow.LEX_URLS=');
+const entries: { id: string; titel: string; text: string; start: boolean; folge100: number }[] =
+  JSON.parse(items.slice('window.LEX='.length));
+const urls: Record<string, string> = JSON.parse(links.trim().replace(/;$/, ''));
+const lexiconCard = (entry: typeof entries[number]) => ({
+  id: urls[entry.id],
+  url: urls[entry.id],
+  term: entry.titel,
+  explanation: entry.text,
+  language: 'de-DE',
+});
+const german = new Intl.Collator('de');
+const wordCards = (list: { t: string; d: string }[], prefix: string) => list.map(({ t, d }) => ({
+  id: prefix + ':' + t.toLowerCase().trim(),
+  term: t,
+  explanation: d,
+  language: 'en-US',
+}));
+const decks = [
+  { id: 'top-100', name: 'Top 100', stages: 3, cards: entries.filter(e => e.start).sort((a, b) => a.folge100 - b.folge100).map(lexiconCard) },
+  { id: 'top-600', name: 'Top 600', stages: Math.round(entries.length / 30), cards: [...entries].sort((a, b) => german.compare(a.titel, b.titel)).map(lexiconCard) },
+  { id: 'iso-42001', name: 'KI-Governance und ISO 42001', stages: 8, cards: wordCards(vocabulary.iso, 'iso') },
+  { id: 'business', name: 'Geschäftsenglisch', stages: 5, cards: wordCards(vocabulary.business, 'business') },
+];
+for (const deck of decks) {
+  if (!deck.cards.length || deck.cards.some(c => !c.id || !c.term || !c.explanation)
+    || new Set(deck.cards.map(c => c.id)).size !== deck.cards.length) {
+    throw new Error('Unvollständige oder doppelte Karten im Stapel ' + deck.id);
+  }
+}
+const data = JSON.stringify(decks).replace(/</g, '\\u003c');
+---
+
+<Layout title="KI-Begriffe lernen | KI-Lexikon" description="Übe KI-Begriffe aus den Top 100 und Top 600, KI-Governance und ISO 42001 oder Geschäftsenglisch in kurzen Etappen.">
+  <section class="trainer" id="vokabeltest">
+    <h1>KI-Begriffe lernen</h1>
+    <div class="trainer-controls">
+      <label for="vt-deck">Vokabeln auswählen
+        <select id="vt-deck">
+          {decks.map(deck => <option value={deck.id}>{deck.name} ({deck.cards.length})</option>)}
+        </select>
+      </label>
+      <label class="trainer-check"><input type="checkbox" id="vt-learn"> Erklärung direkt zeigen</label>
+      <label class="trainer-check"><input type="checkbox" id="vt-auto"> Begriff automatisch vorlesen</label>
+    </div>
+    <p id="vt-storage" class="trainer-note" role="status">Der Fortschritt bleibt in diesem Browser gespeichert.</p>
+    <p id="vt-audio-note" class="trainer-note" role="status" hidden></p>
+    <div id="vt-start">
+      <p>Überlege dir zuerst die Bedeutung, decke dann die Erklärung auf und entscheide, ob du den Begriff gewusst hast.</p>
+      <button id="vt-begin" type="button" class="trainer-primary" disabled>Etappe starten</button>
+    </div>
+    <noscript><p>Der Vokabeltrainer benötigt JavaScript. Die Begriffe kannst du im Lexikon nachlesen.</p></noscript>
+    <div id="vt-session" hidden>
+      <div class="trainer-status">
+        <p id="vt-position"></p>
+        <p id="vt-total"></p>
+      </div>
+      <progress id="vt-progress" value="0" max="1" aria-label="Fortschritt in dieser Etappe"></progress>
+      <section id="vt-card" class="trainer-panel" aria-label="Aktuelle Karte">
+        <h2 tabindex="-1" id="vt-term"></h2>
+        <p id="vt-known" class="trainer-note" hidden>In einer anderen Liste schon gewusst.</p>
+        <div class="trainer-actions">
+          <button type="button" id="vt-speak-term">Begriff anhören</button>
+          <button type="button" id="vt-stop">Stopp</button>
+        </div>
+        <button type="button" id="vt-reveal" class="trainer-primary" aria-controls="vt-answer" aria-expanded="false">Erklärung aufdecken</button>
+        <div id="vt-answer" hidden>
+          <p id="vt-explanation" tabindex="-1"></p>
+          <button type="button" id="vt-speak-answer">Erklärung anhören</button>
+          <a id="vt-article" hidden>Im Lexikon nachlesen</a>
+          <div class="trainer-actions trainer-rating">
+            <button type="button" id="vt-known-button" class="trainer-primary">Gewusst</button>
+            <button type="button" id="vt-review-button">Noch üben</button>
+          </div>
+        </div>
+      </section>
+      <section class="trainer-panel" id="vt-summary" hidden>
+        <h2 id="vt-summary-title" tabindex="-1"></h2>
+        <p id="vt-summary-text"></p>
+        <div class="trainer-actions">
+          <button type="button" id="vt-next" class="trainer-primary">Nächste Etappe</button>
+          <button type="button" id="vt-repeat">Unsichere wiederholen</button>
+        </div>
+        <div class="trainer-actions" id="vt-again-panel" hidden>
+          <label for="vt-again-stage">Etappe erneut üben
+            <select id="vt-again-stage"></select>
+          </label>
+          <button type="button" id="vt-again">Wiederholung starten</button>
+        </div>
+      </section>
+    </div>
+    <p><a href="/lernen/#englisch-trainer">Zum bisherigen Englisch-Quiz</a></p>
+    <script id="vokabeltest-decks" type="application/json" set:html={data}></script>
+  </section>
+</Layout>
+
+<style>
+  .trainer { max-width: 46rem; margin-inline: auto; font-size: 1.075rem; line-height: 1.6; }
+  .trainer h1 { margin-block: 0 1.25rem; }
+  .trainer h2 { margin-block: 0 .65rem; line-height: 1.3; overflow-wrap: anywhere; }
+  .trainer :focus-visible { outline: 3px solid #087d89; outline-offset: 3px; }
+  .trainer [hidden] { display: none; }
+  .trainer-controls { display: flex; flex-wrap: wrap; align-items: end; gap: .75rem 1.25rem; }
+  .trainer-controls label:first-child { font-weight: 650; min-width: 0; max-width: 100%; }
+  .trainer-controls select { display: block; max-width: 100%; box-sizing: border-box; }
+  .trainer-check { display: flex; gap: .5rem; align-items: center; min-height: 2.75rem; }
+  .trainer-check input { width: 1.15rem; height: 1.15rem; accent-color: #145565; }
+  .trainer button, .trainer select { font: inherit; color: inherit; background: transparent; border: 1px solid currentColor; border-radius: .5rem; min-height: 2.75rem; padding: .45rem .8rem; }
+  .trainer button { cursor: pointer; }
+  .trainer button:disabled { opacity: .6; cursor: default; }
+  .trainer button.trainer-primary { background: #145565; color: white; border-color: #145565; }
+  .trainer-note { font-size: .95rem; }
+  .trainer-status { display: flex; justify-content: space-between; gap: .25rem 1rem; flex-wrap: wrap; }
+  .trainer-status p { margin-block: .3rem; }
+  .trainer progress { display: block; width: 100%; accent-color: #145565; }
+  .trainer-panel { margin-block: 1rem; padding: clamp(1rem, 3.5vw, 1.6rem); border: 1px solid currentColor; border-radius: .75rem; }
+  .trainer-actions { display: flex; flex-wrap: wrap; gap: .55rem; margin-block: .7rem; }
+  .trainer-rating { margin-block-end: 0; }
+  #vt-article:not([hidden]) { display: inline-block; margin-inline: .5rem; }
+  #vt-explanation { white-space: pre-line; font-size: 1.125rem; }
+</style>
+
+<script>
+  import { mountTrainer } from '../vokabeltest.mjs';
+  const data = document.querySelector('#vokabeltest-decks')?.textContent;
+  if (data) mountTrainer(document, window, JSON.parse(data));
+</script>

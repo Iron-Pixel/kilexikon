@@ -30,5 +30,6 @@ export function collection(path:'top-100'|'top-600'){
     .replace('<option value="'+mode+'"','<option selected value="'+mode+'"')
     .replace('<h1>Begriffe nachschlagen</h1>', '<h1>'+title+'</h1>')
     .replace(/<p id="guide">.*?<\/p>/,'<p id="guide">'+description+'</p>')
+    .replace(/<p id="guide">.*?<\/p>/, guide => guide+'<p><a href="/vokabeltest/?stapel='+path+'">'+title.replace(' KI-Begriffe','')+': Vokabeln lernen</a></p>')
     .replace('</noscript></section>', '</noscript>'+register+'</section>');
 }
