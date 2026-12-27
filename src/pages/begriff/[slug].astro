@@ -10,6 +10,7 @@ export function getStaticPaths() {
 }
 const file = Astro.props.file;
 const page = file ? edition(file) : '';
-const old = !file && terms.find(t=>t.slug===Astro.params.slug);
+const legacy = !file && terms.find(t=>t.slug===Astro.params.slug);
+const old = legacy && { ...legacy, term: 'Rogue Server', definition: 'Ein Rogue Server ist ein Server, der ohne Erlaubnis in einem Netzwerk betrieben wird. Er kann zum Beispiel Geräten falsche Netzwerkadressen zuweisen. Das kann durch eine falsche Einrichtung oder absichtlich geschehen.' };
 ---
 {old ? <Bestand term={old} metaDescription={old.definition}/> : <Fragment set:html={page}/>}
