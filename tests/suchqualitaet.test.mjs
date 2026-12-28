@@ -81,3 +81,21 @@ test('Weitere Ziele und Schreibweisen',()=>{
     assert.equal(hit.score,2,term);
   }
 });
+
+test('A–Z – direkte Suchnamen führen zum belegten Begriff',()=>{
+  const {ctx,$}=setup('lexikon.js','Alle Bereiche');
+  const routes=JSON.parse(readFileSync('src/edition/routen.json','utf8'));
+  assert.ok(expected.directAZ.length >= 21);
+  for(const [term,id] of expected.directAZ) {
+    const hit=ctx.run(term)[0];
+    assert.equal(hit?.x.id,id,term);
+    assert.equal(hit.score,0,term);
+    const card=$('#results').children[0];
+    assert.equal(card.href,ctx.window.LEX_URLS[id],term);
+    assert.ok(card.children[0].textContent.includes('Direkter Treffer'),term);
+    const path=decodeURIComponent(card.href).replace(/^\//,'').replace(/\/$/,'');
+    const page=readFileSync(process.env.LEX_BUILD ? resolve(root,path,'index.html') : resolve('src/edition',routes[path]),'utf8');
+    const article=page.split('<article')[1].split('</article>')[0];
+    assert.ok(article.includes(term) && article.includes(hit.x.text),term);
+  }
+});

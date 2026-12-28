@@ -1186,5 +1186,91 @@
       "General-Purpose AI Code of Practice",
       "L3186"
     ]
+  ],
+  "directAZ": [
+    [
+      "KI-Anbieter",
+      "G004"
+    ],
+    [
+      "Anbieter von KI-Systemen",
+      "G004"
+    ],
+    [
+      "Gleitkommaoperationen",
+      "L1098"
+    ],
+    [
+      "Hohe ISO-Werte",
+      "L1458"
+    ],
+    [
+      "Biometrische Authentifizierung",
+      "L163"
+    ],
+    [
+      "MDP",
+      "L2391"
+    ],
+    [
+      "Markov Decision Process",
+      "L2391"
+    ],
+    [
+      "Markow-Entscheidungsprozess",
+      "L2391"
+    ],
+    [
+      "Markow-Kette",
+      "L2392"
+    ],
+    [
+      "Markov-Kette",
+      "L2392"
+    ],
+    [
+      "Markow-Ketten",
+      "L2392"
+    ],
+    [
+      "Markov Chain",
+      "L2392"
+    ],
+    [
+      "Netzwerk-Pruning",
+      "L2687"
+    ],
+    [
+      "Nichtparametrische Modelle",
+      "L2794"
+    ],
+    [
+      "Nonparametric Models",
+      "L2794"
+    ],
+    [
+      "Perzeptron",
+      "L3075"
+    ],
+    [
+      "Perceptron",
+      "L3075"
+    ],
+    [
+      "Einlagiges Perzeptron",
+      "L3075"
+    ],
+    [
+      "Roboter",
+      "L3637"
+    ],
+    [
+      "Robotics",
+      "L3637"
+    ],
+    [
+      "Farbtöne",
+      "L377"
+    ]
   ]
 }
