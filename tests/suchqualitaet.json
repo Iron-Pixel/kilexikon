@@ -807,6 +807,274 @@
     [
       "Verschlüsselung",
       "software.html#jargon-verschlusselung"
+    ],
+    [
+      "Activation Maps",
+      "AZ3"
+    ],
+    [
+      "Aktivierungskarten",
+      "AZ3"
+    ],
+    [
+      "Adversarial Robustness",
+      "AZ7"
+    ],
+    [
+      "Adversariale Robustheit",
+      "AZ7"
+    ],
+    [
+      "Affordances",
+      "AZ9"
+    ],
+    [
+      "Agentenfreigabe bei Relevance AI",
+      "AZ10"
+    ],
+    [
+      "Let Agent Decide",
+      "AZ10"
+    ],
+    [
+      "Auto Run bei Relevance AI",
+      "AZ10"
+    ],
+    [
+      "Agent Decide",
+      "AZ10"
+    ],
+    [
+      "Agentic Reasoning",
+      "AZ11"
+    ],
+    [
+      "AI Agent in n8n",
+      "AZ14"
+    ],
+    [
+      "AI Agent Node n8n",
+      "AZ14"
+    ],
+    [
+      "AI Capability Scaling",
+      "AZ15"
+    ],
+    [
+      "AI Observability",
+      "AZ16"
+    ],
+    [
+      "Alibaba",
+      "AZ25"
+    ],
+    [
+      "Allgemeine Produktsicherheit in der EU",
+      "AZ26"
+    ],
+    [
+      "Alternative Streitbeilegung",
+      "AZ28"
+    ],
+    [
+      "Änderung eines KI-Systems (wesentliche Änderung)",
+      "AZ30"
+    ],
+    [
+      "Anwendungsbereich der EU-KI-Verordnung",
+      "AZ34"
+    ],
+    [
+      "Artificial Muscle",
+      "AZ40"
+    ],
+    [
+      "Künstlicher Muskel",
+      "AZ40"
+    ],
+    [
+      "Artificial Photosynthesis",
+      "AZ42"
+    ],
+    [
+      "Künstliche Photosynthese",
+      "AZ42"
+    ],
+    [
+      "Artificial Tissue",
+      "AZ45"
+    ],
+    [
+      "Künstliches Gewebe",
+      "AZ45"
+    ],
+    [
+      "Artificial Wetlands",
+      "AZ46"
+    ],
+    [
+      "Künstliche Feuchtgebiete",
+      "AZ46"
+    ],
+    [
+      "Artificial Whiskers",
+      "AZ47"
+    ],
+    [
+      "Künstliche Schnurrhaare",
+      "AZ47"
+    ],
+    [
+      "AudioDirector",
+      "AZ49"
+    ],
+    [
+      "Audio Director",
+      "AZ49"
+    ],
+    [
+      "Aufgaben mit eng begrenztem Verfahrenszweck",
+      "AZ50"
+    ],
+    [
+      "Aufzeichnungspflichten bei Hochrisiko-KI",
+      "AZ54"
+    ],
+    [
+      "Automated Market Makers (AMM)",
+      "AZ59"
+    ],
+    [
+      "Automated Network Configuration",
+      "AZ60"
+    ],
+    [
+      "Automated Penetration Testing",
+      "AZ63"
+    ],
+    [
+      "Automated Performance Optimization",
+      "AZ64"
+    ],
+    [
+      "Automated Risk Assessment",
+      "AZ65"
+    ],
+    [
+      "Automatisierte Risikobewertung",
+      "AZ65"
+    ],
+    [
+      "Autonomous Systems",
+      "AZ70"
+    ],
+    [
+      "Autonome Systeme",
+      "AZ70"
+    ],
+    [
+      "Corel",
+      "L466"
+    ],
+    [
+      "Corell",
+      "L466"
+    ],
+    [
+      "Custom LM (eigenes Sprachmodell)",
+      "L509"
+    ],
+    [
+      "Custom LM (Large Model)",
+      "L509"
+    ],
+    [
+      "Maschinelles Bewusstsein",
+      "L2397"
+    ],
+    [
+      "Maschinelle Bewusstsein",
+      "L2397"
+    ],
+    [
+      "Maschinenrichtlinie und EU-Maschinenverordnung",
+      "L2394"
+    ],
+    [
+      "Maschinen / Maschinenrichtlinie (2006/42/EG)",
+      "L2394"
+    ],
+    [
+      "OpenAI Gym und Gymnasium",
+      "L2910"
+    ],
+    [
+      "Gymnasium (Reinforcement Learning)",
+      "L2910"
+    ],
+    [
+      "OpenAI Gym",
+      "L2910"
+    ],
+    [
+      "Open Loop Control und Closed Loop Control (Steuerung und Regelung)",
+      "L2892"
+    ],
+    [
+      "Open Loop Control / Closed Loop Control (Offene Regelung / Geschlossene Regelung)",
+      "L2892"
+    ],
+    [
+      "Pinokio (Installation von KI-Anwendungen)",
+      "L3141"
+    ],
+    [
+      "Pinocchio",
+      "L3141"
+    ],
+    [
+      "Pinokio-Ordner",
+      "L3143"
+    ],
+    [
+      "Pinocchio Ordner",
+      "L3143"
+    ],
+    [
+      "Topaz Photo",
+      "W344"
+    ],
+    [
+      "Topaz Photo AI",
+      "W344"
+    ],
+    [
+      "Watson Health und der Nachfolger Merative",
+      "L4484"
+    ],
+    [
+      "Merative",
+      "L4484"
+    ],
+    [
+      "Watson Health",
+      "L4484"
+    ],
+    [
+      "Weiterleitung und Inferenz",
+      "L4508"
+    ],
+    [
+      "Weiterleitung (Inferences)",
+      "L4508"
+    ],
+    [
+      "Wiederholende neuronale Netze (Suchbegriff für RNN)",
+      "L4528"
+    ],
+    [
+      "Wiederholende Neuronale Netze (RNN)",
+      "L4528"
     ]
   ]
 }
