@@ -674,6 +674,10 @@
     }
   ],
   "other": [
+    ["Data Leakage beim Modelltraining", "Q09"],
+    ["Datenleck beim Modelltraining", "Q09"],
+    ["Rechnungserkennung", "L3507"],
+    ["Bilderweiterung", "L2969"],
     [
       "Muse Spark",
       "XMuseSpark"
