@@ -657,6 +657,20 @@
       "category": "Verwandtes Thema",
       "evidence": "",
       "reason": "Auch eine Kette mehrerer Systeme kann Sprache übertragen."
+    },
+    {
+      "term": "Digitaler Omnibus",
+      "id": "XEUKI",
+      "category": "Im Artikel erklärt",
+      "evidence": "COM(2025) 837",
+      "reason": "Das EU-Paket wird vom eigenen KI-Rechtsakt abgegrenzt."
+    },
+    {
+      "term": "Digital Omnibus",
+      "id": "XEUKI",
+      "category": "Im Artikel erklärt",
+      "evidence": "COM(2025) 837",
+      "reason": "Das EU-Paket wird vom eigenen KI-Rechtsakt abgegrenzt."
     }
   ],
   "other": [
@@ -1075,6 +1089,94 @@
     [
       "Wiederholende Neuronale Netze (RNN)",
       "L4528"
+    ],
+    [
+      "Betriebsanleitung für Hochrisiko-KI",
+      "ACT45"
+    ],
+    [
+      "Betriebsanleitung",
+      "ACT45"
+    ],
+    [
+      "Instructions for use",
+      "ACT45"
+    ],
+    [
+      "KI-Servicestelle der RTR",
+      "ACT71"
+    ],
+    [
+      "KI-Servicestelle (RTR)",
+      "ACT71"
+    ],
+    [
+      "RTR KI-Servicestelle",
+      "ACT71"
+    ],
+    [
+      "Erwägungsgrund",
+      "ACT74"
+    ],
+    [
+      "Recital",
+      "ACT74"
+    ],
+    [
+      "Kleine Midcap-Unternehmen",
+      "ACT79"
+    ],
+    [
+      "SMC",
+      "ACT79"
+    ],
+    [
+      "Small mid-cap enterprises",
+      "ACT79"
+    ],
+    [
+      "EU-Verordnung",
+      "ACT80"
+    ],
+    [
+      "Verordnung der Europäischen Union",
+      "ACT80"
+    ],
+    [
+      "EU Regulation",
+      "ACT80"
+    ],
+    [
+      "Rechtsgrundlage (DSGVO)",
+      "ACT84"
+    ],
+    [
+      "Rechtsgrundlage",
+      "ACT84"
+    ],
+    [
+      "Legal basis (GDPR)",
+      "ACT84"
+    ],
+    [
+      "Zweckbindung",
+      "ACT85"
+    ],
+    [
+      "Purpose limitation",
+      "ACT85"
+    ],
+    [
+      "Mittelbare Diskriminierung",
+      "ACT93"
+    ],
+    [
+      "Indirekte Diskriminierung",
+      "ACT93"
+    ],
+    [
+      "Indirect discrimination",
+      "ACT93"
     ]
   ]
 }

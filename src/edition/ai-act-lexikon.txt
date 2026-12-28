@@ -1,0 +1,714 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>AI Act Lexikon · 97 Begriffe zur EU-KI-Verordnung</title><meta name="description" content="97 Fachbegriffe zum AI Act, Datenschutz und Arbeitsrecht auf Deutsch und Englisch. Mit 29 Beispielsätzen und Links zu den ausführlichen Erklärungen."><link rel="stylesheet" href="/edition/stil.css"><link rel="stylesheet" href="/edition/lernen.css"><link rel="stylesheet" href="/edition/david-mirga-c.css"><script src="/edition/ansicht.js"></script><link rel="canonical" href="https://kilexikon.com/ai-act-lexikon/"><link rel="icon" href="/favicon.svg"><link rel="stylesheet" href="/edition/site.css"><link rel="stylesheet" href="/edition/ai-act.css"><script defer src="/edition/ai-act.js"></script></head><body><a class="skip" href="#inhalt">Zum Inhalt</a><div class="dm-top" role="banner"><div class="dm-bar"><a class="dm-brand" href="/" aria-label="KI-Lexikon 2027, Startseite">
+<svg viewBox="0 0 52 52" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true">
+<path d="M26 21Q19 14 4 15V41Q17 40 26 46Q35 40 48 41V15Q33 14 26 21V46M10 10Q19 10 26 17Q33 10 42 10M10 22Q18 22 21 25M10 28Q18 28 21 31M42 22Q34 22 31 25M42 28Q34 28 31 31"/>
+<path fill="currentColor" stroke="none" d="M26 0Q27 6 33 7Q27 8 26 14Q25 8 19 7Q25 6 26 0"/></svg>
+<div>KI-Lexikon<span>UPDATE 2027</span></div></a><button type="button" id="dm-theme" aria-pressed="false" hidden><span aria-hidden="true">☾</span>Dunkelmodus</button><nav class="navlinks" aria-label="Lexikon"><a href="/suche/">A–Z</a><a href="/suche/?bereich=Top" data-top>Top 600</a><a href="/fachjargon/">Berufe &amp; Fachjargon</a><a href="/kurs/">KI-Kurs</a><a href="/buecher/">Bücher</a><a href="/einstieg/" class="start-here">Erste Schritte</a><a aria-current="page" href="/ai-act-lexikon/">AI Act Lexikon</a></nav></div></div><main id="inhalt" class="shell act">
+<header class="act-hero"><p class="act-kicker">EU-KI-Verordnung · Stand Dezember 2026</p>
+<h1>AI Act Lexikon</h1>
+<p>97 Begriffe auf Deutsch und Englisch. Die 29 mit einem Stern zeigen zusätzlich, wie sich der Begriff im Gespräch verwenden lässt.</p>
+<a href="#begriff-66" id="act-omni">Was ändert der KI-Omnibus?</a></header>
+<form id="act-form" role="search" hidden>
+<label>Begriff oder Kürzel<input type="search" id="act-q" placeholder="z. B. GPAI, Betreiber, Digitaler Omnibus" autocomplete="off"></label>
+<label>Thema<select id="act-group"><option value="">Alle 8 Themen</option><option value="g1">Grundbegriffe (15)</option><option value="g2">Rollen (7)</option><option value="g3">Risikostufen und Verbote (15)</option><option value="g4">Transparenz (4)</option><option value="g5">Pflichten bei Hochrisiko (19)</option><option value="g6">Zeit und Markt (9)</option><option value="g7">Behörden, Rechte, Strafen (12)</option><option value="g8">Datenschutz, Recht und Technik (16)</option></select></label>
+<label class="act-check"><input id="act-star" type="checkbox"> ★ Nur mit Beispiel</label>
+<button type="reset">Zurücksetzen</button></form>
+<p aria-live="polite" id="act-count">97 Begriffe</p>
+<noscript><p>Alle Themen und Begriffe sind hier vollständig aufgeführt.</p></noscript>
+<section class="act-group" id="g1"><h2><span>01</span> Grundbegriffe</h2><div class="act-grid">
+<article class="act-card" id="begriff-1" data-suche="">
+<h3><span class="act-star" aria-label="Mit Beispiel">★</span> KI-System</h3>
+<p class="act-en" lang="en">AI system</p>
+<p>Ein maschinengestütztes System, das aus Eingaben ableitet, wie es Vorhersagen, Inhalte, Empfehlungen oder Entscheidungen erzeugt. Es kann unterschiedlich selbstständig arbeiten.</p>
+<div class="act-example"><b>So sagen Sie es</b><br>„Leitet das System die Rangfolge aus den Bewerbungsdaten selbst ab?“</div>
+<div class="act-links"><a href="/begriff/ki-system-t352-html/">KI-System →</a></div>
+</article>
+<article class="act-card" id="begriff-2" data-suche="">
+<h3><span class="act-star" aria-label="Mit Beispiel">★</span> KI-Modell mit allgemeinem Verwendungszweck, GPAI</h3>
+<p class="act-en" lang="en">general-purpose AI model</p>
+<p>Vielseitiges Grundmodell, das in viele Anwendungen eingebaut werden kann.</p>
+<div class="act-example"><b>So sagen Sie es</b><br>„Das Modell dahinter ist GPAI, unser Chatbot ist das KI-System.“</div>
+<div class="act-links"><a href="/begriff/general-purpose-artificial-intelligence-gpai/">KI mit allgemeinem Verwendungszweck →</a></div>
+</article>
+<article class="act-card" id="begriff-3" data-suche="">
+<h3>Sprachmodell</h3>
+<p class="act-en" lang="en">language model</p>
+<p>Ein Sprachmodell berechnet, wie wahrscheinlich Wörter oder Wortteile in einem Zusammenhang sind. Damit kann es etwa Texte ergänzen oder Fragen beantworten.</p>
+
+<div class="act-links"><a href="/begriff/sprachmodell/">Sprachmodell →</a></div>
+</article>
+<article class="act-card" id="begriff-4" data-suche="">
+<h3>Systemisches Risiko</h3>
+<p class="act-en" lang="en">systemic risk</p>
+<p>Eine Gefahr, die von besonders leistungsfähigen KI-Modellen mit allgemeinem Verwendungszweck ausgeht und sich wegen ihrer Reichweite auf viele Menschen oder Bereiche der Gesellschaft auswirken kann.</p>
+
+<div class="act-links"><a href="/begriff/systemisches-risiko/">Systemisches Risiko →</a></div>
+</article>
+<article class="act-card" id="begriff-5" data-suche="">
+<h3><span class="act-star" aria-label="Mit Beispiel">★</span> Zweckbestimmung</h3>
+<p class="act-en" lang="en">intended purpose</p>
+<p>Wofür das KI-System laut Anbieter gedacht ist.</p>
+<div class="act-example"><b>So sagen Sie es</b><br>„Laut Zweckbestimmung ist es nur für Texte gedacht, nicht für Bewerbungen.“</div>
+<div class="act-links"><a href="/begriff/zweckbestimmung/">Zweckbestimmung →</a></div>
+</article>
+<article class="act-card" id="begriff-6" data-suche="">
+<h3>Eingabedaten</h3>
+<p class="act-en" lang="en">input data</p>
+<p>Was in das KI-System hineingeht.</p>
+
+<div class="act-links"><a href="/begriff/eingabe/">Eingabe →</a></div>
+</article>
+<article class="act-card" id="begriff-7" data-suche="">
+<h3>Ausgabe</h3>
+<p class="act-en" lang="en">output</p>
+<p>Was herauskommt, etwa Text, Bewertung oder Empfehlung.</p>
+
+<div class="act-links"><a href="/begriff/ausgabe-eines-ki-systems/">Ausgabe eines KI-Systems →</a></div>
+</article>
+<article class="act-card" id="begriff-8" data-suche="">
+<h3>Trainingsdaten</h3>
+<p class="act-en" lang="en">training data</p>
+<p>Daten, mit denen die KI lernt.</p>
+
+<div class="act-links"><a href="/begriff/trainingsdaten/">Trainingsdaten →</a></div>
+</article>
+<article class="act-card" id="begriff-9" data-suche="">
+<h3>Prompt</h3>
+<p class="act-en" lang="en">prompt</p>
+<p>Eingabe oder Auftrag an die KI.</p>
+
+<div class="act-links"><a href="/begriff/prompt/">Prompt →</a></div>
+</article>
+<article class="act-card" id="begriff-10" data-suche="">
+<h3><span class="act-star" aria-label="Mit Beispiel">★</span> KI-Kompetenz</h3>
+<p class="act-en" lang="en">AI literacy</p>
+<p>Wissen, um KI sachkundig einzusetzen und Risiken zu kennen.</p>
+<div class="act-example"><b>So sagen Sie es</b><br>„Für die KI-Kompetenz weisen wir jeden passend zur Aufgabe ein.“</div>
+<div class="act-links"><a href="/begriff/ki-kompetenz/">KI-Kompetenz →</a></div>
+</article>
+<article class="act-card" id="begriff-11" data-suche="">
+<h3><span class="act-star" aria-label="Mit Beispiel">★</span> Schatten-KI</h3>
+<p class="act-en" lang="en">shadow AI</p>
+<p>KI-Nutzung ohne Wissen der Firma.</p>
+<div class="act-example"><b>So sagen Sie es</b><br>„Wir prüfen, ob im Team nicht freigegebene KI-Dienste genutzt werden.“</div>
+<div class="act-links"><a href="/begriff/schatten-ki/">Schatten-KI →</a></div>
+</article>
+<article class="act-card" id="begriff-12" data-suche="">
+<h3><span class="act-star" aria-label="Mit Beispiel">★</span> KI-Register</h3>
+<p class="act-en" lang="en">AI inventory</p>
+<p>Interne Liste aller KI-Einsätze, so nicht ausdrücklich vorgeschrieben.</p>
+<div class="act-example"><b>So sagen Sie es</b><br>„Steht das Werkzeug schon im KI-Register?“</div>
+<div class="act-links"><a href="/begriff/ki-inventar/">KI-Inventar →</a></div>
+</article>
+<article class="act-card" id="begriff-13" data-suche="">
+<h3>KI-Richtlinie, Nutzungsrichtlinie</h3>
+<p class="act-en" lang="en">internal AI policy</p>
+<p>Betriebsinterne Spielregeln, welche KI-Werkzeuge wofür genutzt werden dürfen und welche Daten tabu sind.</p>
+
+<div class="act-links"><a href="/begriff/ki-richtlinie/">KI-Richtlinie →</a></div>
+</article>
+<article class="act-card" id="begriff-14" data-suche="">
+<h3>Halluzination</h3>
+<p class="act-en" lang="en">hallucination</p>
+<p>KI-Ausgabe, die plausibel klingt, aber sachlich falsch oder frei erfunden ist.</p>
+
+<div class="act-links"><a href="/begriff/halluzination-hallucination/">Halluzination →</a></div>
+</article>
+<article class="act-card" id="begriff-15" data-suche="Open Source">
+<h3>Quelloffene KI-Modelle, Open-Source-Lizenz</h3>
+<p class="act-en" lang="en">free and open-source AI models</p>
+<p>Bei frei und quelloffen lizenzierten KI-Systemen nennt Artikel 2 Absatz 12 Ausnahmen. Hochrisiko-KI und die Fälle der Artikel 5 und 50 sind davon ausgenommen. Für allgemeine KI-Modelle gelten eigene Regeln.</p>
+
+<div class="act-links"><a href="/begriff/open-source-bei-ki/">Open Source bei KI →</a></div>
+</article>
+</div><a class="act-up" href="#inhalt">Zurück zur Suche ↑</a></section>
+<section class="act-group" id="g2"><h2><span>02</span> Rollen</h2><div class="act-grid">
+<article class="act-card" id="begriff-16" data-suche="">
+<h3><span class="act-star" aria-label="Mit Beispiel">★</span> Anbieter</h3>
+<p class="act-en" lang="en">provider</p>
+<p>Entwickelt ein KI-System oder lässt es entwickeln und bringt es unter eigenem Namen heraus oder nimmt es so in Betrieb.</p>
+<div class="act-example"><b>So sagen Sie es</b><br>„Wer bringt das System unter eigenem Namen auf den Markt?“</div>
+<div class="act-links"><a href="/begriff/anbieter-eines-ki-systems/">Anbieter eines KI-Systems →</a></div>
+</article>
+<article class="act-card" id="begriff-17" data-suche="">
+<h3><span class="act-star" aria-label="Mit Beispiel">★</span> Betreiber</h3>
+<p class="act-en" lang="en">deployer</p>
+<p>Nutzt ein KI-System beruflich in eigener Verantwortung.</p>
+<div class="act-example"><b>So sagen Sie es</b><br>„Wir setzen das System unter eigener Verantwortung ein und prüfen unsere Rolle als Betreiber.“</div>
+<div class="act-links"><a href="/begriff/betreiber-eines-ki-systems/">Betreiber eines KI-Systems →</a></div>
+</article>
+<article class="act-card" id="begriff-18" data-suche="">
+<h3>Einführer</h3>
+<p class="act-en" lang="en">importer</p>
+<p>Stelle mit Sitz oder Niederlassung in der EU, die ein KI-System unter dem Namen oder der Marke einer außerhalb der EU ansässigen Person oder Organisation auf den EU-Markt bringt.</p>
+
+<div class="act-links"><a href="/begriff/einf%C3%BChrer-eu-ai-act/">Einführer →</a></div>
+</article>
+<article class="act-card" id="begriff-19" data-suche="">
+<h3>Händler</h3>
+<p class="act-en" lang="en">distributor</p>
+<p>Gibt ein KI-System in der EU weiter, ohne Anbieter oder Einführer zu sein.</p>
+
+<div class="act-links"><a href="/begriff/h%C3%A4ndler/">Händler →</a></div>
+</article>
+<article class="act-card" id="begriff-20" data-suche="">
+<h3>Bevollmächtigter</h3>
+<p class="act-en" lang="en">authorised representative</p>
+<p>Übernimmt schriftlich beauftragt Pflichten für den Anbieter.</p>
+
+<div class="act-links"><a href="/begriff/bevollm%C3%A4chtigter/">Bevollmächtigter →</a></div>
+</article>
+<article class="act-card" id="begriff-21" data-suche="">
+<h3>Produkthersteller</h3>
+<p class="act-en" lang="en">product manufacturer</p>
+<p>Wer ein Produkt unter eigenem Namen oder eigener Marke anbietet, kann unter bestimmten Voraussetzungen auch zum Anbieter der darin enthaltenen Hochrisiko-KI werden.</p>
+
+<div class="act-links"><a href="/begriff/produkthersteller/">Produkthersteller →</a></div>
+</article>
+<article class="act-card" id="begriff-22" data-suche="">
+<h3>Akteur</h3>
+<p class="act-en" lang="en">operator</p>
+<p>Sammelbegriff für Anbieter, Produkthersteller, Betreiber, Bevollmächtigte, Einführer und Händler.</p>
+
+<div class="act-links"><a href="/begriff/akteur-nach-der-eu-ki-verordnung/">Akteur nach der EU-KI-Verordnung →</a></div>
+</article>
+</div><a class="act-up" href="#inhalt">Zurück zur Suche ↑</a></section>
+<section class="act-group" id="g3"><h2><span>03</span> Risikostufen und Verbote</h2><div class="act-grid">
+<article class="act-card" id="begriff-23" data-suche="">
+<h3>Risikostufen</h3>
+<p class="act-en" lang="en">risk levels</p>
+<p>Die EU-Kommission veranschaulicht KI-Risiken in vier Stufen. Die rechtliche Einordnung richtet sich nach dem konkreten Zweck und den einschlägigen Vorschriften.</p>
+
+<div class="act-links"><a href="/begriff/risikobasierter-ansatz-der-eu-ki-verordnung/">Risikobasierter Ansatz der EU-KI-Verordnung →</a></div>
+</article>
+<article class="act-card" id="begriff-24" data-suche="">
+<h3><span class="act-star" aria-label="Mit Beispiel">★</span> Verbotene Praktiken</h3>
+<p class="act-en" lang="en">prohibited AI practices</p>
+<p>Artikel 5 nennt verbotene KI-Praktiken. Je nach Einsatz gelten eigene Voraussetzungen und eng begrenzte Ausnahmen.</p>
+<div class="act-example"><b>So sagen Sie es</b><br>„Bei der Emotionserkennung am Arbeitsplatz müssen wir zuerst die Verbote und Ausnahmen prüfen.“</div>
+<div class="act-links"><a href="/begriff/verbotene-ki-praktiken/">Verbotene KI-Praktiken →</a></div>
+</article>
+<article class="act-card" id="begriff-25" data-suche="">
+<h3><span class="act-star" aria-label="Mit Beispiel">★</span> Emotionserkennung</h3>
+<p class="act-en" lang="en">emotion recognition</p>
+<p>KI leitet Gefühle oder Absichten aus biometrischen Daten ab.</p>
+<div class="act-example"><b>So sagen Sie es</b><br>„Emotionserkennung am Arbeitsplatz ist bis auf enge Ausnahmen verboten.“</div>
+<div class="act-links"><a href="/begriff/emotionserkennung/">Emotionserkennung →</a></div>
+</article>
+<article class="act-card" id="begriff-26" data-suche="">
+<h3>Social Scoring</h3>
+<p class="act-en" lang="en">social scoring</p>
+<p>Bewertung von Menschen nach Verhalten oder Persönlichkeit, die zu ungerechtfertigten Nachteilen führt.</p>
+
+<div class="act-links"><a href="/begriff/social-scoring-sozialbewertung/">Social Scoring →</a></div>
+</article>
+<article class="act-card" id="begriff-27" data-suche="">
+<h3><span class="act-star" aria-label="Mit Beispiel">★</span> Hochrisiko-KI-System</h3>
+<p class="act-en" lang="en">high-risk AI system</p>
+<p>Für bestimmte Anwendungen gelten wegen möglicher Schäden besondere Anforderungen. Entscheidend sind der vorgesehene Einsatz und die Bedingungen von Artikel 6.</p>
+<div class="act-example"><b>So sagen Sie es</b><br>„Hochrisiko heißt nicht verboten.“</div>
+<div class="act-links"><a href="/begriff/hochrisiko-ki-system/">Hochrisiko-KI-System →</a></div>
+</article>
+<article class="act-card" id="begriff-28" data-suche="">
+<h3><span class="act-star" aria-label="Mit Beispiel">★</span> Anhang III</h3>
+<p class="act-en" lang="en">Annex III</p>
+<p>Anhang III der EU-KI-Verordnung führt acht Einsatzbereiche auf. Dazu gehört der Einsatz von KI bei der Auswahl von Bewerberinnen und Bewerbern.</p>
+<div class="act-example"><b>So sagen Sie es</b><br>„Bewerberauswahl steht in Anhang III Nummer 4.“</div>
+<div class="act-links"><a href="/begriff/hochrisiko-ki-system/">Hochrisiko-KI-System →</a></div>
+</article>
+<article class="act-card" id="begriff-29" data-suche="">
+<h3>Anhang I</h3>
+<p class="act-en" lang="en">Annex I</p>
+<p>Anhang I nennt EU-Produktvorschriften. Für die Einordnung als Hochrisiko-KI nach Artikel 6 Absatz 1 kommt es auch auf die Funktion der KI und die vorgeschriebene Prüfung durch Dritte an.</p>
+
+<div class="act-links"><a href="/begriff/hochrisiko-ki-system/">Hochrisiko-KI-System →</a></div>
+</article>
+<article class="act-card" id="begriff-30" data-suche="">
+<h3><span class="act-star" aria-label="Mit Beispiel">★</span> Profiling</h3>
+<p class="act-en" lang="en">profiling</p>
+<p>Automatische Auswertung persönlicher Merkmale eines Menschen.</p>
+<div class="act-example"><b>So sagen Sie es</b><br>„Bei Profiling greift die Ausnahme nach Artikel 6 Absatz 3 nicht.“</div>
+<div class="act-links"><a href="/begriff/profiling/">Profiling →</a></div>
+</article>
+<article class="act-card" id="begriff-31" data-suche="">
+<h3>Hochrisiko-Ausnahme (Art. 6 Abs. 3)</h3>
+<p class="act-en" lang="en">exception to high-risk classification</p>
+<p>Bei Systemen nach Anhang III kann eine dokumentierte Ausnahme greifen, wenn kein erhebliches Risiko besteht und mindestens eine gesetzliche Bedingung erfüllt ist. Bei Profiling natürlicher Personen greift sie nicht.</p>
+
+<div class="act-links"><a href="/begriff/hochrisiko-ki-system/">Hochrisiko-KI-System →</a></div>
+</article>
+<article class="act-card" id="begriff-32" data-suche="">
+<h3>Kritische Infrastruktur</h3>
+<p class="act-en" lang="en">critical infrastructure</p>
+<p>Anhang III erfasst bestimmte KI-Sicherheitsbauteile beim Betrieb kritischer digitaler Infrastruktur, im Straßenverkehr und bei der Versorgung mit Wasser, Gas, Wärme oder Strom.</p>
+
+<div class="act-links"><a href="/begriff/kritische-infrastruktur/">Kritische Infrastruktur →</a></div>
+</article>
+<article class="act-card" id="begriff-33" data-suche="">
+<h3>Sicherheitsbauteil</h3>
+<p class="act-en" lang="en">safety component</p>
+<p>Teil mit Sicherheitsfunktion, oder dessen Ausfall Menschen oder Eigentum gefährdet.</p>
+
+<div class="act-links"><a href="/begriff/sicherheitsbauteil/">Sicherheitsbauteil →</a></div>
+</article>
+<article class="act-card" id="begriff-34" data-suche="">
+<h3>Biometrische Daten</h3>
+<p class="act-en" lang="en">biometric data</p>
+<p>Personenbezogene Daten, die durch spezielle technische Verfahren aus körperlichen oder verhaltensbezogenen Merkmalen gewonnen werden. Ein gewöhnliches Foto allein genügt dafür nicht.</p>
+
+<div class="act-links"><a href="/begriff/biometrie-und-biometrische-daten/">Biometrie und biometrische Daten →</a></div>
+</article>
+<article class="act-card" id="begriff-35" data-suche="">
+<h3>Biometrische Verifizierung</h3>
+<p class="act-en" lang="en">biometric verification</p>
+<p>Bei diesem Eins-zu-eins-Abgleich prüft das System, ob die biometrischen Merkmale zu den hinterlegten Daten der angegebenen Person passen.</p>
+
+<div class="act-links"><a href="/begriff/biometrische-verifizierung/">Biometrische Verifizierung →</a></div>
+</article>
+<article class="act-card" id="begriff-36" data-suche="">
+<h3>Biometrische Fernidentifizierung</h3>
+<p class="act-en" lang="en">remote biometric identification</p>
+<p>Ein System gleicht biometrische Merkmale ohne aktive Mitwirkung der Person mit einer Datenbank ab. Das kann in Echtzeit oder nachträglich geschehen.</p>
+
+<div class="act-links"><a href="/begriff/biometrische-echtzeit-fernidentifizierung/">Biometrische Echtzeit-Fernidentifizierung →</a></div>
+</article>
+<article class="act-card" id="begriff-37" data-suche="">
+<h3>Biometrische Kategorisierung</h3>
+<p class="act-en" lang="en">biometric categorisation</p>
+<p>Einteilung von Menschen in Gruppen nach biometrischen Daten.</p>
+
+<div class="act-links"><a href="/begriff/biometrische-kategorisierung/">Biometrische Kategorisierung →</a></div>
+</article>
+</div><a class="act-up" href="#inhalt">Zurück zur Suche ↑</a></section>
+<section class="act-group" id="g4"><h2><span>04</span> Transparenz</h2><div class="act-grid">
+<article class="act-card" id="begriff-38" data-suche="">
+<h3><span class="act-star" aria-label="Mit Beispiel">★</span> Transparenzpflicht</h3>
+<p class="act-en" lang="en">transparency obligation</p>
+<p>Artikel 50 sieht je nach Einsatz unterschiedliche Hinweise vor, etwa bei der Interaktion mit einem Chatbot oder bei der Veröffentlichung eines Deepfakes.</p>
+<div class="act-example"><b>So sagen Sie es</b><br>„Ist für unsere Kunden sofort erkennbar, dass hier ein Chatbot antwortet?“</div>
+<div class="act-links"><a href="/begriff/transparenzpflichten-der-eu-ki-verordnung/">Transparenzpflichten der EU-KI-Verordnung →</a></div>
+</article>
+<article class="act-card" id="begriff-39" data-suche="">
+<h3><span class="act-star" aria-label="Mit Beispiel">★</span> Deepfake</h3>
+<p class="act-en" lang="en">deep fake</p>
+<p>Eine mit KI erzeugte oder veränderte Bild-, Ton- oder Videoaufnahme, die realen Personen, Orten, Gegenständen oder Ereignissen ähnelt und fälschlich echt wirkt.</p>
+<div class="act-example"><b>So sagen Sie es</b><br>„Das ist ein Deepfake, also legen wir es offen.“</div>
+<div class="act-links"><a href="/begriff/deepfake/">Deepfake →</a></div>
+</article>
+<article class="act-card" id="begriff-40" data-suche="">
+<h3>Maschinenlesbare Kennzeichnung</h3>
+<p class="act-en" lang="en">machine-readable marking</p>
+<p>Technisches Merkmal, an dem Programme erkennen können, dass Inhalte von einer KI erzeugt oder verändert wurden.</p>
+
+<div class="act-links"><a href="/begriff/kennzeichnungspflicht-fur-ki-inhalte/">Kennzeichnungspflicht für KI-Inhalte →</a></div>
+</article>
+<article class="act-card" id="begriff-41" data-suche="">
+<h3>Redaktionelle Verantwortung</h3>
+<p class="act-en" lang="en">editorial responsibility</p>
+<p>Eine Person oder Organisation trägt die Verantwortung für eine Veröffentlichung. Bei KI-Texten zu Angelegenheiten von öffentlichem Interesse ist auch eine menschliche Prüfung oder redaktionelle Kontrolle Voraussetzung für eine Ausnahme von der Offenlegung.</p>
+
+<div class="act-links"><a href="/begriff/kennzeichnungspflicht-fur-ki-inhalte/">Kennzeichnungspflicht für KI-Inhalte →</a></div>
+</article>
+</div><a class="act-up" href="#inhalt">Zurück zur Suche ↑</a></section>
+<section class="act-group" id="g5"><h2><span>05</span> Pflichten bei Hochrisiko</h2><div class="act-grid">
+<article class="act-card" id="begriff-42" data-suche="">
+<h3><span class="act-star" aria-label="Mit Beispiel">★</span> Menschliche Aufsicht</h3>
+<p class="act-en" lang="en">human oversight</p>
+<p>Ein befähigter Mensch überwacht, kann verwerfen und stoppen.</p>
+<div class="act-example"><b>So sagen Sie es</b><br>„Nur auf ‚Bestätigen‘ klicken ist keine menschliche Aufsicht.“</div>
+<div class="act-links"><a href="/begriff/menschliche-aufsicht-t420-html/">Menschliche Aufsicht →</a></div>
+</article>
+<article class="act-card" id="begriff-43" data-suche="">
+<h3>Automatisierungsbias</h3>
+<p class="act-en" lang="en">automation bias</p>
+<p>Neigung, der Maschine zu schnell zu glauben.</p>
+
+<div class="act-links"><a href="/begriff/automationsbias/">Automationsbias →</a></div>
+</article>
+<article class="act-card" id="begriff-44" data-suche="">
+<h3>Verzerrung, Bias</h3>
+<p class="act-en" lang="en">bias</p>
+<p>Systematische Schieflage, die Gruppen benachteiligen kann.</p>
+
+<div class="act-links"><a href="/begriff/bias-verzerrung/">Bias →</a></div>
+</article>
+<article class="act-card" id="begriff-45" data-suche="Gebrauchsanweisung">
+<h3><span class="act-star" aria-label="Mit Beispiel">★</span> Betriebsanleitung</h3>
+<p class="act-en" lang="en">instructions for use</p>
+<p>Die Betriebsanleitung erklärt, wofür ein KI-System vorgesehen ist, wo seine Grenzen liegen und wie es zu bedienen und zu überwachen ist. Artikel 13 beschreibt die Angaben, die Betreiber von Hochrisiko-KI erhalten sollen.</p>
+<div class="act-example"><b>So sagen Sie es</b><br>„Bitte schicken Sie uns die Betriebsanleitung nach Artikel 13.“</div>
+<div class="act-links"><a href="/begriff/betriebsanleitung-hochrisiko-ki/">Betriebsanleitung für Hochrisiko-KI →</a></div>
+</article>
+<article class="act-card" id="begriff-46" data-suche="">
+<h3>Technische Dokumentation</h3>
+<p class="act-en" lang="en">technical documentation</p>
+<p>Unterlagen, mit denen der Anbieter Aufbau, Entwicklung und Prüfung des KI-Systems nachvollziehbar macht.</p>
+
+<div class="act-links"><a href="/begriff/technische-dokumentation/">Technische Dokumentation →</a></div>
+</article>
+<article class="act-card" id="begriff-47" data-suche="">
+<h3>Protokolle</h3>
+<p class="act-en" lang="en">logs</p>
+<p>Automatische Aufzeichnungen von Ereignissen im Betrieb eines KI-Systems. Sie helfen, den Ablauf eines Vorfalls nachzuvollziehen.</p>
+
+<div class="act-links"><a href="/begriff/protokollierung-logs/">Protokollierung (Logs) →</a></div>
+</article>
+<article class="act-card" id="begriff-48" data-suche="">
+<h3>Risikomanagement</h3>
+<p class="act-en" lang="en">risk management</p>
+<p>Beim Risikomanagement ermitteln, bewerten und verringern Anbieter die Risiken eines KI-Systems während seines gesamten Lebenszyklus.</p>
+
+<div class="act-links"><a href="/begriff/risikomanagement-risikomanagementsystem/">Risikomanagement / Risikomanagementsystem →</a></div>
+</article>
+<article class="act-card" id="begriff-49" data-suche="">
+<h3>Qualitätsmanagement</h3>
+<p class="act-en" lang="en">quality management system</p>
+<p>Feste Abläufe des Anbieters, damit Regeln eingehalten werden.</p>
+
+<div class="act-links"><a href="/begriff/qms-qualit%C3%A4tsmanagementsystem/">Qualitätsmanagementsystem →</a></div>
+</article>
+<article class="act-card" id="begriff-50" data-suche="">
+<h3><span class="act-star" aria-label="Mit Beispiel">★</span> Konformitätsbewertung</h3>
+<p class="act-en" lang="en">conformity assessment</p>
+<p>Verfahren, das prüft, ob die Anforderungen erfüllt sind.</p>
+<div class="act-example"><b>So sagen Sie es</b><br>„Wurde die Konformitätsbewertung schon gemacht?“</div>
+<div class="act-links"><a href="/begriff/konformitatsbewertung/">Konformitätsbewertung →</a></div>
+</article>
+<article class="act-card" id="begriff-51" data-suche="">
+<h3>EU-Konformitätserklärung</h3>
+<p class="act-en" lang="en">EU declaration of conformity</p>
+<p>Schriftliche Erklärung des Anbieters, dass die Anforderungen erfüllt sind.</p>
+
+<div class="act-links"><a href="/begriff/eu-konformit%C3%A4tserkl%C3%A4rung/">EU-Konformitätserklärung →</a></div>
+</article>
+<article class="act-card" id="begriff-52" data-suche="">
+<h3>CE-Kennzeichnung</h3>
+<p class="act-en" lang="en">CE marking</p>
+<p>Mit der CE-Kennzeichnung erklärt der Verantwortliche, dass die einschlägigen EU-Anforderungen erfüllt sind.</p>
+
+<div class="act-links"><a href="/begriff/ce-kennzeichnung/">CE-Kennzeichnung →</a></div>
+</article>
+<article class="act-card" id="begriff-53" data-suche="">
+<h3>Notifizierte Stelle</h3>
+<p class="act-en" lang="en">notified body</p>
+<p>Amtlich benannte, unabhängige Prüfstelle.</p>
+
+<div class="act-links"><a href="/begriff/notifizierte-stelle-t449-html/">Notifizierte Stelle →</a></div>
+</article>
+<article class="act-card" id="begriff-54" data-suche="">
+<h3>Harmonisierte Norm</h3>
+<p class="act-en" lang="en">harmonised standard</p>
+<p>Europäische Norm, die im Auftrag der EU-Kommission erarbeitet wurde. Ein Beispiel für das Qualitätsmanagement bei KI ist EN 18286:2026.</p>
+
+<div class="act-links"><a href="/begriff/harmonisierte-normen/">Harmonisierte Normen →</a> · <a href="https://www.cencenelec.eu/news-events/news/2026/en-in-the-spotlight/2026-10-15-en-18286-2026-published-in-ojeu/">EN 18286:2026</a></div>
+</article>
+<article class="act-card" id="begriff-55" data-suche="">
+<h3>Konformitätsvermutung</h3>
+<p class="act-en" lang="en">presumption of conformity</p>
+<p>Wer eine im EU-Amtsblatt angeführte harmonisierte Norm einhält, kann sich für die abgedeckten Anforderungen auf die gesetzliche Konformitätsvermutung stützen.</p>
+
+<div class="act-links"><a href="/begriff/konformit%C3%A4tsvermutung/">Konformitätsvermutung →</a></div>
+</article>
+<article class="act-card" id="begriff-56" data-suche="">
+<h3>Gemeinsame Spezifikation</h3>
+<p class="act-en" lang="en">common specification</p>
+<p>Technische Vorgabe der Kommission, wenn passende Normen fehlen.</p>
+
+<div class="act-links"><a href="/begriff/gemeinsame-spezifikationen/">Gemeinsame Spezifikationen →</a></div>
+</article>
+<article class="act-card" id="begriff-57" data-suche="Verhaltenskodex GPAI">
+<h3>Praxisleitfaden für KI-Modelle</h3>
+<p class="act-en" lang="en">code of practice</p>
+<p>Freiwilliger Leitfaden, der Anbietern von KI-Modellen mit allgemeinem Verwendungszweck helfen kann, die Einhaltung ihrer Pflichten nachzuweisen. Das KI-Büro begleitet die Entwicklung.</p>
+
+<div class="act-links"><a href="/begriff/praxisleitfaden-f%C3%BCr-ki-modelle/">Praxisleitfaden (für KI-Modelle) →</a></div>
+</article>
+<article class="act-card" id="begriff-58" data-suche="">
+<h3>EU-Datenbank</h3>
+<p class="act-en" lang="en">EU database</p>
+<p>Europäisches Verzeichnis für bestimmte KI-Systeme. Wer Angaben eintragen muss und wer sie einsehen darf, hängt vom jeweiligen Einsatz ab.</p>
+
+<div class="act-links"><a href="/begriff/eu-datenbank-f%C3%BCr-hochrisiko-ki-systeme/">EU-Datenbank (für Hochrisiko-KI-Systeme) →</a></div>
+</article>
+<article class="act-card" id="begriff-59" data-suche="">
+<h3><span class="act-star" aria-label="Mit Beispiel">★</span> Grundrechte-Folgenabschätzung, FRIA</h3>
+<p class="act-en" lang="en">fundamental rights impact assessment</p>
+<p>Prüfung der Folgen für Grundrechte, nur für bestimmte Betreiber Pflicht.</p>
+<div class="act-example"><b>So sagen Sie es</b><br>„Müssen wir vor diesem Einsatz die Folgen für Grundrechte prüfen?“</div>
+<div class="act-links"><a href="/begriff/grundrechte-folgenabsch%C3%A4tzung/">Grundrechte-Folgenabschätzung →</a></div>
+</article>
+<article class="act-card" id="begriff-60" data-suche="">
+<h3><span class="act-star" aria-label="Mit Beispiel">★</span> Schwerwiegender Vorfall</h3>
+<p class="act-en" lang="en">serious incident</p>
+<p>Vorfall mit schweren Folgen, etwa Tod, schwerer Gesundheitsschaden oder Grundrechtsverletzung.</p>
+<div class="act-example"><b>So sagen Sie es</b><br>„Das könnte ein schwerwiegender Vorfall sein, wir informieren sofort den Anbieter.“</div>
+<div class="act-links"><a href="/begriff/schwerwiegender-vorfall/">Schwerwiegender Vorfall →</a></div>
+</article>
+</div><a class="act-up" href="#inhalt">Zurück zur Suche ↑</a></section>
+<section class="act-group" id="g6"><h2><span>06</span> Zeit und Markt</h2><div class="act-grid">
+<article class="act-card" id="begriff-61" data-suche="">
+<h3><span class="act-star" aria-label="Mit Beispiel">★</span> Inverkehrbringen</h3>
+<p class="act-en" lang="en">placing on the market</p>
+<p>Erste Bereitstellung auf dem EU-Markt.</p>
+<div class="act-example"><b>So sagen Sie es</b><br>„Wann wurde das System in Verkehr gebracht?“</div>
+<div class="act-links"><a href="/begriff/inverkehrbringen/">Inverkehrbringen →</a></div>
+</article>
+<article class="act-card" id="begriff-62" data-suche="">
+<h3>Bereitstellung auf dem Markt</h3>
+<p class="act-en" lang="en">making available on the market</p>
+<p>Bereitstellung eines KI-Systems oder eines allgemeinen KI-Modells zum Vertrieb oder zur Verwendung auf dem EU-Markt im Rahmen einer Geschäftstätigkeit, auch unentgeltlich.</p>
+
+<div class="act-links"><a href="/begriff/bereitstellung-auf-dem-markt/">Bereitstellung auf dem Markt →</a></div>
+</article>
+<article class="act-card" id="begriff-63" data-suche="">
+<h3><span class="act-star" aria-label="Mit Beispiel">★</span> Inbetriebnahme</h3>
+<p class="act-en" lang="en">putting into service</p>
+<p>Bereitstellung zum ersten Gebrauch oder für den Eigengebrauch.</p>
+<div class="act-example"><b>So sagen Sie es</b><br>„Vor der Inbetriebnahme klären wir die Aufsicht.“</div>
+<div class="act-links"><a href="/begriff/einrichtung-inbetriebnahme/">Einrichtung, Inbetriebnahme →</a></div>
+</article>
+<article class="act-card" id="begriff-64" data-suche="">
+<h3>Wesentliche Veränderung</h3>
+<p class="act-en" lang="en">substantial modification</p>
+<p>Nicht eingeplante Änderung, die die Konformität beeinträchtigt oder den bewerteten Zweck ändert.</p>
+
+<div class="act-links"><a href="/begriff/wesentliche-veranderung/">Wesentliche Veränderung →</a></div>
+</article>
+<article class="act-card" id="begriff-65" data-suche="">
+<h3><span class="act-star" aria-label="Mit Beispiel">★</span> Übergangsregel („Bestandsschutz“)</h3>
+<p class="act-en" lang="en">transitional provision</p>
+<p>Eine Übergangsregel legt fest, unter welchen Voraussetzungen neue Vorschriften auch bereits eingesetzte Systeme erfassen. Der Stichtag allein entscheidet das nicht.</p>
+<div class="act-example"><b>So sagen Sie es</b><br>„Welche Übergangsregel gilt für unser bereits eingesetztes System?“</div>
+<div class="act-links"><a href="/begriff/hochrisiko-ki-system/">Hochrisiko-KI-System →</a></div>
+</article>
+<article class="act-card" id="begriff-66" data-suche="Digitaler Omnibus Digital Omnibus KI-Omnibus Änderungsverordnung">
+<h3>KI-Omnibus (EU) 2026/1744</h3>
+<p class="act-en" lang="en">Digital Omnibus on AI</p>
+<p>Der KI-Omnibus ändert die EU-KI-Verordnung. Er verschiebt zentrale Hochrisikoregeln auf 2027 und 2028 und ergänzt die Verbote. Der breitere Digitale Omnibus betrifft zusätzlich andere EU-Digitalgesetze.</p>
+
+<div class="act-links"><a href="/begriff/ki-omnibus/">KI-Omnibus →</a> · <a href="https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:52025PC0837">Vorschlag zum Digitalen Omnibus</a></div>
+</article>
+<article class="act-card" id="begriff-67" data-suche="">
+<h3><span class="act-star" aria-label="Mit Beispiel">★</span> KI-Reallabor</h3>
+<p class="act-en" lang="en">AI regulatory sandbox</p>
+<p>Behördlich begleiteter Rahmen zum Testen.</p>
+<div class="act-example"><b>So sagen Sie es</b><br>„Ein Reallabor befreit nicht von der Haftung.“</div>
+<div class="act-links"><a href="/begriff/ki-reallabor-regulatory-sandbox/">KI-Reallabor (Regulatory Sandbox) →</a></div>
+</article>
+<article class="act-card" id="begriff-68" data-suche="">
+<h3>Test unter Realbedingungen</h3>
+<p class="act-en" lang="en">testing in real-world conditions</p>
+<p>Zeitlich begrenzte Erprobung eines KI-Systems unter tatsächlichen Bedingungen außerhalb einer reinen Labor- oder Simulationsumgebung.</p>
+
+<div class="act-links"><a href="/begriff/test-unter-realbedingungen-real-world-testing/">Test unter Realbedingungen (Real-World Testing) →</a></div>
+</article>
+<article class="act-card" id="begriff-69" data-suche="">
+<h3>Drittland, EWR</h3>
+<p class="act-en" lang="en">third country, EEA</p>
+<p>Ein Drittland liegt aus EU-Sicht außerhalb der Europäischen Union. Beim Datenschutz ist der Europäische Wirtschaftsraum (EWR) wichtig. Dazu zählen die EU-Staaten sowie Island, Liechtenstein und Norwegen.</p>
+
+<div class="act-links"><a href="/begriff/drittland/">Drittland →</a></div>
+</article>
+</div><a class="act-up" href="#inhalt">Zurück zur Suche ↑</a></section>
+<section class="act-group" id="g7"><h2><span>07</span> Behörden, Rechte, Strafen</h2><div class="act-grid">
+<article class="act-card" id="begriff-70" data-suche="">
+<h3><span class="act-star" aria-label="Mit Beispiel">★</span> Marktüberwachungsbehörde</h3>
+<p class="act-en" lang="en">market surveillance authority</p>
+<p>Nationale Behörde, die kontrolliert, ob Produkte oder KI-Systeme in ihrem Zuständigkeitsbereich den gesetzlichen Anforderungen entsprechen.</p>
+<div class="act-example"><b>So sagen Sie es</b><br>„Beschwerden gehen an die Marktüberwachungsbehörde.“</div>
+<div class="act-links"><a href="/begriff/markt%C3%BCberwachungsbeh%C3%B6rde/">Marktüberwachungsbehörde →</a></div>
+</article>
+<article class="act-card" id="begriff-71" data-suche="RTR Österreich">
+<h3>KI-Servicestelle (RTR)</h3>
+<p class="act-en" lang="en">AI Service Desk</p>
+<p>Die KI-Servicestelle der Rundfunk und Telekom Regulierungs-GmbH (RTR) informiert in Österreich über künstliche Intelligenz und die EU-KI-Verordnung. Sie beantwortet Fragen zur praktischen Anwendung.</p>
+
+<div class="act-links"><a href="/begriff/ki-servicestelle-rtr/">KI-Servicestelle der RTR →</a> · <a href="https://www.rtr.at/ki-servicestelle">Zur RTR</a></div>
+</article>
+<article class="act-card" id="begriff-72" data-suche="">
+<h3>AI Office, Büro für Künstliche Intelligenz</h3>
+<p class="act-en" lang="en">AI Office</p>
+<p>EU-Stelle, vor allem für GPAI-Modelle zuständig.</p>
+
+<div class="act-links"><a href="/begriff/b%C3%BCro-f%C3%BCr-k%C3%BCnstliche-intelligenz-ki-b%C3%BCro/">Europäisches KI-Büro →</a></div>
+</article>
+<article class="act-card" id="begriff-73" data-suche="">
+<h3>Leitlinien der EU-Kommission</h3>
+<p class="act-en" lang="en">Commission guidelines</p>
+<p>Offizielle Auslegungshilfen der EU-Kommission (etwa zu KI-Systemen, Verboten oder Transparenz). Rechtlich unverbindlich, in der Praxis aber zentral für Behörden.</p>
+
+<div class="act-links"><a href="/begriff/leitlinien-der-kommission-ethik-/">Leitlinien (der Kommission / Ethik-) →</a></div>
+</article>
+<article class="act-card" id="begriff-74" data-suche="">
+<h3>Erwägungsgrund</h3>
+<p class="act-en" lang="en">recital</p>
+<p>Ein Erwägungsgrund erklärt Ziele und Hintergründe eines EU-Rechtsakts. Die nummerierten Abschnitte stehen vor den Artikeln und helfen bei deren Auslegung. Sie begründen für sich allein keine Pflicht.</p>
+
+<div class="act-links"><a href="/begriff/erwaegungsgrund/">Erwägungsgrund →</a></div>
+</article>
+<article class="act-card" id="begriff-75" data-suche="">
+<h3>Betroffene Person</h3>
+<p class="act-en" lang="en">affected person, data subject</p>
+<p>Im Datenschutz ist die Person gemeint, auf die sich Daten beziehen. Im KI-Kontext kann auch betroffen sein, wer die Folgen eines KI-Einsatzes spürt, ohne das System selbst zu bedienen.</p>
+
+<div class="act-links"><a href="/begriff/von-ki-betroffene-person/">Von KI betroffene Person →</a></div>
+</article>
+<article class="act-card" id="begriff-76" data-suche="">
+<h3>Recht auf Erläuterung</h3>
+<p class="act-en" lang="en">right to explanation</p>
+<p>Bei bestimmten Entscheidungen auf Grundlage von Hochrisiko-KI können betroffene Personen nach Artikel 86 der EU-KI-Verordnung verlangen, dass ihnen die Rolle der KI und die wichtigsten Elemente der Entscheidung erklärt werden.</p>
+
+<div class="act-links"><a href="/begriff/automatisierte-einzelfallentscheidung-und-erklarungsrechte/">Automatisierte Einzelfallentscheidung und Erklärungsrechte →</a></div>
+</article>
+<article class="act-card" id="begriff-77" data-suche="">
+<h3><span class="act-star" aria-label="Mit Beispiel">★</span> Geldbuße, Bußgeld</h3>
+<p class="act-en" lang="en">administrative fine</p>
+<p>Eine finanzielle Sanktion bei bestimmten Verstößen. Je nach Verstoß und Unternehmen gelten unterschiedliche Obergrenzen.</p>
+<div class="act-example"><b>So sagen Sie es</b><br>„Welche Obergrenze gilt für diesen Verstoß?“</div>
+<div class="act-links"><a href="/begriff/geldbu%C3%9Fen/">Geldbußen →</a></div>
+</article>
+<article class="act-card" id="begriff-78" data-suche="">
+<h3>KMU</h3>
+<p class="act-en" lang="en">SME</p>
+<p>Kleinst-, kleine und mittlere Unternehmen.</p>
+
+<div class="act-links"><a href="/begriff/kleine-und-mittlere-unternehmen-kmu/">Kleine und mittlere Unternehmen (KMU) →</a></div>
+</article>
+<article class="act-card" id="begriff-79" data-suche="">
+<h3>Kleine Midcap-Unternehmen, SMC</h3>
+<p class="act-en" lang="en">small mid-cap enterprises, SMC</p>
+<p>Kleine Midcap-Unternehmen sind laut EU-Empfehlung 2025/1099 keine KMU mehr. Sie beschäftigen weniger als 750 Personen und haben höchstens 150 Millionen Euro Jahresumsatz oder höchstens 129 Millionen Euro Bilanzsumme. Beteiligungen können mitzählen.</p>
+
+<div class="act-links"><a href="/begriff/kleine-midcap-unternehmen/">Kleine Midcap-Unternehmen →</a></div>
+</article>
+<article class="act-card" id="begriff-80" data-suche="">
+<h3>EU-Verordnung</h3>
+<p class="act-en" lang="en">regulation</p>
+<p>Eine EU-Verordnung ist ein Rechtsakt der Europäischen Union. Sie ist in allen Teilen verbindlich und gilt unmittelbar in jedem Mitgliedstaat. Einzelne Bestimmungen können unterschiedliche Starttermine haben.</p>
+
+<div class="act-links"><a href="/begriff/eu-verordnung/">EU-Verordnung →</a></div>
+</article>
+<article class="act-card" id="begriff-81" data-suche="">
+<h3>EU-Richtlinie</h3>
+<p class="act-en" lang="en">directive</p>
+<p>Eine EU-Richtlinie gibt den angesprochenen Mitgliedstaaten verbindliche Ziele vor. Die Staaten wählen die Form und die Mittel der Umsetzung.</p>
+
+<div class="act-links"><a href="/begriff/richtlinie-eu/">Richtlinie (EU) →</a></div>
+</article>
+</div><a class="act-up" href="#inhalt">Zurück zur Suche ↑</a></section>
+<section class="act-group" id="g8"><h2><span>08</span> Datenschutz, Recht und Technik</h2><div class="act-grid">
+<article class="act-card" id="begriff-82" data-suche="">
+<h3>DSGVO</h3>
+<p class="act-en" lang="en">GDPR, General Data Protection Regulation</p>
+<p>Die Datenschutz-Grundverordnung regelt den Umgang mit personenbezogenen Daten in ihrem Anwendungsbereich. Ihre Anforderungen gelten auch beim Einsatz von KI.</p>
+
+<div class="act-links"><a href="/begriff/datenschutz-grundverordnung-dsgvo-gdpr/">Datenschutz-Grundverordnung →</a></div>
+</article>
+<article class="act-card" id="begriff-83" data-suche="">
+<h3><span class="act-star" aria-label="Mit Beispiel">★</span> Personenbezogene Daten</h3>
+<p class="act-en" lang="en">personal data</p>
+<p>Angaben zu einem bestimmten oder bestimmbaren Menschen.</p>
+<div class="act-example"><b>So sagen Sie es</b><br>„Wir verarbeiten personenbezogene Daten. Welche Rechtsgrundlage haben wir dafür?“</div>
+<div class="act-links"><a href="/begriff/personenbezogene-daten/">Personenbezogene Daten →</a></div>
+</article>
+<article class="act-card" id="begriff-84" data-suche="">
+<h3>Rechtsgrundlage (DSGVO)</h3>
+<p class="act-en" lang="en">legal basis</p>
+<p>Eine Rechtsgrundlage erlaubt die Verarbeitung personenbezogener Daten für einen bestimmten Zweck. Artikel 6 DSGVO nennt unter anderem die Einwilligung und die Erforderlichkeit zur Vertragserfüllung. Bei sensiblen Daten können weitere Voraussetzungen gelten.</p>
+
+<div class="act-links"><a href="/begriff/rechtsgrundlage-dsgvo/">Rechtsgrundlage (DSGVO) →</a></div>
+</article>
+<article class="act-card" id="begriff-85" data-suche="">
+<h3>Zweckbindung</h3>
+<p class="act-en" lang="en">purpose limitation</p>
+<p>Personenbezogene Daten werden für festgelegte, eindeutige und rechtmäßige Zwecke erhoben. Eine spätere Nutzung darf mit diesen Zwecken nicht unvereinbar sein. Das ist etwa beim Training einer KI mit alten Kundenanfragen zu prüfen.</p>
+
+<div class="act-links"><a href="/begriff/zweckbindung/">Zweckbindung →</a></div>
+</article>
+<article class="act-card" id="begriff-86" data-suche="">
+<h3><span class="act-star" aria-label="Mit Beispiel">★</span> Verantwortlicher</h3>
+<p class="act-en" lang="en">controller</p>
+<p>Person oder Stelle, die allein oder gemeinsam mit anderen über die Zwecke und Mittel einer Verarbeitung personenbezogener Daten entscheidet.</p>
+<div class="act-example"><b>So sagen Sie es</b><br>„Datenschutzrechtlich sind wir Verantwortlicher.“</div>
+<div class="act-links"><a href="/begriff/auftragsverarbeitung/">Auftragsverarbeitung →</a></div>
+</article>
+<article class="act-card" id="begriff-87" data-suche="">
+<h3>Auftragsverarbeiter</h3>
+<p class="act-en" lang="en">processor</p>
+<p>Person oder Stelle, die personenbezogene Daten im Auftrag eines Verantwortlichen verarbeitet.</p>
+
+<div class="act-links"><a href="/begriff/auftragsverarbeitung/">Auftragsverarbeitung →</a></div>
+</article>
+<article class="act-card" id="begriff-88" data-suche="">
+<h3>Auftragsverarbeitungsvertrag, AVV</h3>
+<p class="act-en" lang="en">data processing agreement, DPA</p>
+<p>Vertrag nach Art. 28 DSGVO mit einem Dienstleister, der personenbezogene Daten nach Weisung des Betriebs verarbeitet.</p>
+
+<div class="act-links"><a href="/begriff/auftragsverarbeitungsvertrag/">Auftragsverarbeitungsvertrag →</a></div>
+</article>
+<article class="act-card" id="begriff-89" data-suche="">
+<h3>Datenschutzbehörde, DSB</h3>
+<p class="act-en" lang="en">data protection authority, DPA</p>
+<p>Die österreichische Datenschutzbehörde beaufsichtigt die Anwendung der DSGVO. Sie nimmt Beschwerden und Meldungen von Datenschutzverletzungen entgegen.</p>
+
+<div class="act-links"><a href="/begriff/datenschutzbeh%C3%B6rden-nationale/">Datenschutzbehörden (nationale) →</a></div>
+</article>
+<article class="act-card" id="begriff-90" data-suche="">
+<h3>Pseudonymisierung</h3>
+<p class="act-en" lang="en">pseudonymisation</p>
+<p>Daten werden so verarbeitet, dass sie sich ohne gesondert aufbewahrte Zusatzinformationen keiner bestimmten Person zuordnen lassen. Sie bleiben personenbezogen.</p>
+
+<div class="act-links"><a href="/begriff/pseudonymisierung/">Pseudonymisierung →</a></div>
+</article>
+<article class="act-card" id="begriff-91" data-suche="">
+<h3><span class="act-star" aria-label="Mit Beispiel">★</span> Datenschutz-Folgenabschätzung, DSFA</h3>
+<p class="act-en" lang="en">data protection impact assessment, DPIA</p>
+<p>Vorabprüfung bei voraussichtlich hohem Risiko für Menschen.</p>
+<div class="act-example"><b>So sagen Sie es</b><br>„Vor dem Start prüfen wir, ob eine DSFA nötig ist.“</div>
+<div class="act-links"><a href="/begriff/datenschutz-folgenabsch%C3%A4tzung-dsfa/">Datenschutz-Folgenabschätzung →</a></div>
+</article>
+<article class="act-card" id="begriff-92" data-suche="">
+<h3>Betriebsvereinbarung, Betriebsrat</h3>
+<p class="act-en" lang="en">works agreement, works council</p>
+<p>Eine Betriebsvereinbarung ist eine schriftliche Vereinbarung zwischen Betrieb und Betriebsrat. In Österreich brauchen Kontrollmaßnahmen, die die Menschenwürde berühren, nach § 96 ArbVG die Zustimmung des Betriebsrats.</p>
+
+<div class="act-links"><a href="/begriff/betriebsvereinbarung-zur-ki-nutzung/">Betriebsvereinbarung zur KI-Nutzung →</a> · <a href="https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&amp;Gesetzesnummer=10008329&amp;Paragraf=96">§ 96 ArbVG</a></div>
+</article>
+<article class="act-card" id="begriff-93" data-suche="">
+<h3>Mittelbare Diskriminierung</h3>
+<p class="act-en" lang="en">indirect discrimination</p>
+<p>Eine scheinbar neutrale Regel kann Menschen mit einem geschützten Merkmal besonders benachteiligen. Im Arbeitsleben kann das etwa bei automatischer Bewerberauswahl geschehen. Entscheidend ist auch, ob ein legitimes Ziel die Regel rechtfertigt und die Mittel angemessen und erforderlich sind.</p>
+
+<div class="act-links"><a href="/begriff/mittelbare-diskriminierung/">Mittelbare Diskriminierung →</a></div>
+</article>
+<article class="act-card" id="begriff-94" data-suche="">
+<h3>Geschäftsgeheimnis</h3>
+<p class="act-en" lang="en">trade secret</p>
+<p>Geheime, wirtschaftlich wertvolle Betriebsinformation (z. B. Kalkulation oder Bauplan), die angemessen geschützt wird (§ 26b UWG), rechtlich getrennt vom Datenschutz.</p>
+
+<div class="act-links"><a href="/begriff/gesch%C3%A4ftsgeheimnisse/">Geschäftsgeheimnisse →</a></div>
+</article>
+<article class="act-card" id="begriff-95" data-suche="">
+<h3>Fine-Tuning</h3>
+<p class="act-en" lang="en">fine-tuning</p>
+<p>Ein bereits trainiertes Modell wird mit weiteren Daten an eine Aufgabe angepasst.</p>
+
+<div class="act-links"><a href="/begriff/feinabstimmung-fine-tuning/">Fine-Tuning →</a></div>
+</article>
+<article class="act-card" id="begriff-96" data-suche="">
+<h3>RAG</h3>
+<p class="act-en" lang="en">retrieval-augmented generation</p>
+<p>Ein System sucht passende Informationen in einer Wissensquelle und stellt sie einem Sprachmodell für die Antwort bereit.</p>
+
+<div class="act-links"><a href="/begriff/rag-retrieval-augmented-generation/">RAG →</a></div>
+</article>
+<article class="act-card" id="begriff-97" data-suche="">
+<h3>KI-Agent</h3>
+<p class="act-en" lang="en">AI agent</p>
+<p>Ein KI-Agent kann ein Ziel in Schritte zerlegen und mit freigegebenen Werkzeugen Handlungen ausführen.</p>
+
+<div class="act-links"><a href="/begriff/ki-agenten-ki-agenten/">KI-Agent →</a></div>
+</article>
+</div><a class="act-up" href="#inhalt">Zurück zur Suche ↑</a></section>
+<aside class="act-sources"><h2>Quellen und Rechtsstand</h2>
+<p>Die Kurztexte dienen der Orientierung. Für einen konkreten Einsatz sind die Rolle, der Verwendungszweck, die Ausnahmen und der jeweilige Geltungsbeginn entscheidend.</p>
+<p><a href="https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:02024R1689-20260727">EU-KI-Verordnung</a> · <a href="https://eur-lex.europa.eu/eli/reg/2026/1744/oj?locale=de">KI-Omnibus</a> · <a href="https://eur-lex.europa.eu/eli/reg/2016/679/oj/deu">DSGVO</a> · <a href="https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&amp;Gesetzesnummer=10008329&amp;Paragraf=96">Österreichisches Arbeitsrecht</a> · <a href="https://eur-lex.europa.eu/eli/reco/2025/1099/oj/deu">Kleine Midcap-Unternehmen</a></p></aside></main><div class="dm-end" role="contentinfo"><div class="dm-row"><a href="/">KI-Lexikon</a><a href="/ueber-den-autor/">David Mirga</a><a href="/buecher/">Bücher</a><a href="/suche/?bereich=Werkzeuge">Werkzeuge</a><a href="/lernen/">ISO 42001 Trainer</a><a href="/begriff-vorschlagen/">Begriff vorschlagen</a><a href="/kontakt/">Kontakt</a><a href="/credits/">Credits</a><a href="/changelog/">Änderungen</a><a href="/impressum/">Impressum</a><a href="/datenschutz/">Datenschutz</a></div></div></body></html>

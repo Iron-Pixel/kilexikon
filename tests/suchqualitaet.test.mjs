@@ -44,8 +44,8 @@ function setup(file,mode) {
 for (const [file,mode] of [['lexikon.js','Alle Bereiche'],['auszug.js','Top']]) {
   test(mode+' – Suchziel, Textbeleg und sichtbare Einordnung',()=>{
     const {ctx,$}=setup(file,mode);
-    assert.equal(expected.cases.length,94);
-    assert.equal(new Set(expected.cases.map(x=>x.term)).size,94);
+    assert.equal(expected.cases.length,96);
+    assert.equal(new Set(expected.cases.map(x=>x.term)).size,96);
     for(const c of expected.cases) {
       const hits=ctx.run(c.term);
       assert.equal(hits[0]?.x.id,c.id,c.term+' – falsches Ziel');
