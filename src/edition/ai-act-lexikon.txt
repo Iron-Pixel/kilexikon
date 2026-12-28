@@ -81,7 +81,7 @@
 <article class="act-card" id="begriff-10" data-suche="">
 <h3><span class="act-star" aria-label="Mit Beispiel">★</span> KI-Kompetenz</h3>
 <p class="act-en" lang="en">AI literacy</p>
-<p>Wissen, um KI sachkundig einzusetzen und Risiken zu kennen.</p>
+<p>KI-Kompetenz bedeutet, KI sachkundig einzusetzen und ihre Risiken einzuschätzen. Seit dem 2. Februar 2025 müssen Anbieter und Betreiber Maßnahmen zur Förderung der KI-Kompetenz ergreifen (Artikel 4).</p>
 <div class="act-example"><b>So sagen Sie es</b><br>„Für die KI-Kompetenz weisen wir jeden passend zur Aufgabe ein.“</div>
 <div class="act-links"><a href="/begriff/ki-kompetenz/">KI-Kompetenz →</a></div>
 </article>
@@ -116,7 +116,7 @@
 <article class="act-card" id="begriff-15" data-suche="Open Source">
 <h3>Quelloffene KI-Modelle, Open-Source-Lizenz</h3>
 <p class="act-en" lang="en">free and open-source AI models</p>
-<p>Bei frei und quelloffen lizenzierten KI-Systemen nennt Artikel 2 Absatz 12 Ausnahmen. Hochrisiko-KI und die Fälle der Artikel 5 und 50 sind davon ausgenommen. Für allgemeine KI-Modelle gelten eigene Regeln.</p>
+<p>Für frei und quelloffen lizenzierte KI-Systeme gilt der AI Act grundsätzlich nicht. Er greift aber bei Hochrisiko-KI und in den Fällen der Artikel 5 und 50. Für KI-Modelle mit allgemeinem Verwendungszweck gelten eigene Regeln.</p>
 
 <div class="act-links"><a href="/begriff/open-source-bei-ki/">Open Source bei KI →</a></div>
 </article>
@@ -383,7 +383,7 @@
 <article class="act-card" id="begriff-52" data-suche="">
 <h3>CE-Kennzeichnung</h3>
 <p class="act-en" lang="en">CE marking</p>
-<p>Mit der CE-Kennzeichnung erklärt der Verantwortliche, dass die einschlägigen EU-Anforderungen erfüllt sind.</p>
+<p>Mit der CE-Kennzeichnung erklärt der Anbieter, dass das KI-System die einschlägigen EU-Anforderungen erfüllt.</p>
 
 <div class="act-links"><a href="/begriff/ce-kennzeichnung/">CE-Kennzeichnung →</a></div>
 </article>
@@ -418,7 +418,7 @@
 <article class="act-card" id="begriff-57" data-suche="Verhaltenskodex GPAI">
 <h3>Praxisleitfaden für KI-Modelle</h3>
 <p class="act-en" lang="en">code of practice</p>
-<p>Freiwilliger Leitfaden, der Anbietern von KI-Modellen mit allgemeinem Verwendungszweck helfen kann, die Einhaltung ihrer Pflichten nachzuweisen. Das KI-Büro begleitet die Entwicklung.</p>
+<p>Der Praxisleitfaden für KI-Modelle mit allgemeinem Verwendungszweck heißt auch GPAI-Verhaltenskodex. Anbieter können ihn freiwillig nutzen, um die Einhaltung ihrer Pflichten nachzuweisen.</p>
 
 <div class="act-links"><a href="/begriff/praxisleitfaden-f%C3%BCr-ki-modelle/">Praxisleitfaden (für KI-Modelle) →</a></div>
 </article>
@@ -562,7 +562,7 @@
 <article class="act-card" id="begriff-77" data-suche="">
 <h3><span class="act-star" aria-label="Mit Beispiel">★</span> Geldbuße, Bußgeld</h3>
 <p class="act-en" lang="en">administrative fine</p>
-<p>Eine finanzielle Sanktion bei bestimmten Verstößen. Je nach Verstoß und Unternehmen gelten unterschiedliche Obergrenzen.</p>
+<p>Geldbußen sind finanzielle Sanktionen. Artikel 99 der EU-KI-Verordnung sieht je nach Verstoß unterschiedliche Obergrenzen vor. Für KMU und kleine Midcap-Unternehmen gelten besondere Regeln.</p>
 <div class="act-example"><b>So sagen Sie es</b><br>„Welche Obergrenze gilt für diesen Verstoß?“</div>
 <div class="act-links"><a href="/begriff/geldbu%C3%9Fen/">Geldbußen →</a></div>
 </article>
