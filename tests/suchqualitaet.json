@@ -1,0 +1,812 @@
+{
+  "cases": [
+    {
+      "term": "Artificial Creativity",
+      "id": "T227.html",
+      "category": "Verwandtes Thema",
+      "evidence": "",
+      "reason": "Ob man Erzeugung als Kreativität bezeichnet, wird nur angesprochen."
+    },
+    {
+      "term": "Künstliche Kreativität",
+      "id": "T227.html",
+      "category": "Verwandtes Thema",
+      "evidence": "",
+      "reason": "Ob man Erzeugung als Kreativität bezeichnet, wird nur angesprochen."
+    },
+    {
+      "term": "Automated Content Generation",
+      "id": "T227.html",
+      "category": "Im Artikel erklärt",
+      "evidence": "Ausfüllen einer festen Vorlage",
+      "reason": "Beleg im Artikel · „Ausfüllen einer festen Vorlage“"
+    },
+    {
+      "term": "Automatische Inhaltserstellung",
+      "id": "T227.html",
+      "category": "Im Artikel erklärt",
+      "evidence": "Ausfüllen einer festen Vorlage",
+      "reason": "Beleg im Artikel · „Ausfüllen einer festen Vorlage“"
+    },
+    {
+      "term": "Artificial Synesthesia",
+      "id": "T430.html",
+      "category": "Verwandtes Thema",
+      "evidence": "",
+      "reason": "Multimodalität allein definiert keine künstliche Synästhesie."
+    },
+    {
+      "term": "Künstliche Synästhesie",
+      "id": "T430.html",
+      "category": "Verwandtes Thema",
+      "evidence": "",
+      "reason": "Multimodalität allein definiert keine künstliche Synästhesie."
+    },
+    {
+      "term": "Automated Assistant",
+      "id": "T337.html",
+      "category": "Im Artikel erklärt",
+      "evidence": "nach festen Regeln",
+      "reason": "Beleg im Artikel · „nach festen Regeln“"
+    },
+    {
+      "term": "Automatisierter Assistent",
+      "id": "T337.html",
+      "category": "Im Artikel erklärt",
+      "evidence": "nach festen Regeln",
+      "reason": "Beleg im Artikel · „nach festen Regeln“"
+    },
+    {
+      "term": "ChatGPT Business",
+      "id": "T73.html",
+      "category": "Im Artikel erklärt",
+      "evidence": "Zugänge seiner Beschäftigten",
+      "reason": "Beleg im Artikel · „Zugänge seiner Beschäftigten“"
+    },
+    {
+      "term": "ChatGPT Enterprise",
+      "id": "T73.html",
+      "category": "Im Artikel erklärt",
+      "evidence": "Zugänge seiner Beschäftigten",
+      "reason": "Beleg im Artikel · „Zugänge seiner Beschäftigten“"
+    },
+    {
+      "term": "Claude für Unternehmen",
+      "id": "T78.html",
+      "category": "Im Artikel erklärt",
+      "evidence": "Zugang für mehrere Beschäftigte",
+      "reason": "Beleg im Artikel · „Zugang für mehrere Beschäftigte“"
+    },
+    {
+      "term": "Claude Team",
+      "id": "T78.html",
+      "category": "Im Artikel erklärt",
+      "evidence": "Zugang für mehrere Beschäftigte",
+      "reason": "Beleg im Artikel · „Zugang für mehrere Beschäftigte“"
+    },
+    {
+      "term": "Claude Enterprise",
+      "id": "T78.html",
+      "category": "Im Artikel erklärt",
+      "evidence": "Zugang für mehrere Beschäftigte",
+      "reason": "Beleg im Artikel · „Zugang für mehrere Beschäftigte“"
+    },
+    {
+      "term": "Autonome AI Agents",
+      "id": "T7.html",
+      "category": "Verwandtes Thema",
+      "evidence": "",
+      "reason": "Unterschied zwischen Arbeitsweise und konkretem Agenten."
+    },
+    {
+      "term": "Autorun",
+      "id": "T24.html",
+      "category": "Im Artikel erklärt",
+      "evidence": "automatischer Start",
+      "reason": "Beleg im Artikel · „automatischer Start“"
+    },
+    {
+      "term": "Automatischer Start",
+      "id": "T24.html",
+      "category": "Im Artikel erklärt",
+      "evidence": "automatischer Start",
+      "reason": "Beleg im Artikel · „automatischer Start“"
+    },
+    {
+      "term": "IFTTT",
+      "id": "T24.html",
+      "category": "Im Artikel erklärt",
+      "evidence": "bei einem bestimmten Ereignis",
+      "reason": "Beleg im Artikel · „bei einem bestimmten Ereignis“"
+    },
+    {
+      "term": "If This Then That",
+      "id": "T24.html",
+      "category": "Im Artikel erklärt",
+      "evidence": "bei einem bestimmten Ereignis",
+      "reason": "Beleg im Artikel · „bei einem bestimmten Ereignis“"
+    },
+    {
+      "term": "IFTTT Applets",
+      "id": "T24.html",
+      "category": "Im Artikel erklärt",
+      "evidence": "bei einem bestimmten Ereignis",
+      "reason": "Beleg im Artikel · „bei einem bestimmten Ereignis“"
+    },
+    {
+      "term": "Document Intelligence",
+      "id": "T308.html",
+      "category": "Verwandtes Thema",
+      "evidence": "",
+      "reason": "Verarbeitung von Dokumenten ist das Thema. Ein möglicher Produktname wird nicht erläutert."
+    },
+    {
+      "term": "KI-Protokollierung",
+      "id": "T417.html",
+      "category": "Im Artikel erklärt",
+      "evidence": "Liste der beschlossenen Aufgaben",
+      "reason": "Beleg im Artikel · „Liste der beschlossenen Aufgaben“"
+    },
+    {
+      "term": "tl;dv",
+      "id": "T417.html",
+      "category": "Verwandtes Thema",
+      "evidence": "",
+      "reason": "Der Artikel behandelt das Einsatzgebiet. Das genannte Produkt oder die konkrete Funktion wird dort nicht erklärt."
+    },
+    {
+      "term": "tl;dv Meeting-Assistent",
+      "id": "T417.html",
+      "category": "Verwandtes Thema",
+      "evidence": "",
+      "reason": "Der Artikel behandelt das Einsatzgebiet. Das genannte Produkt oder die konkrete Funktion wird dort nicht erklärt."
+    },
+    {
+      "term": "Vertrag über die Arbeitsweise der Europäischen Union und KI-Verordnung",
+      "id": "T26.html",
+      "category": "Verwandtes Thema",
+      "evidence": "",
+      "reason": "Die Verordnung wird erklärt, die Vertragsgrundlage nicht."
+    },
+    {
+      "term": "Geltungsbereich des AI Act",
+      "id": "T26.html",
+      "category": "Im Artikel erklärt",
+      "evidence": "wo ein System angeboten oder eingesetzt wird",
+      "reason": "Beleg im Artikel · „wo ein System angeboten oder eingesetzt wird“"
+    },
+    {
+      "term": "Eng gefasste verfahrenstechnische Aufgabe",
+      "id": "T267.html",
+      "category": "Verwandtes Thema",
+      "evidence": "",
+      "reason": "Der Artikel nennt rechtliche Folgen, erklärt die enge Aufgabe selbst aber nicht mit Kriterien."
+    },
+    {
+      "term": "Eng begrenzte Verfahrensaufgabe im AI Act",
+      "id": "T267.html",
+      "category": "Verwandtes Thema",
+      "evidence": "",
+      "reason": "Der Artikel nennt rechtliche Folgen, erklärt die enge Aufgabe selbst aber nicht mit Kriterien."
+    },
+    {
+      "term": "A/B-Inference",
+      "id": "T1.html",
+      "category": "Verwandtes Thema",
+      "evidence": "",
+      "reason": "Der Test wird erklärt, die spezielle statistische Auswertung nicht."
+    },
+    {
+      "term": "Autonomous Prompting",
+      "id": "T4.html",
+      "category": "Verwandtes Thema",
+      "evidence": "",
+      "reason": "Das Erzeugen einer nächsten Anweisung ist nur ein möglicher Schritt."
+    },
+    {
+      "term": "Autonomes Prompting",
+      "id": "T4.html",
+      "category": "Verwandtes Thema",
+      "evidence": "",
+      "reason": "Das Erzeugen einer nächsten Anweisung ist nur ein möglicher Schritt."
+    },
+    {
+      "term": "Agentengestützte Wissenssuche",
+      "id": "T595.html",
+      "category": "Verwandtes Thema",
+      "evidence": "",
+      "reason": "Agentengestützte Suche ist weiter gefasst als Antworterzeugung mit abgerufenen Informationen."
+    },
+    {
+      "term": "Algorithmische Entscheidungsfindung",
+      "id": "T617.html",
+      "category": "Verwandtes Thema",
+      "evidence": "",
+      "reason": "Algorithmische Unterstützung und vollständige Automatisierung können auseinanderfallen."
+    },
+    {
+      "term": "Moss",
+      "id": "T2.html",
+      "category": "Verwandtes Thema",
+      "evidence": "",
+      "reason": "Der Artikel behandelt das Einsatzgebiet. Das genannte Produkt oder die konkrete Funktion wird dort nicht erklärt."
+    },
+    {
+      "term": "Moss Ausgabenmanagement",
+      "id": "T2.html",
+      "category": "Verwandtes Thema",
+      "evidence": "",
+      "reason": "Der Artikel behandelt das Einsatzgebiet. Das genannte Produkt oder die konkrete Funktion wird dort nicht erklärt."
+    },
+    {
+      "term": "sevdesk",
+      "id": "T40.html",
+      "category": "Verwandtes Thema",
+      "evidence": "",
+      "reason": "Der Artikel behandelt das Einsatzgebiet. Das genannte Produkt oder die konkrete Funktion wird dort nicht erklärt."
+    },
+    {
+      "term": "sevDesk Belegerfassung",
+      "id": "T40.html",
+      "category": "Verwandtes Thema",
+      "evidence": "",
+      "reason": "Der Artikel behandelt das Einsatzgebiet. Das genannte Produkt oder die konkrete Funktion wird dort nicht erklärt."
+    },
+    {
+      "term": "Image-to-Text",
+      "id": "T53.html",
+      "category": "Im Artikel erklärt",
+      "evidence": "Auslesen gedruckter Wörter",
+      "reason": "Beleg im Artikel · „Auslesen gedruckter Wörter“"
+    },
+    {
+      "term": "ClickUp",
+      "id": "T65.html",
+      "category": "Verwandtes Thema",
+      "evidence": "",
+      "reason": "Der Artikel behandelt das Einsatzgebiet. Das genannte Produkt oder die konkrete Funktion wird dort nicht erklärt."
+    },
+    {
+      "term": "ClickUp Brain",
+      "id": "T65.html",
+      "category": "Verwandtes Thema",
+      "evidence": "",
+      "reason": "Der Artikel behandelt das Einsatzgebiet. Das genannte Produkt oder die konkrete Funktion wird dort nicht erklärt."
+    },
+    {
+      "term": "Flow360",
+      "id": "T65.html",
+      "category": "Verwandtes Thema",
+      "evidence": "",
+      "reason": "Der Artikel behandelt das Einsatzgebiet. Das genannte Produkt oder die konkrete Funktion wird dort nicht erklärt."
+    },
+    {
+      "term": "Flow360.io",
+      "id": "T65.html",
+      "category": "Verwandtes Thema",
+      "evidence": "",
+      "reason": "Der Artikel behandelt das Einsatzgebiet. Das genannte Produkt oder die konkrete Funktion wird dort nicht erklärt."
+    },
+    {
+      "term": "MeisterTask",
+      "id": "T65.html",
+      "category": "Verwandtes Thema",
+      "evidence": "",
+      "reason": "Der Artikel behandelt das Einsatzgebiet. Das genannte Produkt oder die konkrete Funktion wird dort nicht erklärt."
+    },
+    {
+      "term": "MeisterTask AI",
+      "id": "T65.html",
+      "category": "Verwandtes Thema",
+      "evidence": "",
+      "reason": "Der Artikel behandelt das Einsatzgebiet. Das genannte Produkt oder die konkrete Funktion wird dort nicht erklärt."
+    },
+    {
+      "term": "Meister AI",
+      "id": "T65.html",
+      "category": "Verwandtes Thema",
+      "evidence": "",
+      "reason": "Der Artikel behandelt das Einsatzgebiet. Das genannte Produkt oder die konkrete Funktion wird dort nicht erklärt."
+    },
+    {
+      "term": "monday.com",
+      "id": "T65.html",
+      "category": "Verwandtes Thema",
+      "evidence": "",
+      "reason": "Der Artikel behandelt das Einsatzgebiet. Das genannte Produkt oder die konkrete Funktion wird dort nicht erklärt."
+    },
+    {
+      "term": "monday AI",
+      "id": "T65.html",
+      "category": "Verwandtes Thema",
+      "evidence": "",
+      "reason": "Der Artikel behandelt das Einsatzgebiet. Das genannte Produkt oder die konkrete Funktion wird dort nicht erklärt."
+    },
+    {
+      "term": "monday work management",
+      "id": "T65.html",
+      "category": "Verwandtes Thema",
+      "evidence": "",
+      "reason": "Der Artikel behandelt das Einsatzgebiet. Das genannte Produkt oder die konkrete Funktion wird dort nicht erklärt."
+    },
+    {
+      "term": "Pabbly Connect",
+      "id": "T65.html",
+      "category": "Verwandtes Thema",
+      "evidence": "",
+      "reason": "Der Artikel behandelt das Einsatzgebiet. Das genannte Produkt oder die konkrete Funktion wird dort nicht erklärt."
+    },
+    {
+      "term": "Pabbly Workflow Automation",
+      "id": "T65.html",
+      "category": "Verwandtes Thema",
+      "evidence": "",
+      "reason": "Der Artikel behandelt das Einsatzgebiet. Das genannte Produkt oder die konkrete Funktion wird dort nicht erklärt."
+    },
+    {
+      "term": "Tray.ai",
+      "id": "T65.html",
+      "category": "Verwandtes Thema",
+      "evidence": "",
+      "reason": "Der Artikel behandelt das Einsatzgebiet. Das genannte Produkt oder die konkrete Funktion wird dort nicht erklärt."
+    },
+    {
+      "term": "Zoho Flow",
+      "id": "T65.html",
+      "category": "Verwandtes Thema",
+      "evidence": "",
+      "reason": "Der Artikel behandelt das Einsatzgebiet. Das genannte Produkt oder die konkrete Funktion wird dort nicht erklärt."
+    },
+    {
+      "term": "Zoho Workflow Automation",
+      "id": "T65.html",
+      "category": "Verwandtes Thema",
+      "evidence": "",
+      "reason": "Der Artikel behandelt das Einsatzgebiet. Das genannte Produkt oder die konkrete Funktion wird dort nicht erklärt."
+    },
+    {
+      "term": "Herkunftsnachweis",
+      "id": "T95.html",
+      "category": "Im Artikel erklärt",
+      "evidence": "Herkunft einer Datei",
+      "reason": "Beleg im Artikel · „Herkunft einer Datei“"
+    },
+    {
+      "term": "KI-Auswertung eines Lebenslaufs",
+      "id": "T386.html",
+      "category": "Verwandtes Thema",
+      "evidence": "",
+      "reason": "Eine Analyse kann über das Auslesen hinausgehen."
+    },
+    {
+      "term": "Lebenslauf-Analyse",
+      "id": "T386.html",
+      "category": "Verwandtes Thema",
+      "evidence": "",
+      "reason": "Eine Analyse kann über das Auslesen hinausgehen."
+    },
+    {
+      "term": "Synesty",
+      "id": "T121.html",
+      "category": "Verwandtes Thema",
+      "evidence": "",
+      "reason": "Der Artikel behandelt das Einsatzgebiet. Das genannte Produkt oder die konkrete Funktion wird dort nicht erklärt."
+    },
+    {
+      "term": "Synesty MCP",
+      "id": "T121.html",
+      "category": "Verwandtes Thema",
+      "evidence": "",
+      "reason": "Der Artikel behandelt das Einsatzgebiet. Das genannte Produkt oder die konkrete Funktion wird dort nicht erklärt."
+    },
+    {
+      "term": "Automated Data Cleansing",
+      "id": "T123.html",
+      "category": "Verwandtes Thema",
+      "evidence": "",
+      "reason": "Die Bereinigung kann auch manuell erfolgen."
+    },
+    {
+      "term": "Automatisierte Datenbereinigung",
+      "id": "T123.html",
+      "category": "Verwandtes Thema",
+      "evidence": "",
+      "reason": "Die Bereinigung kann auch manuell erfolgen."
+    },
+    {
+      "term": "Automated Fact-Checking",
+      "id": "T190.html",
+      "category": "Verwandtes Thema",
+      "evidence": "",
+      "reason": "KI-Unterstützung mit menschlicher Prüfung ist keine vollautomatische Prüfung."
+    },
+    {
+      "term": "Automatischer Faktencheck",
+      "id": "T190.html",
+      "category": "Verwandtes Thema",
+      "evidence": "",
+      "reason": "KI-Unterstützung mit menschlicher Prüfung ist keine vollautomatische Prüfung."
+    },
+    {
+      "term": "Feedback-Datenbank",
+      "id": "T201.html",
+      "category": "Im Artikel erklärt",
+      "evidence": "Rückmeldungen sammeln",
+      "reason": "Beleg im Artikel · „Rückmeldungen sammeln“"
+    },
+    {
+      "term": "Computer-Use-Agent",
+      "id": "T253.html",
+      "category": "Verwandtes Thema",
+      "evidence": "",
+      "reason": "Computerbedienung ist weiter gefasst als die grafische Oberfläche."
+    },
+    {
+      "term": "Test-Time Compute",
+      "id": "T298.html",
+      "category": "Direkter Treffer",
+      "evidence": "",
+      "reason": "Im beschriebenen Sprachmodellkontext ein zweiter Name für den Rechenaufwand bei der Anwendung."
+    },
+    {
+      "term": "Token-Betriebskosten",
+      "id": "T316.html",
+      "category": "Verwandtes Thema",
+      "evidence": "",
+      "reason": "Token sind nur ein möglicher Teil der Kosten."
+    },
+    {
+      "term": "RelationFlow",
+      "id": "T621.html",
+      "category": "Verwandtes Thema",
+      "evidence": "",
+      "reason": "Der Artikel behandelt das Einsatzgebiet. Das genannte Produkt oder die konkrete Funktion wird dort nicht erklärt."
+    },
+    {
+      "term": "relationflow.io",
+      "id": "T621.html",
+      "category": "Verwandtes Thema",
+      "evidence": "",
+      "reason": "Der Artikel behandelt das Einsatzgebiet. Das genannte Produkt oder die konkrete Funktion wird dort nicht erklärt."
+    },
+    {
+      "term": "Eightfold AI",
+      "id": "T269.html",
+      "category": "Verwandtes Thema",
+      "evidence": "",
+      "reason": "Der Artikel behandelt das Einsatzgebiet. Das genannte Produkt oder die konkrete Funktion wird dort nicht erklärt."
+    },
+    {
+      "term": "Eightfold Talent Intelligence Platform",
+      "id": "T269.html",
+      "category": "Verwandtes Thema",
+      "evidence": "",
+      "reason": "Der Artikel behandelt das Einsatzgebiet. Das genannte Produkt oder die konkrete Funktion wird dort nicht erklärt."
+    },
+    {
+      "term": "HireVue",
+      "id": "T269.html",
+      "category": "Im Artikel erklärt",
+      "evidence": "Videointerviews führen",
+      "reason": "Beleg im Artikel · „Videointerviews führen“"
+    },
+    {
+      "term": "HireVue AI",
+      "id": "T269.html",
+      "category": "Verwandtes Thema",
+      "evidence": "",
+      "reason": "Der Artikel behandelt das Einsatzgebiet. Das genannte Produkt oder die konkrete Funktion wird dort nicht erklärt."
+    },
+    {
+      "term": "Paradox Recruiting",
+      "id": "T269.html",
+      "category": "Verwandtes Thema",
+      "evidence": "",
+      "reason": "Der Artikel behandelt das Einsatzgebiet. Das genannte Produkt oder die konkrete Funktion wird dort nicht erklärt."
+    },
+    {
+      "term": "Paradox Olivia",
+      "id": "T269.html",
+      "category": "Verwandtes Thema",
+      "evidence": "",
+      "reason": "Der Artikel behandelt das Einsatzgebiet. Das genannte Produkt oder die konkrete Funktion wird dort nicht erklärt."
+    },
+    {
+      "term": "Personio",
+      "id": "T269.html",
+      "category": "Verwandtes Thema",
+      "evidence": "",
+      "reason": "Der Artikel behandelt das Einsatzgebiet. Das genannte Produkt oder die konkrete Funktion wird dort nicht erklärt."
+    },
+    {
+      "term": "Personio KI",
+      "id": "T269.html",
+      "category": "Verwandtes Thema",
+      "evidence": "",
+      "reason": "Der Artikel behandelt das Einsatzgebiet. Das genannte Produkt oder die konkrete Funktion wird dort nicht erklärt."
+    },
+    {
+      "term": "softgarden",
+      "id": "T269.html",
+      "category": "Verwandtes Thema",
+      "evidence": "",
+      "reason": "Der Artikel behandelt das Einsatzgebiet. Das genannte Produkt oder die konkrete Funktion wird dort nicht erklärt."
+    },
+    {
+      "term": "softgarden KI-Recruiting",
+      "id": "T269.html",
+      "category": "Verwandtes Thema",
+      "evidence": "",
+      "reason": "Der Artikel behandelt das Einsatzgebiet. Das genannte Produkt oder die konkrete Funktion wird dort nicht erklärt."
+    },
+    {
+      "term": "Workday",
+      "id": "T269.html",
+      "category": "Verwandtes Thema",
+      "evidence": "",
+      "reason": "Der Artikel behandelt das Einsatzgebiet. Das genannte Produkt oder die konkrete Funktion wird dort nicht erklärt."
+    },
+    {
+      "term": "Workday Illuminate",
+      "id": "T269.html",
+      "category": "Verwandtes Thema",
+      "evidence": "",
+      "reason": "Der Artikel behandelt das Einsatzgebiet. Das genannte Produkt oder die konkrete Funktion wird dort nicht erklärt."
+    },
+    {
+      "term": "Workday AI",
+      "id": "T269.html",
+      "category": "Verwandtes Thema",
+      "evidence": "",
+      "reason": "Der Artikel behandelt das Einsatzgebiet. Das genannte Produkt oder die konkrete Funktion wird dort nicht erklärt."
+    },
+    {
+      "term": "Avatar Maker",
+      "id": "T339.html",
+      "category": "Im Artikel erklärt",
+      "evidence": "eine solche Figur gestalten",
+      "reason": "Beleg im Artikel · „eine solche Figur gestalten“"
+    },
+    {
+      "term": "Avatar-Erstellung",
+      "id": "T339.html",
+      "category": "Verwandtes Thema",
+      "evidence": "",
+      "reason": "Figur und Herstellung sind unterschiedliche Fragen."
+    },
+    {
+      "term": "EU AI Factory",
+      "id": "T342.html",
+      "category": "Im Artikel erklärt",
+      "evidence": "Eine KI-Fabrik bietet Zugang",
+      "reason": "Beleg im Artikel · „Eine KI-Fabrik bietet Zugang“"
+    },
+    {
+      "term": "Automated Knowledge Acquisition",
+      "id": "N-FJ-WISSEN",
+      "category": "Im Artikel erklärt",
+      "evidence": "wiederkehrende Fragen aus Supportfällen",
+      "reason": "Beleg im Artikel · „wiederkehrende Fragen aus Supportfällen“"
+    },
+    {
+      "term": "Automatisierte Wissensgewinnung",
+      "id": "N-FJ-WISSEN",
+      "category": "Im Artikel erklärt",
+      "evidence": "wiederkehrende Fragen aus Supportfällen",
+      "reason": "Beleg im Artikel · „wiederkehrende Fragen aus Supportfällen“"
+    },
+    {
+      "term": "Adaptives Lernsystem",
+      "id": "T355.html",
+      "category": "Im Artikel erklärt",
+      "evidence": "nach Fehlern leichtere Aufgaben",
+      "reason": "Beleg im Artikel · „nach Fehlern leichtere Aufgaben“"
+    },
+    {
+      "term": "Cyberversicherung",
+      "id": "T374.html",
+      "category": "Im Artikel erklärt",
+      "evidence": "Angriff auf die IT",
+      "reason": "Beleg im Artikel · „Angriff auf die IT“"
+    },
+    {
+      "term": "SynthID",
+      "id": "T375.html",
+      "category": "Im Artikel erklärt",
+      "evidence": "unsichtbaren Wasserzeichen",
+      "reason": "Beleg im Artikel · „unsichtbaren Wasserzeichen“"
+    },
+    {
+      "term": "ECMWF AIFS",
+      "id": "T356.html",
+      "category": "Im Artikel erklärt",
+      "evidence": "Wettervorhersage ist AIFS",
+      "reason": "Beleg im Artikel · „Wettervorhersage ist AIFS“"
+    },
+    {
+      "term": "Agentic CX",
+      "id": "T364.html",
+      "category": "Im Artikel erklärt",
+      "evidence": "mehrere Schritte selbst übernimmt",
+      "reason": "Beleg im Artikel · „mehrere Schritte selbst übernimmt“"
+    },
+    {
+      "term": "Modellarchitektur und Systemarchitektur",
+      "id": "T624.html",
+      "category": "Im Artikel erklärt",
+      "evidence": "Die Systemarchitektur beschreibt",
+      "reason": "Beleg im Artikel · „Die Systemarchitektur beschreibt“"
+    },
+    {
+      "term": "Architektur eines KI-Modells",
+      "id": "T624.html",
+      "category": "Direkter Treffer",
+      "evidence": "",
+      "reason": "Deutsche Umschreibung von Modellarchitektur."
+    },
+    {
+      "term": "Scale-out",
+      "id": "ki-einfuehrung.html#jargon-skalierung",
+      "category": "Im Artikel erklärt",
+      "evidence": "mehrere Server",
+      "reason": "Beleg im Artikel · „mehrere Server“"
+    },
+    {
+      "term": "Native Sprach-KI",
+      "id": "T534.html",
+      "category": "Verwandtes Thema",
+      "evidence": "",
+      "reason": "Auch eine Kette mehrerer Systeme kann Sprache übertragen."
+    }
+  ],
+  "other": [
+    [
+      "Muse Spark",
+      "XMuseSpark"
+    ],
+    [
+      "Systemische Verzerrung",
+      "L3974"
+    ],
+    [
+      "Proprietäre Software",
+      "modelle.html#jargon-proprietar"
+    ],
+    [
+      "Gems (Gemini)",
+      "W91"
+    ],
+    [
+      "Tool Poisoning",
+      "T543.html"
+    ],
+    [
+      "mit journey",
+      "T422.html"
+    ],
+    [
+      "Chat GPT",
+      "T73.html"
+    ],
+    [
+      "Propritäre Software",
+      "modelle.html#jargon-proprietar"
+    ],
+    [
+      "Agent Skills",
+      "projektmanagement.html#jargon-agent-skills"
+    ],
+    [
+      "KI Agent",
+      "T336.html"
+    ],
+    [
+      "Grafikkarte",
+      "T235.html"
+    ],
+    [
+      "NotebookLM",
+      "T448.html"
+    ],
+    [
+      "Cursor",
+      "L501"
+    ],
+    [
+      "Tool Use",
+      "T216.html"
+    ],
+    [
+      "Gemini App",
+      "W91"
+    ],
+    [
+      "Gems",
+      "W91"
+    ],
+    [
+      "T5",
+      "XT5"
+    ],
+    [
+      "Vielseitig",
+      "L4368"
+    ],
+    [
+      "versitile",
+      "L4368"
+    ],
+    [
+      "Mistral-Modellfamilie",
+      "T423.html"
+    ],
+    [
+      "BERT",
+      "T44.html"
+    ],
+    [
+      "Change Management",
+      "ki-einfuehrung.html#jargon-change-management"
+    ],
+    [
+      "Claude Code",
+      "coding.html#jargon-claude-code"
+    ],
+    [
+      "Datenspeicherung",
+      "compliance.html#jargon-datenspeicherung"
+    ],
+    [
+      "DeepL",
+      "T139.html"
+    ],
+    [
+      "ElevenLabs",
+      "T163.html"
+    ],
+    [
+      "Feedback Loop",
+      "T201.html"
+    ],
+    [
+      "Hackathon",
+      "ki-einfuehrung.html#jargon-hackathon"
+    ],
+    [
+      "HeyGen",
+      "T264.html"
+    ],
+    [
+      "Hugging Face",
+      "T271.html"
+    ],
+    [
+      "KI-Plattform",
+      "ki-einfuehrung.html#jargon-ki-plattform"
+    ],
+    [
+      "KI-System",
+      "T352.html"
+    ],
+    [
+      "Tool Poisoning",
+      "T543.html"
+    ],
+    [
+      "Menschliche Aufsicht",
+      "T420.html"
+    ],
+    [
+      "Metaprompt",
+      "modelle.html#jargon-metaprompt"
+    ],
+    [
+      "Repository",
+      "coding.html#jargon-repository"
+    ],
+    [
+      "Verschlüsselung",
+      "software.html#jargon-verschlusselung"
+    ]
+  ]
+}

@@ -1,6 +1,6 @@
 "use strict";
 const fold=s=>s.toLowerCase().replace(/ß/g,'ss').normalize('NFD').replace(/\p{M}/gu,'').replace(/[^a-z0-9]/g,'');
-const makeList=entries=>entries.map(x=>({...x,n:[x.titel,...x.alias,...(x.suchhilfe||[])].map(fold),rel:x.verwandt.map(fold),body:fold(x.text)}));
+const makeList=entries=>entries.map(x=>({...x,n:[x.titel,...x.alias,...(x.suchhilfe||[])].map(fold),explained:(x.erklaert||[]).map(fold),related:(x.suchthemen||[]).map(fold),rel:x.verwandt.map(fold),body:fold(x.text)}));
 const directory=JSON.parse(document.getElementById('br-data').textContent);
 const industry=document.getElementById('branche');
 const externalTools=makeList(Object.entries(directory.external).map(([id,[titel,link,text]])=>({
@@ -85,11 +85,19 @@ function find(term,area,letter=''){
  const tools=area==='Werkzeuge';
  const sector=tools?industry.value:'';
  for(const x of tools?directoryEntries():list){
+ if(area==='Alle Bereiche' && x.hauptartikel)continue;
  const use=directory.tasks[x.id]?.[sector];
  if(sector&&!use)continue;
  if(area==='Schnellstart'?!x.start:area==='Top'?!x.top:area==='A–Z'?false:!tools&&area!=='Alle Bereiche'&&x.art!==area)continue;
  if(letter&&!x.n[0].startsWith(fold(letter)))continue;
- let score=!k?0:x.n.includes(k)?0:x.n.some(s=>s.startsWith(k))?1:x.rel.includes(k)?2:x.n.some(s=>s.includes(k))?3:words.length&&words.every(w=>x.body.includes(w))&&k.length>3?4:9;
+ // Nur Namen und echte Synonyme dürfen die direkte Antwort auslösen.
+ let score=!k || x.n.includes(k) ? 0
+   : x.explained.includes(k) ? 0.5
+   : x.n.some(s=>s.startsWith(k)) ? 1
+   : x.related.includes(k) || x.rel.includes(k) ? 2
+   : x.n.some(s=>s.includes(k)) ? 3
+   : x.explained.some(s=>s.includes(k)) || x.related.some(s=>s.includes(k)) ? 3.5
+   : words.length&&words.every(w=>x.body.includes(w))&&k.length>3?4:9;
  if(score===9&&tools&&k.length>=3&&fold(use||'').includes(k))score=4;
  if(score<9)result.push({x,score});
  }
@@ -185,7 +193,7 @@ function render(scroll=false){
  for(const {x,score} of hits.slice(i,i+step)){let a=document.createElement('a');a.className='entry';a.href=x.link||urls[x.id];
  if(x.link){a.target='_blank';a.rel='noopener noreferrer'}
  const usage=area.value==='Werkzeuge'?directory.tasks[x.id]?.[industry.value]:'';
- for(let [tag,v] of [['small',(x.top?(x.start?'Top 100 · ':'Top 600 · '):'')+(area.value==='Schnellstart'?x.thema100:area.value==='Top'?x.auswahl:(x.link?'Externe Quelle':(x.rubrik||x.art)))+(score===4?' · Im Text':score===2?' · Verwandter Ausdruck':'')],['h3',x.titel+(x.link?' ↗':' →')],['p',usage||x.text]]){let el=document.createElement(tag);el.textContent=v;a.append(el)}$('#results').append(a)}
+ for(let [tag,v] of [['small',(x.top?(x.start?'Top 100 · ':'Top 600 · '):'')+(area.value==='Schnellstart'?x.thema100:area.value==='Top'?x.auswahl:(x.link?'Externe Quelle':(x.rubrik||x.art)))+(score===0.5?' · Im Artikel erklärt':score===2||score===3.5?' · Verwandtes Thema':score===4?' · Im Text':'')],['h3',x.titel+(x.link?' ↗':' →')],['p',usage||x.text]]){let el=document.createElement(tag);el.textContent=v;a.append(el)}$('#results').append(a)}
  if (direct && page===1) {
    const cards=Array.from($('#results').children);
    const primary=cards[0];
