@@ -99,3 +99,30 @@ test('A–Z – direkte Suchnamen führen zum belegten Begriff',()=>{
     assert.ok(article.includes(term) && article.includes(hit.x.text),term);
   }
 });
+
+test('Suchwege – Reihenfolge, sichtbare Bedeutung, Ziel und Beleg',()=>{
+  const routes=JSON.parse(readFileSync('src/edition/routen.json','utf8'));
+  const {ctx,$}=setup('lexikon.js','Alle Bereiche');
+  for(const [term,entries] of expected.searchRoutes) {
+    const hits=ctx.run(term);
+    for(const [id,score,proof] of entries) {
+      const n=hits.findIndex(h=>h.x.id===id);
+      const note=term+' → '+id;
+      assert.ok(n>=0 && n<25,note);
+      if(id===entries[0][0] && score===0) assert.equal(n,0,note);
+      assert.equal(hits[n].score,score,note);
+      const card=$('#results').children[n];
+      assert.equal(card.href,ctx.window.LEX_URLS[id],note);
+      if(expected.visibleMeanings.includes(term)||n===0) {
+        assert.ok(!card.hidden,note);
+        const label=score===0?'Direkter Treffer':score===0.5?'Im Artikel erklärt':'Verwandtes Thema';
+        assert.ok(card.children[0].textContent.includes(label),note);
+      }
+      const path=decodeURIComponent(card.href).slice(1,-1);
+      const page=readFileSync(process.env.LEX_BUILD ? resolve(root,path,'index.html') : resolve('src/edition',routes[path]),'utf8');
+      const article=page.split('<article')[1].split('</article>')[0].replace(/<[^>]*>/g,' ').replace(/\s+/g,' ');
+      assert.ok(article.includes(proof),note);
+    }
+  }
+  assert.ok(!ctx.run('Artikel 50').some(h=>h.score===0 && h.x.id==='T548.html'));
+});

@@ -1,5 +1,97 @@
 "use strict";
 const fold=s=>s.toLowerCase().replace(/ß/g,'ss').normalize('NFD').replace(/\p{M}/gu,'').replace(/[^a-z0-9]/g,'');
+// Zusätzliche Suchwege ohne Änderung der Artikel. 0 = direkt, 0.5 = erklärt, 2 = verwandt.
+const routesByTerm = new Map(Object.entries({
+  "Rückkopplung": {"T201.html":0},
+  "Feedbackschleife": {"T201.html":0},
+  "Biometric Data": {"T55.html":0},
+  "Black Box": {"T58.html":0},
+  "Blackbox": {"T58.html":0},
+  "Black-Box-KI": {"T58.html":0},
+  "KI-Systeme": {"T352.html":0},
+  "KI-Lebenszyklus": {"T387.html":0},
+  "AI Lifecycle": {"T387.html":0},
+  "Mehragentensystem": {"T429.html":0},
+  "Quelloffene Software": {"L2894":0},
+  "Quelloffen": {"L2894":0},
+  "Rechnungsverarbeitung": {"L3507":0.5},
+  "Zero-Shot": {"T584.html":0},
+  "Zero-Shot-Lernen": {"T584.html":0},
+  "Input Data": {"L812":0},
+  "Bilderweiterung": {"L2969":0,"L2968":0},
+  "Meta-Prompting": {"modelle.html#jargon-metaprompt":0},
+  "Prädiktive Wartung": {"T600.html":0},
+  "Vorausschauende Analyse": {"datenorganisation.html#jargon-predictive-analytics":0},
+  "Prädiktive Analyse": {"datenorganisation.html#jargon-predictive-analytics":0},
+  "Robotik": {"L3637":0},
+  "Bildskalierung": {"L3693":0},
+  "Scaling": {"L1044":0},
+  "SKILL.md": {"projektmanagement.html#jargon-agent-skills":0.5,"L3810":0.5},
+  "Skills": {"projektmanagement.html#jargon-agent-skills":0,"L3810":0,"W91":0},
+  "Faltungsnetz": {"T103.html":0},
+  "ConvNet": {"T103.html":0},
+  "Transparenzpflichten": {"T548.html":0},
+  "Artikel 50 EU-KI-Verordnung": {"T548.html":0},
+  "Art. 50 AI Act": {"T548.html":0},
+  "Artikel 50 KI-Verordnung": {"T548.html":0},
+  "Artikel 50 AI Act": {"T548.html":0},
+  "Severity": {"L3715":0},
+  "Kling": {"W54":0},
+  "Runway (RunwayML)": {"T513.html":0},
+  "Runway / RunwayML": {"T513.html":0},
+  "Datenleck": {"Q13":0,"Q09":0},
+  "Datenpanne": {"Q13":2},
+  "Target Leakage": {"Q09":0.5},
+  "Governance für KI": {"T27.html":0,"ki-einfuehrung.html#jargon-governance":0},
+  "KI-Einsatz außerhalb der betrieblichen Freigabe": {"T514.html":0},
+  "Empfehlungsmaschine": {"T171.html":0},
+  "Recommender System": {"T171.html":0},
+  "Einbettung": {"T167.html":0},
+  "Embedding-Vektor": {"T167.html":0},
+  "Technischer Machbarkeitsnachweis": {"G063.html":0},
+  "Konzeptnachweis": {"G063.html":0},
+  "Vibe-Programmierung": {"T560.html":0},
+  "Sprachagent": {"T566.html":0},
+  "AI Voice Agent": {"T566.html":0},
+  "Akzeptanzkriterien": {"G001.html":0},
+  "Auditspur": {"governance.html#jargon-audit-trail":0},
+  "Geschäftsbegründung": {"G013":0},
+  "Pilotprojekt": {"G061.html":2},
+  "Pilotphase": {"G061.html":2},
+  "Anbieterabhängigkeit": {"kipraxis.html#jargon-anbieterbindung":0},
+  "Logging": {"G121":0},
+  "Protokollierung": {"G121":0,"N-FJ-48":0,"T417.html":2},
+  "KI-Verzeichnis": {"T10.html":2,"L939":2},
+  "Custom GPTs": {"T109.html":0},
+  "GPTs": {"T109.html":0,"T234.html":0},
+  "Datensee": {"T120.html":0},
+  "Data Minimization": {"T126.html":0},
+  "Produktempfehlungen": {"T171.html":2},
+  "Few-Shot": {"T205.html":0,"T204.html":0},
+  "Frontier-Modell": {"T214.html":0},
+  "Konfabulation": {"T255.html":0},
+  "Local AI": {"T399.html":0,"W182":0},
+  "Verstärkendes Lernen": {"T45.html":0},
+  "Open-Weights-Modell": {"T463.html":0},
+  "Orchestrierung": {"T467.html":0},
+  "Speicherort von Daten": {"T591.html":0},
+  "Stimmklon": {"T599.html":2},
+  "Konnektoren": {"T603.html":0},
+  "Prompt Library": {"T626.html":0},
+  "Kündigungsprognose": {"T76.html":0},
+  "Evals": {"T181.html":0},
+  "SpaceXAI": {"W392":2},
+  "KI-Governance": {"T27.html":0,"ki-einfuehrung.html#jargon-governance":0},
+  "AI Governance": {"T27.html":0,"ki-einfuehrung.html#jargon-governance":0},
+  "Governance": {"ki-einfuehrung.html#jargon-governance":0,"T27.html":0},
+  "Skill": {"L3810":0,"projektmanagement.html#jargon-agent-skills":0},
+  "Data Leakage": {"Q13":0,"Q09":0},
+  "Rechnungserkennung": {"L3507":0},
+  "Invoice Processing": {"L3507":0.5},
+  "automatische Rechnungsverarbeitung": {"L3507":0},
+  "XAI": {"W392":0,"T179.html":0}
+}).map(([name, routes]) => [fold(name), routes]));
+const multipleMeanings = new Set(["automatische Rechnungsverarbeitung","KI-Verzeichnis","Zero-Shot","Meta-Prompting","Scaling","Skills","Datenleck","Governance für KI","Einbettung","Protokollierung","GPTs","Few-Shot","Local AI","Stimmklon","Governance","Skill","Data Leakage","XAI"].map(fold));
 const makeList=entries=>entries.map(x=>({...x,n:[x.titel,...x.alias,...(x.suchhilfe||[])].map(fold),explained:(x.erklaert||[]).map(fold),related:(x.suchthemen||[]).map(fold),rel:x.verwandt.map(fold),body:fold(x.text)}));
 const directory=JSON.parse(document.getElementById('br-data').textContent);
 const industry=document.getElementById('branche');
@@ -79,6 +171,8 @@ function find(term,area,letter=''){
  term=searchTerm(term);
  const spelling=term.toLowerCase().replace(/ae/g,'ä').replace(/oe/g,'ö').replace(/ue/g,'ü');
  if (spelling!==term.toLowerCase() && !list.some(x=>x.n.includes(fold(term))) && list.some(x=>x.n.includes(fold(spelling)))) term=spelling;
+ const routes=routesByTerm.get(fold(term));
+ const order=Object.keys(routes||{});
  const k=fold(term),words=term.trim().split(/\s+/).map(fold).filter(Boolean);
  const result=[];
  if(term.trim()&&!k)return result;
@@ -98,11 +192,13 @@ function find(term,area,letter=''){
    : x.n.some(s=>s.includes(k)) ? 3
    : x.explained.some(s=>s.includes(k)) || x.related.some(s=>s.includes(k)) ? 3.5
    : words.length&&words.every(w=>x.body.includes(w))&&k.length>3?4:9;
+ if(routes && Object.hasOwn(routes,x.id)) score=score===0 ? 0 : routes[x.id];
  if(score===9&&tools&&k.length>=3&&fold(use||'').includes(k))score=4;
  if(score<9)result.push({x,score});
  }
  const exactTitle = x => x.n[0]===k && x.art==='Lexikon';
- return result.sort((a,b)=>a.score-b.score || Number(exactTitle(b.x))-Number(exactTitle(a.x)) || (k||a.x.titel===b.x.titel?Number(b.x.top)-Number(a.x.top):0)||a.x.titel.localeCompare(b.x.titel,'de'));
+ const rank = x => routes && Object.hasOwn(routes,x.id) ? order.indexOf(x.id) : order.length;
+ return result.sort((a,b)=>a.score-b.score || rank(a.x)-rank(b.x) || Number(exactTitle(b.x))-Number(exactTitle(a.x)) || (k||a.x.titel===b.x.titel?Number(b.x.top)-Number(a.x.top):0)||a.x.titel.localeCompare(b.x.titel,'de'));
 }
 let urls=window.LEX_URLS;
 const $=s=>document.querySelector(s), q=$('#q'),area=$('#area'),group=$('#auswahl'),topic=$('#thema100'),bar=$('#pages');
@@ -194,7 +290,14 @@ function render(scroll=false){
  if(x.link){a.target='_blank';a.rel='noopener noreferrer'}
  const usage=area.value==='Werkzeuge'?directory.tasks[x.id]?.[industry.value]:'';
  for(let [tag,v] of [['small',(x.top?(x.start?'Top 100 · ':'Top 600 · '):'')+(area.value==='Schnellstart'?x.thema100:area.value==='Top'?x.auswahl:(x.link?'Externe Quelle':(x.rubrik||x.art)))+(score===0.5?' · Im Artikel erklärt':score===2||score===3.5?' · Verwandtes Thema':score===4?' · Im Text':'')],['h3',x.titel+(x.link?' ↗':' →')],['p',usage||x.text]]){let el=document.createElement(tag);el.textContent=v;a.append(el)}$('#results').append(a)}
- if (direct && page===1) {
+ if (direct && page===1 && multipleMeanings.has(fold(searchTerm(query)))) {
+   Array.from($('#results').children).forEach((card,index)=>{
+     if(hits[index].score===0){
+       card.classList.add('direct-answer');
+       card.querySelector('small').prepend('Direkter Treffer · ');
+     }
+   });
+ } else if (direct && page===1) {
    const cards=Array.from($('#results').children);
    const primary=cards[0];
    primary.classList.add('direct-answer');

@@ -674,10 +674,22 @@
     }
   ],
   "other": [
-    ["Data Leakage beim Modelltraining", "Q09"],
-    ["Datenleck beim Modelltraining", "Q09"],
-    ["Rechnungserkennung", "L3507"],
-    ["Bilderweiterung", "L2969"],
+    [
+      "Data Leakage beim Modelltraining",
+      "Q09"
+    ],
+    [
+      "Datenleck beim Modelltraining",
+      "Q09"
+    ],
+    [
+      "Rechnungserkennung",
+      "L3507"
+    ],
+    [
+      "Bilderweiterung",
+      "L2969"
+    ],
     [
       "Muse Spark",
       "XMuseSpark"
@@ -1276,5 +1288,997 @@
       "Farbtöne",
       "L377"
     ]
+  ],
+  "searchRoutes": [
+    [
+      "Rückkopplung",
+      [
+        [
+          "T201.html",
+          0,
+          "Ein Feedback Loop entsteht, wenn die Ergebnisse eines S"
+        ]
+      ]
+    ],
+    [
+      "Feedbackschleife",
+      [
+        [
+          "T201.html",
+          0,
+          "Ein Feedback Loop entsteht, wenn die Ergebnisse eines S"
+        ]
+      ]
+    ],
+    [
+      "Biometric Data",
+      [
+        [
+          "T55.html",
+          0,
+          "Biometrie erfasst körperliche oder verhaltensbezogene M"
+        ]
+      ]
+    ],
+    [
+      "Black Box",
+      [
+        [
+          "T58.html",
+          0,
+          "Als Black Box bezeichnet man ein KI-Modell, wenn sich s"
+        ]
+      ]
+    ],
+    [
+      "Blackbox",
+      [
+        [
+          "T58.html",
+          0,
+          "Als Black Box bezeichnet man ein KI-Modell, wenn sich s"
+        ]
+      ]
+    ],
+    [
+      "Black-Box-KI",
+      [
+        [
+          "T58.html",
+          0,
+          "Als Black Box bezeichnet man ein KI-Modell, wenn sich s"
+        ]
+      ]
+    ],
+    [
+      "KI-Systeme",
+      [
+        [
+          "T352.html",
+          0,
+          "Ein KI-System leitet aus Eingaben Ergebnisse ab, die be"
+        ]
+      ]
+    ],
+    [
+      "KI-Lebenszyklus",
+      [
+        [
+          "T387.html",
+          0,
+          "Der Lebenszyklus umfasst die Stationen eines KI-Systems"
+        ]
+      ]
+    ],
+    [
+      "AI Lifecycle",
+      [
+        [
+          "T387.html",
+          0,
+          "Der Lebenszyklus umfasst die Stationen eines KI-Systems"
+        ]
+      ]
+    ],
+    [
+      "Mehragentensystem",
+      [
+        [
+          "T429.html",
+          0,
+          "In einem Multi-Agenten-System handeln mehrere KI-Agente"
+        ]
+      ]
+    ],
+    [
+      "Quelloffene Software",
+      [
+        [
+          "L2894",
+          0,
+          "Ein Entwicklungsmodell, bei dem der Quellcode von Softw"
+        ]
+      ]
+    ],
+    [
+      "Quelloffen",
+      [
+        [
+          "L2894",
+          0,
+          "Ein Entwicklungsmodell, bei dem der Quellcode von Softw"
+        ]
+      ]
+    ],
+    [
+      "Rechnungsverarbeitung",
+      [
+        [
+          "L3507",
+          0.5,
+          "Bei der Rechnungserkennung liest Software Angaben wie R"
+        ]
+      ]
+    ],
+    [
+      "Zero-Shot",
+      [
+        [
+          "T584.html",
+          0,
+          "Zero-Shot Learning: Ein Modell soll Kategorien erkennen"
+        ]
+      ]
+    ],
+    [
+      "Zero-Shot-Lernen",
+      [
+        [
+          "T584.html",
+          0,
+          "Zero-Shot Learning: Ein Modell soll Kategorien erkennen"
+        ]
+      ]
+    ],
+    [
+      "Input Data",
+      [
+        [
+          "L812",
+          0,
+          "Die Daten, die einem KI-System zur Verarbeitung zugefüh"
+        ]
+      ]
+    ],
+    [
+      "Bilderweiterung",
+      [
+        [
+          "L2969",
+          0,
+          "Beim Outpainting erweitert eine KI ein Bild über den ur"
+        ],
+        [
+          "L2968",
+          0,
+          "Mit Outpainting lässt sich der Bildausschnitt über die"
+        ]
+      ]
+    ],
+    [
+      "Meta-Prompting",
+      [
+        [
+          "modelle.html#jargon-metaprompt",
+          0,
+          "Ein Metaprompt gibt einem KI-System den Auftrag, eine a"
+        ]
+      ]
+    ],
+    [
+      "Prädiktive Wartung",
+      [
+        [
+          "T600.html",
+          0,
+          "Bei der vorausschauenden Wartung werden Messwerte von M"
+        ]
+      ]
+    ],
+    [
+      "Vorausschauende Analyse",
+      [
+        [
+          "datenorganisation.html#jargon-predictive-analytics",
+          0,
+          "Predictive Analytics nutzt vorhandene Daten, um zukünft"
+        ]
+      ]
+    ],
+    [
+      "Prädiktive Analyse",
+      [
+        [
+          "datenorganisation.html#jargon-predictive-analytics",
+          0,
+          "Predictive Analytics nutzt vorhandene Daten, um zukünft"
+        ]
+      ]
+    ],
+    [
+      "Robotik",
+      [
+        [
+          "L3637",
+          0,
+          "Ein Roboter ist eine programmierbare Maschine, die in i"
+        ]
+      ]
+    ],
+    [
+      "Bildskalierung",
+      [
+        [
+          "L3693",
+          0,
+          "Der Prozess des Änderns der Größe eines Bildes oder Vid"
+        ]
+      ]
+    ],
+    [
+      "Scaling",
+      [
+        [
+          "L1044",
+          0,
+          "Feature Scaling bringt Zahlenmerkmale auf vergleichbare"
+        ]
+      ]
+    ],
+    [
+      "SKILL.md",
+      [
+        [
+          "projektmanagement.html#jargon-agent-skills",
+          0.5,
+          "Ein Agent Skill ist eine wiederverwendbare Arbeitsanlei"
+        ],
+        [
+          "L3810",
+          0.5,
+          "Ein Skill ist eine Fähigkeit, etwa die Fähigkeit, Fehle"
+        ]
+      ]
+    ],
+    [
+      "Skills",
+      [
+        [
+          "projektmanagement.html#jargon-agent-skills",
+          0,
+          "Ein Agent Skill ist eine wiederverwendbare Arbeitsanlei"
+        ],
+        [
+          "L3810",
+          0,
+          "Ein Skill ist eine Fähigkeit, etwa die Fähigkeit, Fehle"
+        ],
+        [
+          "W91",
+          0,
+          "Gemini ist der Name einer Familie von KI-Modellen von G"
+        ]
+      ]
+    ],
+    [
+      "Faltungsnetz",
+      [
+        [
+          "T103.html",
+          0,
+          "CNN steht für Convolutional Neural Network"
+        ]
+      ]
+    ],
+    [
+      "ConvNet",
+      [
+        [
+          "T103.html",
+          0,
+          "CNN steht für Convolutional Neural Network"
+        ]
+      ]
+    ],
+    [
+      "Transparenzpflichten",
+      [
+        [
+          "T548.html",
+          0,
+          "Die EU-KI-Verordnung schreibt je nach System und Einsat"
+        ]
+      ]
+    ],
+    [
+      "Artikel 50 EU-KI-Verordnung",
+      [
+        [
+          "T548.html",
+          0,
+          "Die EU-KI-Verordnung schreibt je nach System und Einsat"
+        ]
+      ]
+    ],
+    [
+      "Art. 50 AI Act",
+      [
+        [
+          "T548.html",
+          0,
+          "Die EU-KI-Verordnung schreibt je nach System und Einsat"
+        ]
+      ]
+    ],
+    [
+      "Artikel 50 KI-Verordnung",
+      [
+        [
+          "T548.html",
+          0,
+          "Die EU-KI-Verordnung schreibt je nach System und Einsat"
+        ]
+      ]
+    ],
+    [
+      "Artikel 50 AI Act",
+      [
+        [
+          "T548.html",
+          0,
+          "Die EU-KI-Verordnung schreibt je nach System und Einsat"
+        ]
+      ]
+    ],
+    [
+      "Severity",
+      [
+        [
+          "L3715",
+          0,
+          "Maß dafür, wie schwer ein Schaden oder Vorfall wiegt"
+        ]
+      ]
+    ],
+    [
+      "Kling",
+      [
+        [
+          "W54",
+          0,
+          "Kling AI erzeugt aus Textbeschreibungen oder Bildvorlag"
+        ]
+      ]
+    ],
+    [
+      "Runway (RunwayML)",
+      [
+        [
+          "T513.html",
+          0,
+          "Runway ist ein Unternehmen, das generative KI-Modelle u"
+        ]
+      ]
+    ],
+    [
+      "Runway / RunwayML",
+      [
+        [
+          "T513.html",
+          0,
+          "Runway ist ein Unternehmen, das generative KI-Modelle u"
+        ]
+      ]
+    ],
+    [
+      "Datenleck",
+      [
+        [
+          "Q13",
+          0,
+          "Ein Datenabfluss liegt vor, wenn Daten den vorgesehenen"
+        ],
+        [
+          "Q09",
+          0,
+          "Data Leakage beim Modelltraining bedeutet, dass beim En"
+        ]
+      ]
+    ],
+    [
+      "Datenpanne",
+      [
+        [
+          "Q13",
+          2,
+          "Ein Datenabfluss liegt vor, wenn Daten den vorgesehenen"
+        ]
+      ]
+    ],
+    [
+      "Target Leakage",
+      [
+        [
+          "Q09",
+          0.5,
+          "Data Leakage beim Modelltraining bedeutet, dass beim En"
+        ]
+      ]
+    ],
+    [
+      "Governance für KI",
+      [
+        [
+          "T27.html",
+          0,
+          "KI-Governance legt fest, wer in einer Organisation Ents"
+        ],
+        [
+          "ki-einfuehrung.html#jargon-governance",
+          0,
+          "Governance beschreibt die Regeln und Zuständigkeiten, n"
+        ]
+      ]
+    ],
+    [
+      "KI-Einsatz außerhalb der betrieblichen Freigabe",
+      [
+        [
+          "T514.html",
+          0,
+          "Schatten-KI bezeichnet den Einsatz von KI für dienstlic"
+        ]
+      ]
+    ],
+    [
+      "Empfehlungsmaschine",
+      [
+        [
+          "T171.html",
+          0,
+          "Ein Empfehlungssystem wählt aus vielen verfügbaren Inha"
+        ]
+      ]
+    ],
+    [
+      "Recommender System",
+      [
+        [
+          "T171.html",
+          0,
+          "Ein Empfehlungssystem wählt aus vielen verfügbaren Inha"
+        ]
+      ]
+    ],
+    [
+      "Einbettung",
+      [
+        [
+          "T167.html",
+          0,
+          "Ein Embedding stellt einen Inhalt als Folge von Zahlen"
+        ]
+      ]
+    ],
+    [
+      "Embedding-Vektor",
+      [
+        [
+          "T167.html",
+          0,
+          "Ein Embedding stellt einen Inhalt als Folge von Zahlen"
+        ]
+      ]
+    ],
+    [
+      "Technischer Machbarkeitsnachweis",
+      [
+        [
+          "G063.html",
+          0,
+          "Ein Proof of Concept prüft in einem begrenzten Versuch,"
+        ]
+      ]
+    ],
+    [
+      "Konzeptnachweis",
+      [
+        [
+          "G063.html",
+          0,
+          "Ein Proof of Concept prüft in einem begrenzten Versuch,"
+        ]
+      ]
+    ],
+    [
+      "Vibe-Programmierung",
+      [
+        [
+          "T560.html",
+          0,
+          "Beim Vibe Coding beschreibt ein Mensch in Alltagssprach"
+        ]
+      ]
+    ],
+    [
+      "Sprachagent",
+      [
+        [
+          "T566.html",
+          0,
+          "Ein Voice Agent nimmt gesprochene Eingaben entgegen und"
+        ]
+      ]
+    ],
+    [
+      "AI Voice Agent",
+      [
+        [
+          "T566.html",
+          0,
+          "Ein Voice Agent nimmt gesprochene Eingaben entgegen und"
+        ]
+      ]
+    ],
+    [
+      "Akzeptanzkriterien",
+      [
+        [
+          "G001.html",
+          0,
+          "Ein Team legt vor der Prüfung fest, welche Bedingungen"
+        ]
+      ]
+    ],
+    [
+      "Auditspur",
+      [
+        [
+          "governance.html#jargon-audit-trail",
+          0,
+          "Ein Audit Trail hält die für eine spätere Prüfung wicht"
+        ]
+      ]
+    ],
+    [
+      "Geschäftsbegründung",
+      [
+        [
+          "G013",
+          0,
+          "Der Business Case sammelt die Gründe für ein Vorhaben u"
+        ]
+      ]
+    ],
+    [
+      "Pilotprojekt",
+      [
+        [
+          "G061.html",
+          2,
+          "Ein Pilotbetrieb erprobt eine Lösung mit einem begrenzt"
+        ]
+      ]
+    ],
+    [
+      "Pilotphase",
+      [
+        [
+          "G061.html",
+          2,
+          "Ein Pilotbetrieb erprobt eine Lösung mit einem begrenzt"
+        ]
+      ]
+    ],
+    [
+      "Anbieterabhängigkeit",
+      [
+        [
+          "kipraxis.html#jargon-anbieterbindung",
+          0,
+          "Anbieterbindung, auch Vendor Lock-in genannt, entsteht,"
+        ]
+      ]
+    ],
+    [
+      "Logging",
+      [
+        [
+          "G121",
+          0,
+          "Bei der Ereignisprotokollierung hält ein System fest, w"
+        ]
+      ]
+    ],
+    [
+      "Protokollierung",
+      [
+        [
+          "G121",
+          0,
+          "Bei der Ereignisprotokollierung hält ein System fest, w"
+        ],
+        [
+          "N-FJ-48",
+          0,
+          "Protokollierung hält einzelne Ereignisse eines Systems"
+        ],
+        [
+          "T417.html",
+          2,
+          "Ein Meeting-Assistent unterstützt die Vorbereitung, Dur"
+        ]
+      ]
+    ],
+    [
+      "KI-Verzeichnis",
+      [
+        [
+          "T10.html",
+          2,
+          "Ein KI-Inventar hält fest, welche KI-Systeme eine Organ"
+        ],
+        [
+          "L939",
+          2,
+          "Die EU-KI-Verordnung sieht für bestimmte KI-Systeme ein"
+        ]
+      ]
+    ],
+    [
+      "Custom GPTs",
+      [
+        [
+          "T109.html",
+          0,
+          "Custom GPTs waren eigens eingerichtete Varianten von Ch"
+        ]
+      ]
+    ],
+    [
+      "GPTs",
+      [
+        [
+          "T109.html",
+          0,
+          "Custom GPTs waren eigens eingerichtete Varianten von Ch"
+        ],
+        [
+          "T234.html",
+          0,
+          "GPT steht für Generative Pre-trained Transformer"
+        ]
+      ]
+    ],
+    [
+      "Datensee",
+      [
+        [
+          "T120.html",
+          0,
+          "Ein Data Lake speichert große Mengen an Daten in unters"
+        ]
+      ]
+    ],
+    [
+      "Data Minimization",
+      [
+        [
+          "T126.html",
+          0,
+          "Nach der Datenschutz-Grundverordnung dürfen personenbez"
+        ]
+      ]
+    ],
+    [
+      "Produktempfehlungen",
+      [
+        [
+          "T171.html",
+          2,
+          "Ein Empfehlungssystem wählt aus vielen verfügbaren Inha"
+        ]
+      ]
+    ],
+    [
+      "Few-Shot",
+      [
+        [
+          "T205.html",
+          0,
+          "Beim Few-Shot Prompting enthält die Eingabe einige fert"
+        ],
+        [
+          "T204.html",
+          0,
+          "Few-Shot Learning bezeichnet Verfahren, mit denen ein M"
+        ]
+      ]
+    ],
+    [
+      "Frontier-Modell",
+      [
+        [
+          "T214.html",
+          0,
+          "Frontier Models sind sehr leistungsfähige KI-Modelle, d"
+        ]
+      ]
+    ],
+    [
+      "Konfabulation",
+      [
+        [
+          "T255.html",
+          0,
+          "Eine Halluzination liegt vor, wenn ein KI-System falsch"
+        ]
+      ]
+    ],
+    [
+      "Local AI",
+      [
+        [
+          "T399.html",
+          0,
+          "Ein lokales Modell führt seine KI-Berechnungen auf dem"
+        ],
+        [
+          "W182",
+          0,
+          "LocalAI stellt lokal ausgeführte Modelle über eine geme"
+        ]
+      ]
+    ],
+    [
+      "Verstärkendes Lernen",
+      [
+        [
+          "T45.html",
+          0,
+          "Beim bestärkenden Lernen, auf Englisch Reinforcement Le"
+        ]
+      ]
+    ],
+    [
+      "Open-Weights-Modell",
+      [
+        [
+          "T463.html",
+          0,
+          "Open Weights bedeutet, dass die beim Training erlernten"
+        ]
+      ]
+    ],
+    [
+      "Orchestrierung",
+      [
+        [
+          "T467.html",
+          0,
+          "Orchestration, auf Deutsch Orchestrierung, bestimmt, wi"
+        ]
+      ]
+    ],
+    [
+      "Speicherort von Daten",
+      [
+        [
+          "T591.html",
+          0,
+          "Data Residency beschreibt, in welchem Land oder welcher"
+        ]
+      ]
+    ],
+    [
+      "Stimmklon",
+      [
+        [
+          "T599.html",
+          2,
+          "Beim Stimmklonen erfasst ein KI-System anhand von Tonau"
+        ]
+      ]
+    ],
+    [
+      "Konnektoren",
+      [
+        [
+          "T603.html",
+          0,
+          "Ein Konnektor verbindet eine KI-Anwendung mit einem and"
+        ]
+      ]
+    ],
+    [
+      "Prompt Library",
+      [
+        [
+          "T626.html",
+          0,
+          "Eine Promptbibliothek sammelt Eingaben für wiederkehren"
+        ]
+      ]
+    ],
+    [
+      "Kündigungsprognose",
+      [
+        [
+          "T76.html",
+          0,
+          "Churn Prediction schätzt, welche Kunden wahrscheinlich"
+        ]
+      ]
+    ],
+    [
+      "Evals",
+      [
+        [
+          "T181.html",
+          0,
+          "Bei einer Evaluation wird geprüft, wie gut ein KI-Model"
+        ]
+      ]
+    ],
+    [
+      "SpaceXAI",
+      [
+        [
+          "W392",
+          2,
+          "xAI entwickelte den KI-Assistenten Grok"
+        ]
+      ]
+    ],
+    [
+      "Governance",
+      [
+        [
+          "ki-einfuehrung.html#jargon-governance",
+          0,
+          "Governance beschreibt die Regeln und Zuständigkeiten, n"
+        ],
+        [
+          "T27.html",
+          0,
+          "KI-Governance legt fest, wer in einer Organisation Ents"
+        ]
+      ]
+    ],
+    [
+      "Skill",
+      [
+        [
+          "L3810",
+          0,
+          "Ein Skill ist eine Fähigkeit, etwa die Fähigkeit, Fehle"
+        ],
+        [
+          "projektmanagement.html#jargon-agent-skills",
+          0,
+          "Ein Agent Skill ist eine wiederverwendbare Arbeitsanlei"
+        ]
+      ]
+    ],
+    [
+      "Data Leakage",
+      [
+        [
+          "Q13",
+          0,
+          "Ein Datenabfluss liegt vor, wenn Daten den vorgesehenen"
+        ],
+        [
+          "Q09",
+          0,
+          "Data Leakage beim Modelltraining bedeutet, dass beim En"
+        ]
+      ]
+    ],
+    [
+      "Rechnungserkennung",
+      [
+        [
+          "L3507",
+          0,
+          "Bei der Rechnungserkennung liest Software Angaben wie R"
+        ]
+      ]
+    ],
+    [
+      "Invoice Processing",
+      [
+        [
+          "L3507",
+          0.5,
+          "Bei der Rechnungserkennung liest Software Angaben wie R"
+        ]
+      ]
+    ],
+    [
+      "automatische Rechnungsverarbeitung",
+      [
+        [
+          "L3507",
+          0,
+          "Bei der Rechnungserkennung liest Software Angaben wie R"
+        ]
+      ]
+    ],
+    [
+      "XAI",
+      [
+        [
+          "W392",
+          0,
+          "xAI entwickelte den KI-Assistenten Grok"
+        ],
+        [
+          "T179.html",
+          0,
+          "Erklärbare KI, auf Englisch Explainable AI und kurz XAI"
+        ]
+      ]
+    ],
+    [
+      "KI-Governance",
+      [
+        [
+          "T27.html",
+          0,
+          "KI-Governance legt fest, wer in einer Organisation Ent"
+        ],
+        [
+          "ki-einfuehrung.html#jargon-governance",
+          0,
+          "Governance beschreibt die Regeln und Zuständigkeiten, "
+        ]
+      ]
+    ],
+    [
+      "AI Governance",
+      [
+        [
+          "T27.html",
+          0,
+          "KI-Governance legt fest, wer in einer Organisation Ent"
+        ],
+        [
+          "ki-einfuehrung.html#jargon-governance",
+          0,
+          "Governance beschreibt die Regeln und Zuständigkeiten, "
+        ]
+      ]
+    ]
+  ],
+  "visibleMeanings": [
+    "Zero-Shot",
+    "Meta-Prompting",
+    "Scaling",
+    "Skills",
+    "Datenleck",
+    "Governance für KI",
+    "Einbettung",
+    "Protokollierung",
+    "GPTs",
+    "Few-Shot",
+    "Local AI",
+    "Stimmklon",
+    "Governance",
+    "Skill",
+    "Data Leakage",
+    "XAI",
+    "automatische Rechnungsverarbeitung",
+    "KI-Verzeichnis"
   ]
 }
