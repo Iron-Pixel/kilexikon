@@ -350,6 +350,8 @@ function render(scroll=false){
    (area.value==='Top' && !group.value) ||
    (area.value==='Schnellstart' && !topic.value);
  $('#ai-auftakt').hidden = !showIntro || page!==1 || !!letter || !!query.trim();
+ const aiExplanation = $('#ai-erklaerung');
+ if(aiExplanation) aiExplanation.hidden = !['Schnellstart','Top'].includes(area.value);
  bar.hidden=pages<=1;$('#back').disabled=page===1;$('#next').disabled=page===pages;
  $('#pageno').textContent='Seite '+page+' von '+pages;
  $('#total').textContent=(letter?'Anfangsbuchstabe '+letter.toUpperCase()+' · ':'')+(hits.length?(hits.length===1?'1 Ergebnis':hits.length+' Ergebnisse'+(pages>1?' · '+(i+1)+' bis '+Math.min(i+step,hits.length):'')):'Kein Treffer. Versuche ein anderes Wort oder wähle alle Bereiche.');

@@ -33,6 +33,7 @@ export function collection(path:'top-100'|'top-600'){
     .replace('<h1>Begriffe nachschlagen</h1>', '<h1>'+title+'</h1>')
     .replace(/<p id="guide">.*?<\/p>/,'<p id="guide">'+description+'</p>')
     .replace(/<p id="guide">.*?<\/p>/, guide => guide+'<p><a href="/vokabeltest/?stapel='+path+'">'+title.replace(' KI-Begriffe','')+': Vokabeln lernen</a></p>')
-    .replace('<aside hidden id="ai-auftakt"', original => basic ? '<aside id="ai-auftakt"' : original)
+    .replace('<aside hidden id="ai-auftakt"', '<aside id="ai-auftakt"')
+    .replace('<div hidden id="ai-erklaerung"', '<div id="ai-erklaerung"')
     .replace('</noscript></section>', '</noscript>'+register+'</section>');
 }

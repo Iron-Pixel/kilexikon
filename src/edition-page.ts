@@ -16,6 +16,16 @@ export function edition(file:string) {
     s=s.replace(end,'<p class="selection-note"><strong>Zur Auswahl</strong> · '+note+'</p>'+end)
       .replace(/(<h2>Top 10 Tools<\/h2><p>.*?)<\/p>/,'$1 Die Nennung eines Tools ist keine Kaufempfehlung. Funktionen und Preise können sich ändern.</p>');
   }
+  if(file==='suche.txt'){
+    // Beide Auswahlen beginnen mit AI. Erklärung und Beispiel kommen direkt aus dem Eintrag unter K.
+    const ki=readFileSync('src/edition/wort-29-kunstliche-intelligenz.txt','utf8');
+    const lead=ki.match(/<p class="lead">([^<]+)<\/p>/)?.[1];
+    const example=ki.match(/<div class="example"><h2>[^<]+<\/h2><p>([^<]+)<\/p>/)?.[1];
+    if(!lead || !example || !ki.includes('<h1>Künstliche Intelligenz</h1>')) throw Error('AI-Auftakt: KI-Artikel prüfen');
+    const full='<div hidden id="ai-erklaerung"><p style="margin-top:.7em">'+lead+'</p>'
+      +'<p style="margin-top:.7em"><strong>Beispiel</strong><br>'+example+'</p></div>';
+    s=s.replace(/<aside hidden id="ai-auftakt"[^]*?(?=<\/aside>)/, intro=>intro+full);
+  }
   if(file==='auswahl.txt'){
     s=s.replace('</h1>','</h1><p class="selection-note">Die Top 100 und Top 600 sind eine redaktionelle Auswahl zur Orientierung. Sie erheben keinen Anspruch auf Vollständigkeit und sind keine wissenschaftlich ermittelte Rangliste.</p>');
   }
