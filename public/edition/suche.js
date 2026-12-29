@@ -202,6 +202,7 @@ function find(term,area,letter=''){
 }
 let urls=window.LEX_URLS;
 const $=s=>document.querySelector(s), q=$('#q'),area=$('#area'),group=$('#auswahl'),topic=$('#thema100'),bar=$('#pages');
+const top100Order = new Intl.Collator('de', { sensitivity: 'base', ignorePunctuation: true });
 let hits=[],page=1,letter='',query='';
 let expanded=false;
 const more=document.createElement('button');
@@ -235,15 +236,15 @@ function linkFor(n,initial=letter){
  return u
 }
 function updateLetters(top,basic){
- alphabet.hidden=basic;
- if(!top){
+ alphabet.hidden=false;
+ if(!top&&!basic){
   if(alphabet.contains(allLetters))alphabet.innerHTML=originalLetters;
   alphabet.setAttribute('aria-label','Alphabet');
   letter='';return
  }
  const available=new Set(hits.map(({x})=>first(x)));
  if(!available.has(letter))letter='';
- alphabet.setAttribute('aria-label','Top 600 nach Anfangsbuchstaben filtern');
+ alphabet.setAttribute('aria-label',(basic?'Top 100':'Top 600')+' nach Anfangsbuchstaben filtern');
  alphabet.prepend(allLetters);
  for(const el of alphabet.querySelectorAll('a')){
   const c=el===allLetters?'':el.textContent.toLowerCase();
@@ -329,7 +330,10 @@ function render(scroll=false){
      }
    }
  }
- $('#ai-auftakt').hidden=!(page===1&&!letter&&!query.trim()&&((area.value==='Top'&&!group.value)||area.value==='Alle Bereiche'));
+ const showIntro = area.value==='Alle Bereiche' ||
+   (area.value==='Top' && !group.value) ||
+   (area.value==='Schnellstart' && !topic.value);
+ $('#ai-auftakt').hidden = !showIntro || page!==1 || !!letter || !!query.trim();
  bar.hidden=pages<=1;$('#back').disabled=page===1;$('#next').disabled=page===pages;
  $('#pageno').textContent='Seite '+page+' von '+pages;
  $('#total').textContent=(letter?'Anfangsbuchstabe '+letter.toUpperCase()+' · ':'')+(hits.length?(hits.length===1?'1 Ergebnis':hits.length+' Ergebnisse'+(pages>1?' · '+(i+1)+' bis '+Math.min(i+step,hits.length):'')):'Kein Treffer. Versuche ein anderes Wort oder wähle alle Bereiche.');
@@ -397,7 +401,7 @@ function run(scroll=false){
  }
  updateLetters(top,basic);if(inTools)alphabet.hidden=true;
  if(!query.trim()){
-  if(basic) hits.sort((a,b)=>a.x.folge100-b.x.folge100);
+  if(basic) hits.sort((a,b)=>top100Order.compare(a.x.titel,b.x.titel));
   else hits.sort((a,b)=>Number(/^[0-9]/.test(a.x.titel))-Number(/^[0-9]/.test(b.x.titel)) || a.x.titel.localeCompare(b.x.titel,'de') || Number(b.x.top)-Number(a.x.top));
  }
  render(scroll)
