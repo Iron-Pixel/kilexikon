@@ -1,3 +1,4 @@
+import { name, bedeutung, verordnung } from './lesehilfe';
 import { readFileSync } from 'node:fs';
 import { edition } from './edition-page';
 
@@ -20,8 +21,8 @@ export function collection(path:'top-100'|'top-600'){
   const terms=entries.filter(x=>!basic||x.start).sort((a,b)=>basic?top100Order.compare(a.titel,b.titel):
     Number(/^[0-9]/.test(a.titel))-Number(/^[0-9]/.test(b.titel)) || a.titel.localeCompare(b.titel,'de'));
   if(terms.length!==size || new Set(terms.map(x=>urls[x.id])).size!==size) throw Error(path);
-  const list=terms.map(x=>'<li><a href="'+escape(urls[x.id])+'">'+escape(x.titel)+'</a></li>').join('');
-  const register='<details id="top-register"><summary>Alle '+size+' Begriffe als Liste</summary><ul>'+list+'</ul></details>';
+  const list=terms.map(x=>'<li><a href="'+escape(urls[x.id])+'">'+escape(name(x.titel))+'</a>'+(bedeutung(x.titel)?' · '+escape(bedeutung(x.titel)):'')+'</li>').join('');
+  const register='<details id="top-register"><summary>Alle '+size+' Begriffe als Liste</summary><p>Unter A auch '+verordnung+'.</p><ul>'+list+'</ul></details>';
   return edition('suche.txt')
     .replace('<title>Suche im Lexikon','<title>'+title)
     .replace('content="Suche im Lexikon"', 'content="'+description+'"')

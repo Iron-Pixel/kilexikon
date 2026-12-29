@@ -1,3 +1,4 @@
+import { deutsch } from './lesehilfe';
 import { partnerLinks } from './partner';
 import { readFileSync } from 'node:fs';
 import hundred from './hundred.json';
@@ -46,5 +47,5 @@ export function edition(file:string) {
     });
   }
   s=s.replaceAll('/suche/?bereich=Schnellstart"', '/top-100/"').replaceAll('/suche/?bereich=Top"', '/top-600/"');
-  return s.replace('<div class="dm-end" role="contentinfo">', match=>match+partnerLinks).replace('</head>', '<link rel="stylesheet" href="/edition/klassisch.css"><script src="/edition/klassisch.js"></script><link rel="stylesheet" href="/edition/einstieg.css"><script defer src="/edition/merkliste.js"></script></head>').replace('>Werkzeuge</a>', '>Die Top KI-Tools 2026</a><button type="button" data-layout-toggle hidden>Klassische Ansicht 2025</button>').replace('>ISO 42001 Trainer</a>', '>Englisch üben · ISO 42001</a>')
+  return deutsch(s,file).replace('<div class="dm-end" role="contentinfo">', match=>match+partnerLinks).replace('</head>', '<link rel="stylesheet" href="/edition/klassisch.css"><script src="/edition/klassisch.js"></script><link rel="stylesheet" href="/edition/einstieg.css"><script defer src="/edition/merkliste.js"></script></head>').replace('>Werkzeuge</a>', '>Die Top KI-Tools 2026</a><button type="button" data-layout-toggle hidden>Klassische Ansicht 2025</button>').replace('>ISO 42001 Trainer</a>', '>Englisch üben · ISO 42001</a>')
 }

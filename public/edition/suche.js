@@ -92,8 +92,18 @@ const routesByTerm = new Map(Object.entries({
   "XAI": {"W392":0,"T179.html":0}
 }).map(([name, routes]) => [fold(name), routes]));
 const multipleMeanings = new Set(["automatische Rechnungsverarbeitung","KI-Verzeichnis","Zero-Shot","Meta-Prompting","Scaling","Skills","Datenleck","Governance für KI","Einbettung","Protokollierung","GPTs","Few-Shot","Local AI","Stimmklon","Governance","Skill","Data Leakage","XAI"].map(fold));
-const makeList=entries=>entries.map(x=>({...x,n:[x.titel,...x.alias,...(x.suchhilfe||[])].map(fold),explained:(x.erklaert||[]).map(fold),related:(x.suchthemen||[]).map(fold),rel:x.verwandt.map(fold),body:fold(x.text)}));
+function lesedaten(x){
+ const info=window.LESEHILFE;
+ if(!info || !Object.hasOwn(info.deutsch,x.titel))return x;
+ const name=Object.hasOwn(info.titel,x.titel)?info.titel[x.titel]:x.titel;
+ const extra=name!==x.titel?[name]:[];
+ if(x.titel==='EU-KI-Verordnung')extra.push('AI Act (EU-KI-Verordnung)','Artificial Intelligence Act');
+ if(x.titel==='Deep Research')extra.push('Gründliche Recherche','Vertiefte Recherche');
+ return {...x,anzeige:name,kurz:info.deutsch[x.titel],suchhilfe:[...(x.suchhilfe||[]),...extra],text:x.titel==='Deep Research'?info.deep:x.text};
+}
+const makeList=entries=>entries.map(lesedaten).map(x=>({...x,n:[x.titel,...x.alias,...(x.suchhilfe||[])].map(fold),explained:(x.erklaert||[]).map(fold),related:(x.suchthemen||[]).map(fold),rel:x.verwandt.map(fold),body:fold(x.text)}));
 const directory=JSON.parse(document.getElementById('br-data').textContent);
+window.LESEHILFE=directory.lesehilfe;
 const industry=document.getElementById('branche');
 const externalTools=makeList(Object.entries(directory.external).map(([id,[titel,link,text]])=>({
  id,titel,link,text,alias:[],verwandt:[],art:'Werkzeuge'
@@ -290,7 +300,11 @@ function render(scroll=false){
  for(const {x,score} of hits.slice(i,i+step)){let a=document.createElement('a');a.className='entry';a.href=x.link||urls[x.id];
  if(x.link){a.target='_blank';a.rel='noopener noreferrer'}
  const usage=area.value==='Werkzeuge'?directory.tasks[x.id]?.[industry.value]:'';
- for(let [tag,v] of [['small',(x.top?(x.start?'Top 100 · ':'Top 600 · '):'')+(area.value==='Schnellstart'?x.thema100:area.value==='Top'?x.auswahl:(x.link?'Externe Quelle':(x.rubrik||x.art)))+(score===0.5?' · Im Artikel erklärt':score===2||score===3.5?' · Verwandtes Thema':score===4?' · Im Text':'')],['h3',x.titel+(x.link?' ↗':' →')],['p',usage||x.text]]){let el=document.createElement(tag);el.textContent=v;a.append(el)}$('#results').append(a)}
+ for(let [tag,v] of [['small',(x.top?(x.start?'Top 100 · ':'Top 600 · '):'')+(area.value==='Schnellstart'?x.thema100:area.value==='Top'?x.auswahl:(x.link?'Externe Quelle':(x.rubrik||x.art)))+(score===0.5?' · Im Artikel erklärt':score===2||score===3.5?' · Verwandtes Thema':score===4?' · Im Text':'')],['h3',(x.anzeige||x.titel)+(x.link?' ↗':' →')],['p',usage||x.text]]){if(tag==='p' && x.kurz){
+   const de=document.createElement('strong');
+   de.lang='de';de.textContent=x.kurz;a.append(de);
+ }
+ let el=document.createElement(tag);el.textContent=v;a.append(el)}$('#results').append(a)}
  if (direct && page===1 && multipleMeanings.has(fold(searchTerm(query)))) {
    Array.from($('#results').children).forEach((card,index)=>{
      if(hits[index].score===0){
@@ -330,6 +344,8 @@ function render(scroll=false){
      }
    }
  }
+ const alias=$('#act-quer');
+ if(alias) alias.hidden=page!==1 || (!!letter && letter!=='a') || !!query.trim() || !!topic.value || !!group.value || !['Top','Schnellstart'].includes(area.value);
  const showIntro = area.value==='Alle Bereiche' ||
    (area.value==='Top' && !group.value) ||
    (area.value==='Schnellstart' && !topic.value);
