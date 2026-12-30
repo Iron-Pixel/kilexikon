@@ -1,3 +1,4 @@
+import topLesetexte from './top100-lesetexte.json';
 import { deutsch } from './lesehilfe';
 import { partnerLinks } from './partner';
 import { readFileSync } from 'node:fs';
@@ -17,6 +18,11 @@ export function edition(file:string) {
       .replace(/(<h2>Top 10 Tools<\/h2><p>.*?)<\/p>/,'$1 Die Nennung eines Tools ist keine Kaufempfehlung. Funktionen und Preise können sich ändern.</p>');
   }
   if(file==='suche.txt'){
+    const cards=JSON.stringify(topLesetexte).replaceAll('<','\\u003c');
+    s=s.replace('id="br-data">{',()=> 'id="br-data">{"lesetexte":'+cards+',')
+      .replace('Alle 100 Begriffe','Top 100 und Skills')
+      .replace('</head>', '<style>.lesekarte{grid-column:1/-1;min-width:0;margin:0 auto 1.4rem;padding:clamp(1rem,3vw,2rem);width:100%;max-width:51rem;box-sizing:border-box;border:1px solid currentColor;border-radius:14px;overflow-wrap:anywhere}.lesekarte h3{margin:.4em 0;font-size:1.55rem}.lesekarte p,.lesekarte a,.lesekarte summary{font-size:1.08rem;line-height:1.62}.lesekarte .praxis{padding-left:1rem;border-left:4px solid currentColor}.lesekarte summary{cursor:pointer}.lesekarte a{text-decoration:underline;color:inherit}.lesekarte details{margin-top:1rem}#results:has(.lesekarte){display:block}#ai-auftakt .lesekarte{border:none;margin:0 auto;padding:0}</style></head>');
+
     // Beide Auswahlen beginnen mit AI. Erklärung und Beispiel kommen direkt aus dem Eintrag unter K.
     const ki=readFileSync('src/edition/wort-29-kunstliche-intelligenz.txt','utf8');
     const lead=ki.match(/<p class="lead">([^<]+)<\/p>/)?.[1];

@@ -16,13 +16,19 @@ export function collection(path:'top-100'|'top-600'){
   const mode=basic?'Schnellstart':'Top';
   const title='Top '+size+' KI-Begriffe';
   const description=basic
-    ? 'Die wichtigsten KI-Begriffe zum Mitreden und Verstehen. Entdecke 100 Begriffe in zehn Themen, jeweils mit Erklärung, Beispiel und Quelle.'
+    ? 'Die wichtigsten KI-Begriffe zum Mitreden und Verstehen. 100 Begriffe und der Zusatz Skills mit Erklärungen und Beispielen.'
     : '600 KI-Begriffe für Alltag und Beruf, alphabetisch geordnet. Die Auswahl enthält die Top 100 und 500 weitere Begriffe mit Beispielen und Quellen.';
   const terms=entries.filter(x=>!basic||x.start).sort((a,b)=>basic?top100Order.compare(a.titel,b.titel):
     Number(/^[0-9]/.test(a.titel))-Number(/^[0-9]/.test(b.titel)) || a.titel.localeCompare(b.titel,'de'));
   if(terms.length!==size || new Set(terms.map(x=>urls[x.id])).size!==size) throw Error(path);
+  if(basic){
+    const skill=entries.find(x=>urls[x.id]==='/begriff/agent-skills/');
+    if(!skill)throw Error('Ziel für Skills fehlt');
+    terms.push({...skill,titel:'Skills'});
+    terms.sort((a,b)=>top100Order.compare(a.titel,b.titel));
+  }
   const list=terms.map(x=>'<li><a href="'+escape(urls[x.id])+'">'+escape(name(x.titel))+'</a>'+(bedeutung(x.titel)?' · '+escape(bedeutung(x.titel)):'')+'</li>').join('');
-  const register='<details id="top-register"><summary>Alle '+size+' Begriffe als Liste</summary><p>Unter A auch '+verordnung+'.</p><ul>'+list+'</ul></details>';
+  const register='<details id="top-register"><summary>Alle '+size+' Begriffe'+(basic?' und Skills':'')+' als Liste</summary><p>Unter A auch '+verordnung+'.</p><ul>'+list+'</ul></details>';
   return edition('suche.txt')
     .replace('<title>Suche im Lexikon','<title>'+title)
     .replace('content="Suche im Lexikon"', 'content="'+description+'"')

@@ -177,6 +177,24 @@ function suggestion() {
  hint.append('Meintest du „',link,'“?');
  hint.hidden=false;
 }
+function lesekarte(c,topic,heading=true){
+ const box=document.createElement('article');
+ box.className='lesekarte'; box.dataset.begriff=c.id;
+ const add=(tag,content)=>{const el=document.createElement(tag);el.textContent=content;box.append(el);return el};
+ if(topic)add('small',topic);
+ if(heading)add('h3',c.t);
+ add('p',c.d).style.fontWeight='bold';
+ add('p',c.p);
+ const example=add('p',c.b); example.className='praxis';
+ const label=document.createElement('strong');label.textContent='Beispiel';example.prepend(label,document.createElement('br'));
+ add('p',c.m).style.fontWeight='bold';
+ const link=add('a','Im A–Z nachschlagen →');link.href=c.url;
+ const details=add('details','');const summary=document.createElement('summary');summary.textContent='Quellen';details.append(summary);
+ for(const url of c.q){
+   const el=document.createElement('a');el.href=url;el.textContent=new URL(url).hostname;details.append(el,document.createElement('br'));
+ }
+ return box;
+}
 function find(term,area,letter=''){
  term=searchTerm(term);
  const spelling=term.toLowerCase().replace(/ae/g,'ä').replace(/oe/g,'ö').replace(/ue/g,'ü');
@@ -188,7 +206,15 @@ function find(term,area,letter=''){
  if(term.trim()&&!k)return result;
  const tools=area==='Werkzeuge';
  const sector=tools?industry.value:'';
- for(const x of tools?directoryEntries():list){
+ const reading=area==='Schnellstart' && directory.lesetexte;
+ for(let x of tools?directoryEntries():list){
+ if(reading){
+   const c=Object.hasOwn(reading,x.id)?reading[x.id]:null;
+   if(!c)continue;
+   const title=c.t;
+   x={...x,start:true,titel:title,thema100:c.id==='skills'?'Agenten und Werkzeuge':x.thema100,
+     n:[fold(title),...x.n,fold(c.d)],body:fold([c.p,c.b,c.m].join(' ')),reading:c};
+ }
  if(area==='Alle Bereiche' && x.hauptartikel)continue;
  const use=directory.tasks[x.id]?.[sector];
  if(sector&&!use)continue;
@@ -297,7 +323,11 @@ function render(scroll=false){
  const direct=!!query.trim() && leading?.score===0 && area.value==='Alle Bereiche';
  more.hidden=true;
  let foldedCount=0;
- for(const {x,score} of hits.slice(i,i+step)){let a=document.createElement('a');a.className='entry';a.href=x.link||urls[x.id];
+ for(const {x,score} of hits.slice(i,i+step)){if(x.reading){
+   $('#results').append(lesekarte(x.reading,x.reading.id==='skills'?'Zusatz · Skills':x.thema100));
+   continue;
+ }
+ let a=document.createElement('a');a.className='entry';a.href=x.link||urls[x.id];
  if(x.link){a.target='_blank';a.rel='noopener noreferrer'}
  const usage=area.value==='Werkzeuge'?directory.tasks[x.id]?.[industry.value]:'';
  for(let [tag,v] of [['small',(x.top?(x.start?'Top 100 · ':'Top 600 · '):'')+(area.value==='Schnellstart'?x.thema100:area.value==='Top'?x.auswahl:(x.link?'Externe Quelle':(x.rubrik||x.art)))+(score===0.5?' · Im Artikel erklärt':score===2||score===3.5?' · Verwandtes Thema':score===4?' · Im Text':'')],['h3',(x.anzeige||x.titel)+(x.link?' ↗':' →')],['p',usage||x.text]]){if(tag==='p' && x.kurz){
@@ -351,7 +381,20 @@ function render(scroll=false){
    (area.value==='Schnellstart' && !topic.value);
  $('#ai-auftakt').hidden = !showIntro || page!==1 || !!letter || !!query.trim();
  const aiExplanation = $('#ai-erklaerung');
- if(aiExplanation) aiExplanation.hidden = !['Schnellstart','Top'].includes(area.value);
+ const reading=area.value==='Schnellstart' && directory.lesetexte;
+ if(aiExplanation) aiExplanation.hidden = !!reading || !['Schnellstart','Top'].includes(area.value);
+ if(directory.lesetexte){
+   const intro=$('#ai-auftakt');
+   intro.querySelector('.lesekarte')?.remove();
+   if(reading) intro.append(lesekarte(reading.ai,'',false));
+   document.getElementById('act-lesekarte')?.remove();
+   if(reading && alias && !alias.hidden){
+     const act=lesekarte(reading.act,'Auch unter A');
+     act.id='act-lesekarte';alias.hidden=true;
+     const firstCard=$('#results').firstElementChild;
+     if(firstCard?.dataset.begriff==='w31')firstCard.after(act);else $('#results').prepend(act);
+   }
+ }
  bar.hidden=pages<=1;$('#back').disabled=page===1;$('#next').disabled=page===pages;
  $('#pageno').textContent='Seite '+page+' von '+pages;
  $('#total').textContent=(letter?'Anfangsbuchstabe '+letter.toUpperCase()+' · ':'')+(hits.length?(hits.length===1?'1 Ergebnis':hits.length+' Ergebnisse'+(pages>1?' · '+(i+1)+' bis '+Math.min(i+step,hits.length):'')):'Kein Treffer. Versuche ein anderes Wort oder wähle alle Bereiche.');
@@ -410,7 +453,7 @@ function run(scroll=false){
    const teaser=document.createElement('strong');
    teaser.textContent=basic?'Die wichtigsten KI-Begriffe zum Mitreden und Verstehen.':'Für alle, die bei KI genauer Bescheid wissen wollen.';
    const explanation=basic
-     ? 'Diese 100 Begriffe begegnen dir im Beruf, in den Nachrichten und im Alltag immer wieder. In zehn Themen lernst du zum Beispiel, was ein Prompt ist und warum ein Chatbot manchmal Fakten erfindet.'
+     ? 'Hier findest du die Top 100 und zusätzlich Skills unter S, jeweils mit Erklärung, Beispiel und Merksatz. In zehn Themen lernst du zum Beispiel, was ein Prompt ist und warum ein Chatbot manchmal Fakten erfindet.'
      : 'Die Top 600 enthalten die Top 100 und 500 weitere Begriffe, die in der KI-Debatte und in verschiedenen Berufen wichtig sind. Zu jedem Begriff findest du eine Erklärung, ein Praxisbeispiel und eine Quelle zum Weiterlesen.';
    guide.replaceChildren(teaser,document.createElement('br'),explanation+' Die Liste ist eine redaktionelle Auswahl und keine Rangliste.');
  }else{
