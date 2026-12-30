@@ -1296,7 +1296,7 @@
         [
           "T201.html",
           0,
-          "Ein Feedback Loop entsteht, wenn die Ergebnisse eines S"
+          "Eine KI macht einen Vorschlag. Menschen reagieren darauf,"
         ]
       ]
     ],
@@ -1306,7 +1306,7 @@
         [
           "T201.html",
           0,
-          "Ein Feedback Loop entsteht, wenn die Ergebnisse eines S"
+          "Eine KI macht einen Vorschlag. Menschen reagieren darauf,"
         ]
       ]
     ],
@@ -1316,7 +1316,7 @@
         [
           "T55.html",
           0,
-          "Biometrie erfasst körperliche oder verhaltensbezogene M"
+          "Die Biometrie misst etwa Merkmale eines Gesichts, eines"
         ]
       ]
     ],
@@ -1326,7 +1326,7 @@
         [
           "T58.html",
           0,
-          "Als Black Box bezeichnet man ein KI-Modell, wenn sich s"
+          "Bei einer Black Box, wörtlich einer schwarzen Kiste, kennst"
         ]
       ]
     ],
@@ -1336,7 +1336,7 @@
         [
           "T58.html",
           0,
-          "Als Black Box bezeichnet man ein KI-Modell, wenn sich s"
+          "Bei einer Black Box, wörtlich einer schwarzen Kiste, kennst"
         ]
       ]
     ],
@@ -1346,7 +1346,7 @@
         [
           "T58.html",
           0,
-          "Als Black Box bezeichnet man ein KI-Modell, wenn sich s"
+          "Bei einer Black Box, wörtlich einer schwarzen Kiste, kennst"
         ]
       ]
     ],
@@ -1426,7 +1426,7 @@
         [
           "T584.html",
           0,
-          "Zero-Shot Learning: Ein Modell soll Kategorien erkennen"
+          "Beim Zero-Shot Learning soll ein Modell eine Kategorie"
         ]
       ]
     ],
@@ -1436,7 +1436,7 @@
         [
           "T584.html",
           0,
-          "Zero-Shot Learning: Ein Modell soll Kategorien erkennen"
+          "Beim Zero-Shot Learning soll ein Modell eine Kategorie"
         ]
       ]
     ],
@@ -1471,7 +1471,7 @@
         [
           "modelle.html#jargon-metaprompt",
           0,
-          "Ein Metaprompt gibt einem KI-System den Auftrag, eine a"
+          "Eine Anweisung an eine KI heißt auf Englisch Prompt. Mit"
         ]
       ]
     ],
@@ -1481,7 +1481,7 @@
         [
           "T600.html",
           0,
-          "Bei der vorausschauenden Wartung werden Messwerte von M"
+          "Eine Maschine kann schon vor einem Ausfall auffällig"
         ]
       ]
     ],
@@ -1541,7 +1541,7 @@
         [
           "projektmanagement.html#jargon-agent-skills",
           0.5,
-          "Ein Agent Skill ist eine wiederverwendbare Arbeitsanlei"
+          "Stell dir Agent Skills wie beschriftete Projektmappen vor."
         ],
         [
           "L3810",
@@ -1556,7 +1556,7 @@
         [
           "projektmanagement.html#jargon-agent-skills",
           0,
-          "Ein Agent Skill ist eine wiederverwendbare Arbeitsanlei"
+          "Stell dir Agent Skills wie beschriftete Projektmappen vor."
         ],
         [
           "L3810",
@@ -1666,7 +1666,7 @@
         [
           "T513.html",
           0,
-          "Runway ist ein Unternehmen, das generative KI-Modelle u"
+          "Runway entwickelt KI-Modelle und Werkzeuge für die"
         ]
       ]
     ],
@@ -1676,7 +1676,7 @@
         [
           "T513.html",
           0,
-          "Runway ist ein Unternehmen, das generative KI-Modelle u"
+          "Runway entwickelt KI-Modelle und Werkzeuge für die"
         ]
       ]
     ],
@@ -1746,7 +1746,7 @@
         [
           "T171.html",
           0,
-          "Ein Empfehlungssystem wählt aus vielen verfügbaren Inha"
+          "Woher weiß ein Musikdienst, welche Lieder dir gefallen"
         ]
       ]
     ],
@@ -1756,7 +1756,7 @@
         [
           "T171.html",
           0,
-          "Ein Empfehlungssystem wählt aus vielen verfügbaren Inha"
+          "Woher weiß ein Musikdienst, welche Lieder dir gefallen"
         ]
       ]
     ],
@@ -1766,7 +1766,7 @@
         [
           "T167.html",
           0,
-          "Ein Embedding stellt einen Inhalt als Folge von Zahlen"
+          "Ein Embedding, auf Deutsch Einbettung, stellt etwa einen"
         ]
       ]
     ],
@@ -1776,7 +1776,7 @@
         [
           "T167.html",
           0,
-          "Ein Embedding stellt einen Inhalt als Folge von Zahlen"
+          "Ein Embedding, auf Deutsch Einbettung, stellt etwa einen"
         ]
       ]
     ],
@@ -1786,7 +1786,7 @@
         [
           "G063.html",
           0,
-          "Ein Proof of Concept prüft in einem begrenzten Versuch,"
+          "Mit einem Proof of Concept prüfst du im Kleinen, ob sich"
         ]
       ]
     ],
@@ -1796,7 +1796,7 @@
         [
           "G063.html",
           0,
-          "Ein Proof of Concept prüft in einem begrenzten Versuch,"
+          "Mit einem Proof of Concept prüfst du im Kleinen, ob sich"
         ]
       ]
     ],
@@ -1816,7 +1816,7 @@
         [
           "T566.html",
           0,
-          "Ein Voice Agent nimmt gesprochene Eingaben entgegen und"
+          "Mit einem Voice Agent sprichst du etwa übers Telefon oder"
         ]
       ]
     ],
@@ -1826,7 +1826,7 @@
         [
           "T566.html",
           0,
-          "Ein Voice Agent nimmt gesprochene Eingaben entgegen und"
+          "Mit einem Voice Agent sprichst du etwa übers Telefon oder"
         ]
       ]
     ],
@@ -1886,7 +1886,7 @@
         [
           "kipraxis.html#jargon-anbieterbindung",
           0,
-          "Anbieterbindung, auch Vendor Lock-in genannt, entsteht,"
+          "Anbieterbindung heißt auf Englisch Vendor Lock-in. Stell"
         ]
       ]
     ],
@@ -1926,7 +1926,7 @@
         [
           "T10.html",
           2,
-          "Ein KI-Inventar hält fest, welche KI-Systeme eine Organ"
+          "Wie bei der Inventur im Lager hält eine Organisation fest,"
         ],
         [
           "L939",
@@ -1966,7 +1966,7 @@
         [
           "T120.html",
           0,
-          "Ein Data Lake speichert große Mengen an Daten in unters"
+          "In einem Data Lake, wörtlich einem Datensee, lassen sich"
         ]
       ]
     ],
@@ -1976,7 +1976,7 @@
         [
           "T126.html",
           0,
-          "Nach der Datenschutz-Grundverordnung dürfen personenbez"
+          "Die Datenschutz-Grundverordnung (DSGVO) verlangt, dass"
         ]
       ]
     ],
@@ -1986,7 +1986,7 @@
         [
           "T171.html",
           2,
-          "Ein Empfehlungssystem wählt aus vielen verfügbaren Inha"
+          "Woher weiß ein Musikdienst, welche Lieder dir gefallen"
         ]
       ]
     ],
@@ -1996,7 +1996,7 @@
         [
           "T205.html",
           0,
-          "Beim Few-Shot Prompting enthält die Eingabe einige fert"
+          "Manchmal ist es einfacher, ein paar Muster vorzuzeigen, als"
         ],
         [
           "T204.html",
@@ -2011,7 +2011,7 @@
         [
           "T214.html",
           0,
-          "Frontier Models sind sehr leistungsfähige KI-Modelle, d"
+          "Frontier heißt Grenze. Gemeint sind KI-Modelle, die bei"
         ]
       ]
     ],
@@ -2056,7 +2056,7 @@
         [
           "T463.html",
           0,
-          "Open Weights bedeutet, dass die beim Training erlernten"
+          "Beim Training lernt ein Modell Zahlenwerte, die seine"
         ]
       ]
     ],
@@ -2066,7 +2066,7 @@
         [
           "T467.html",
           0,
-          "Orchestration, auf Deutsch Orchestrierung, bestimmt, wi"
+          "Wie bei einem Orchester kommt es darauf an, wer wann"
         ]
       ]
     ],
@@ -2076,7 +2076,7 @@
         [
           "T591.html",
           0,
-          "Data Residency beschreibt, in welchem Land oder welcher"
+          "Data Residency bezeichnet den geografischen Speicherort"
         ]
       ]
     ],
@@ -2096,7 +2096,7 @@
         [
           "T603.html",
           0,
-          "Ein Konnektor verbindet eine KI-Anwendung mit einem and"
+          "Ein Konnektor funktioniert wie ein passender Stecker. Er"
         ]
       ]
     ],
@@ -2106,7 +2106,7 @@
         [
           "T626.html",
           0,
-          "Eine Promptbibliothek sammelt Eingaben für wiederkehren"
+          "Ein Prompt ist eine Eingabe an die KI. Für wiederkehrende"
         ]
       ]
     ],
@@ -2116,7 +2116,7 @@
         [
           "T76.html",
           0,
-          "Churn Prediction schätzt, welche Kunden wahrscheinlich"
+          "Churn Prediction bedeutet, das Risiko einer"
         ]
       ]
     ],
@@ -2126,7 +2126,7 @@
         [
           "T181.html",
           0,
-          "Bei einer Evaluation wird geprüft, wie gut ein KI-Model"
+          "Bei einer Evaluation legst du vorab fest, welche Aufgaben"
         ]
       ]
     ],
@@ -2166,7 +2166,7 @@
         [
           "projektmanagement.html#jargon-agent-skills",
           0,
-          "Ein Agent Skill ist eine wiederverwendbare Arbeitsanlei"
+          "Stell dir Agent Skills wie beschriftete Projektmappen vor."
         ]
       ]
     ],
