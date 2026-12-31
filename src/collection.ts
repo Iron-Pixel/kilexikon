@@ -27,7 +27,7 @@ export function collection(path:'top-100'|'top-600'){
     terms.push({...skill,titel:'Skills'});
     terms.sort((a,b)=>top100Order.compare(a.titel,b.titel));
   }
-  const list=terms.map(x=>'<li><a href="'+escape(urls[x.id])+'">'+escape(name(x.titel))+'</a>'+(bedeutung(x.titel)?' · '+escape(bedeutung(x.titel)):'')+'</li>').join('');
+  const list=terms.map(x=>'<li><a href="'+escape(urls[x.id])+'">'+escape(name(x.titel))+'</a>'+(bedeutung(x.titel,x.id)?' · '+escape(bedeutung(x.titel,x.id)):'')+'</li>').join('');
   const register='<details id="top-register"><summary>Alle '+size+' Begriffe'+(basic?' und Skills':'')+' als Liste</summary><p>Unter A auch '+verordnung+'.</p><ul>'+list+'</ul></details>';
   return edition('suche.txt')
     .replace('<title>Suche im Lexikon','<title>'+title)

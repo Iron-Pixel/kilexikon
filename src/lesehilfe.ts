@@ -5,10 +5,13 @@ const titel: Record<string,string> = info.titel;
 const recht: Record<string,string> = info.act;
 const esc = (t:string) => t.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
 export const name = (t:string) => Object.hasOwn(titel,t) ? titel[t] : t;
-export const bedeutung = (t:string) => Object.hasOwn(kurz,t) ? kurz[t] : '';
+// Gleiche Titel können unterschiedliche Artikel bezeichnen.
+const jeArtikel: Record<string,string> = info.jeArtikel;
+export const bedeutung = (t:string,id?:string) =>
+  id && Object.hasOwn(jeArtikel,id) ? jeArtikel[id] : Object.hasOwn(kurz,t) ? kurz[t] : '';
 export const verordnung = '<a href="/begriff/ki-verordnung/">AI Act (EU-KI-Verordnung)</a>';
 const small = (t:string) => '<p class="de-hilfe" lang="de" style="font-size:1.04rem;line-height:1.45;font-weight:600;margin:0.35em 0 0.7em">'+esc(t)+'</p>';
-const suchdaten=JSON.stringify({deutsch:kurz,titel,deep:info.erklaerung}).replaceAll('<','\\u003c');
+const suchdaten=JSON.stringify({deutsch:kurz,jeArtikel,titel,deep:info.erklaerung}).replaceAll('<','\\u003c');
 
 export function deutsch(s:string,file:string){
   if(file==='suche.txt'){
@@ -54,6 +57,7 @@ export function deutsch(s:string,file:string){
   }
   const cross=word==='EU-KI-Verordnung'
     ? '<p class="de-quer"><a href="/a-z/a/">A · AI Act (EU-KI-Verordnung)</a> · <a href="/a-z/e/">E · EU-KI-Verordnung (AI Act)</a></p>' : '';
-  return s.replace('<p class="lead">',()=>small(bedeutung(word))+'<p class="lead">')
+  const id=s.match(/<article class="paper" id="([^"]+)"/)?.[1];
+  return s.replace('<p class="lead">',()=>small(bedeutung(word,id))+'<p class="lead">')
     .replace('<details class="sources">',()=>cross+'<details class="sources">');
 }

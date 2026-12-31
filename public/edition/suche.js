@@ -99,7 +99,7 @@ function lesedaten(x){
  const extra=name!==x.titel?[name]:[];
  if(x.titel==='EU-KI-Verordnung')extra.push('AI Act (EU-KI-Verordnung)','Artificial Intelligence Act');
  if(x.titel==='Deep Research')extra.push('Gründliche Recherche','Vertiefte Recherche');
- return {...x,anzeige:name,kurz:info.deutsch[x.titel],suchhilfe:[...(x.suchhilfe||[]),...extra],text:x.titel==='Deep Research'?info.deep:x.text};
+ return {...x,anzeige:name,kurz:info.jeArtikel?.[x.id] ?? info.deutsch[x.titel],suchhilfe:[...(x.suchhilfe||[]),...extra],text:x.titel==='Deep Research'?info.deep:x.text};
 }
 const makeList=entries=>entries.map(lesedaten).map(x=>({...x,n:[x.titel,...x.alias,...(x.suchhilfe||[])].map(fold),explained:(x.erklaert||[]).map(fold),related:(x.suchthemen||[]).map(fold),rel:x.verwandt.map(fold),body:fold(x.text)}));
 const directory=JSON.parse(document.getElementById('br-data').textContent);
