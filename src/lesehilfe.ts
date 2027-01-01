@@ -56,7 +56,7 @@ export function deutsch(s:string,file:string){
        .replace('　/　'+word+'</div>','　/　'+name(word)+'</div>');
   }
   const cross=word==='EU-KI-Verordnung'
-    ? '<p class="de-quer"><a href="/a-z/a/">A · AI Act (EU-KI-Verordnung)</a> · <a href="/a-z/e/">E · EU-KI-Verordnung (AI Act)</a></p>' : '';
+    ? '<p class="de-quer"><a href="/a-z/a/">AI Act (EU-KI-Verordnung)</a> · <a href="/a-z/e/">EU-KI-Verordnung (AI Act)</a></p>' : '';
   const id=s.match(/<article class="paper" id="([^"]+)"/)?.[1];
   return s.replace('<p class="lead">',()=>small(bedeutung(word,id))+'<p class="lead">')
     .replace('<details class="sources">',()=>cross+'<details class="sources">');
