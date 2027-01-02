@@ -31,3 +31,25 @@ main.act .act-up{display:inline-block;margin:.6rem 0;padding:.5rem 0}
 main.act .act-sources h2{margin:0}
 @media(max-width:1020px){main.act #act-form{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:740px){main.act .act-grid,main.act #act-form{grid-template-columns:minmax(0,1fr)}main.act #act-form{gap:.65rem}}
+
+main.act .act-hero .act-question{font-size:clamp(1.12rem,2.1vw,1.35rem);line-height:1.4;max-width:62ch}
+main.act .act-hero a:focus-visible{outline-color:#ffdc99}
+main.act :is(.act-group,#act-index,#act-risks,#act-topics-title){scroll-margin-top:7rem}
+main.act .act-card h3 .act-en,main.act .act-risk dt span{font:500 1.05rem/1.45 "Segoe UI",system-ui,sans-serif;color:var(--soft)}
+main.act .act-risk dl,main.act .act-topics ol{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:2rem;margin:0;padding:0}
+main.act .act-risk dl>div,main.act .act-topics li{border-top:1px solid var(--rule)}
+main.act .act-risk dl>div{padding:.9rem 0}
+main.act .act-risk dt{font:700 1.22rem/1.4 Georgia,serif}
+main.act .act-risk dd{margin:.4rem 0 0}
+main.act .act-topics ol{list-style:decimal-leading-zero inside}
+main.act .act-topics li{padding:.55rem 0}
+main.act .act-topics li::marker{font-weight:700;color:var(--gold)}
+main.act .act-topics a{padding:.45rem 0}
+main.act #act-index{margin:1rem 0 2rem;border:1px solid var(--rule);border-radius:12px;background:var(--card)}
+main.act #act-index summary{padding:.9rem 1rem;font-size:1.12rem;font-weight:700;cursor:pointer;background:var(--tint);border-radius:inherit}
+main.act #act-alphabet{margin:1rem;padding:0;list-style:none;columns:3 17rem;column-gap:1.8rem;column-rule:1px solid var(--rule)}
+main.act #act-alphabet li{break-inside:avoid}
+main.act #act-alphabet a{display:block;padding:.46rem .2rem;line-height:1.4}
+main.act .act-group:target h2{color:var(--gold)}
+main.act #act-count a{display:inline-block;margin-left:.65rem;color:var(--gold)}
+@media(max-width:740px){main.act .act-risk dl,main.act .act-topics ol{grid-template-columns:minmax(0,1fr)}main.act #act-alphabet a{padding-block:.65rem}}

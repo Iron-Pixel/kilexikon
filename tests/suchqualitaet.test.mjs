@@ -126,3 +126,60 @@ test('Suchwege – Reihenfolge, sichtbare Bedeutung, Ziel und Beleg',()=>{
   }
   assert.ok(!ctx.run('Artikel 50').some(h=>h.score===0 && h.x.id==='T548.html'));
 });
+
+test('AI Act – Filter, Begriffe, Sprungziele und Beispiele', () => {
+  const page = readFileSync(process.env.LEX_BUILD
+    ? resolve(root,'ai-act-lexikon/index.html') : resolve('src/edition/ai-act-lexikon.txt'),'utf8');
+  const handlers = {};
+  const elements = {};
+  for (const id of ['act-form','act-group','act-q','act-count','act-star','act-omni','act-overview']) {
+    elements[id] = {value:'',checked:false,addEventListener:(type,fn)=>{handlers[id+type]=fn;},
+      append(link){this.link=link;}, contains(){return false;}};
+  }
+  const groups = [], cards = [];
+  for (const [,id,html] of page.matchAll(/<section class="act-group" id="(g\d+)"[^>]*>([\s\S]*?)<\/section>/g)) {
+    const group = {id,querySelector:()=>cards.find(c=>c.closest()===group && !c.hidden)};
+    groups.push(group);
+    for (const [,key,aliases,body] of html.matchAll(/<article class="act-card" id="(begriff-\d+)" data-suche="([^"]*)"[^>]*>([\s\S]*?)<\/article>/g)) {
+      const card = {id:key,dataset:{suche:aliases},textContent:body.replace(/<[^>]*>/g,' '),
+        closest:()=>group,querySelector:()=>body.includes('class="act-example"'),
+        classList:{contains:cls=>cls==='act-card'},scrollIntoView(){this.revealed=true;}};
+      elements[key]=card;
+      cards.push(card);
+    }
+  }
+  assert.equal(groups.length,8);
+  assert.equal(new Set(cards.map(c=>c.id)).size,97);
+  const input = elements['act-q'], star = elements['act-star'], topic = elements['act-group'];
+  elements['act-form'].reset=()=>{input.value=topic.value='';star.checked=false;};
+  const location={hash:''};
+  vm.runInNewContext(asset('ai-act.js'), {location,queueMicrotask,
+    window:{addEventListener:(event,fn)=>{handlers[event]=fn;}},
+    document:{getElementById:id=>elements[id],createElement:()=>({}),
+      querySelectorAll:cls=>cls==='.act-group'?groups:cards}});
+  const filter=handlers['act-forminput'];
+  for (const [query,n,proof] of expected.aiAct) {
+    input.value=query;
+    filter();
+    const card=elements['begriff-'+n];
+    assert.equal(card.hidden,false,query);
+    assert.ok(card.textContent.toLowerCase().includes(proof.toLowerCase()),query);
+    if (['High Risk','Hochrisiko'].includes(query) && cards.filter(c=>!c.hidden).length>1)
+      assert.equal(elements['act-count'].link.href,'#begriff-27');
+  }
+  input.value='';star.checked=true;filter();
+  assert.equal(cards.filter(c=>!c.hidden).length,29);
+  star.checked=false;topic.value='g2';filter();
+  assert.equal(cards.filter(c=>!c.hidden).length,7);
+  location.hash='#begriff-27';handlers.hashchange();
+  assert.equal(elements['begriff-27'].revealed,true);
+  assert.equal(cards.filter(c=>!c.hidden).length,97);
+  assert.equal(elements['act-overview'].hidden,false);
+  if (process.env.LEX_BUILD) {
+    const list=page.split('<ul id="act-alphabet">')[1].split('</ul>')[0];
+    const targets=Array.from(list.matchAll(/href="#(begriff-\d+)"/g),m=>m[1]);
+    assert.deepEqual(targets.sort(),cards.map(c=>c.id).sort());
+    assert.equal((page.match(/class="act-en" lang="en">\(/g)||[]).length,97);
+    assert.equal((page.match(/<a href="#g\d+">/g)||[]).length,8);
+  }
+});

@@ -28,12 +28,31 @@ export function deutsch(s:string,file:string){
     });
   }
   if(file==='ai-act-lexikon.txt'){
-    return s.replace('<h1>AI Act Lexikon</h1>','<h1>AI Act (EU-KI-Verordnung)</h1>')
-      .replace(/(<h3>)([^]*?)(<\/h3>)(\s*<p class="act-en" lang="en">[^]*?<\/p>)/g,(a,start,txt,end,en)=>{
-        const key=txt.replace(/<span.*?<\/span>/g,'').trim();
-        if(!Object.hasOwn(recht,key))return a;
-        return start+txt+end+small(recht[key])+(key==='KI-Servicestelle (RTR)'?'':en);
+    const topics = Array.from(s.matchAll(/<section class="act-group" id="(g\d+)"><h2><span>\d+<\/span> ([^<]+)<\/h2>/g),
+      ([, id, label]) => '<li><a href="#'+id+'">'+label+'</a></li>');
+    const entries: {id:string, label:string}[] = [];
+    // Die vorhandenen Karten sind zugleich die Quelle für das druckunabhängige Register.
+    const cards = s.replace(/(<article class="act-card" id="(begriff-\d+)"[^>]*>\s*<h3>)(<span[^>]*>★<\/span> )?([^<]+)<\/h3>\s*<p class="act-en" lang="en">([^<]+)<\/p>/g,
+      (_, start, id, star, key, english) => {
+        entries.push({id, label:key});
+        const help = Object.hasOwn(recht,key) ? recht[key] : '';
+        const en = id === 'begriff-27' ? 'High-Risk AI System' : english;
+        // Für gleichlautende Wörter dient die deutsche Lesehilfe als Titel.
+        const same = key.toLowerCase()===english.toLowerCase();
+        const title = same && help ? esc(help) :
+          id==='begriff-72' ? 'Büro für Künstliche Intelligenz' :
+          id==='begriff-44' ? 'Verzerrung' : key;
+        const translation = same ? key : en;
+        return start+(star || '')+title+' <span class="act-en" lang="en">('+translation+')</span></h3>'
+          +(help && !same ? small(help) : '');
       });
+    if(topics.length!==8 || entries.length!==97 || new Set(entries.map(e=>e.id)).size!==97)
+      throw new Error('AI Act – Themen und Begriffskarten prüfen');
+    const order = new Intl.Collator('de', {sensitivity:'base',numeric:true});
+    const links = entries.sort((a,b)=>order.compare(a.label,b.label))
+      .map(e=>'<li><a href="#'+e.id+'">'+e.label+'</a></li>');
+    return cards.replace('<ol id="act-topic-list"></ol>', '<ol id="act-topic-list">'+topics.join('')+'</ol>')
+      .replace('<ul id="act-alphabet"></ul>', '<ul id="act-alphabet">'+links.join('')+'</ul>');
   }
   if(s.includes('class="entry br-item"')){
     s=s.replaceAll('href="/begriff/t5-text-to-text-transfer-transformer/"','href="/begriff/agent-skills/"');

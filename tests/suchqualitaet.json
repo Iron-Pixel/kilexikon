@@ -2280,5 +2280,16 @@
     "XAI",
     "automatische Rechnungsverarbeitung",
     "KI-Verzeichnis"
+  ],
+  "aiAct": [
+    ["High Risk", 27, "High-Risk AI System"],
+    ["High-Risk AI System", 27, "Hochrisiko-KI-System"],
+    ["Hohes Risiko", 27, "Artikel 6"],
+    ["Hochrisiko", 27, "Hochrisiko-KI-System"],
+    ["Unannehmbares Risiko", 24, "Verbotene Praktiken"],
+    ["Limited Risk", 38, "Transparenzpflicht"],
+    ["Begrenztes Risiko", 38, "Transparenzpflicht"],
+    ["Minimal or No Risk", 23, "Risikostufen"],
+    ["AI Service Desk", 71, "KI-Servicestelle"]
   ]
 }
