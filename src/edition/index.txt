@@ -79,8 +79,9 @@ blockquote{border-left:3px solid #b68b43;padding-left:.9rem;font:italic 1.14rem/
 .first p{margin:1rem 0 1.3rem}
 .first small,.more small{display:block;color:#444d5d;font-size:.95rem;margin-top:.75rem}
 .routes{display:grid}
-.route{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:1.2rem;text-decoration:none;padding:1.3rem 0}
-.route:first-child{padding-top:0;grid-template-columns:auto 1fr}
+.route{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:1.2rem;text-decoration:none;padding:1.3rem 0}
+.route:first-child{padding-top:0}
+.route strong{display:block;margin-top:.5rem;color:var(--bronze)}
 .route+.route{border-top:1px solid var(--rule)}
 .route svg{width:2.55rem;color:var(--bronze)}
 .route b{font-size:clamp(1.35rem,2.15vw,1.66rem);letter-spacing:-.026em;display:block;margin-bottom:.5rem}
@@ -92,7 +93,7 @@ blockquote{border-left:3px solid #b68b43;padding-left:.9rem;font:italic 1.14rem/
 footer{padding:1.5rem 0 2.5rem;gap:1rem;flex-wrap:wrap}
 @media(max-width:1060px){header nav{width:100%;justify-content:space-between;gap:.5rem}.hero{gap:5%}.more{gap:1.5rem}.route{gap:.7rem}form svg{display:none}.deck{margin-left:0}}
 @media(max-width:890px){.frame{width:min(90%,680px)}.hero,.paths,.more{grid-template-columns:1fr;gap:0}.hero{padding:1.75rem 0 2rem}.deck{margin:3.3rem .8rem 0 0}.first{margin-bottom:2rem}.more{gap:1.65rem}h1{font-size:clamp(3rem,12.4vw,5rem)}.word{font-size:clamp(1.8rem,8vw,2.6rem)}.deck:before{transform:rotate(3deg) translate(.4rem,-.5rem)}.deck:after{transform:rotate(1.5deg) translate(.2rem,-.25rem)}}
-@media(max-width:660px){header{padding:.9rem 0;gap:.8rem}header nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.3rem}header nav a{background:#1b304d;border-radius:5px;text-align:center;padding:.3rem;font-size:.96rem}header nav a:last-child{grid-column:1/-1}.kicker{letter-spacing:.015em;font-size:.96rem}.kicker:before{width:1rem}.intro{font-size:1.06rem}.route,.route:first-child{grid-template-columns:1fr auto}.route svg{display:none}.route:first-child{grid-template-columns:1fr}.sample{font-size:1rem}.meta{letter-spacing:.02em}.pager button{padding:.45rem .8rem}.browse{gap:.5rem 1rem}.first{padding:1.25rem}.cta{width:100%}}
+@media(max-width:660px){header{padding:.9rem 0;gap:.8rem}header nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.3rem}header nav a{background:#1b304d;border-radius:5px;text-align:center;padding:.3rem;font-size:.96rem}header nav a:last-child{grid-column:1/-1}.kicker{letter-spacing:.015em;font-size:.96rem}.kicker:before{width:1rem}.intro{font-size:1.06rem}.route,.route:first-child{grid-template-columns:minmax(0,1fr)}.route svg{display:none}.route:first-child{grid-template-columns:1fr}.sample{font-size:1rem}.meta{letter-spacing:.02em}.pager button{padding:.45rem .8rem}.browse{gap:.5rem 1rem}.first{padding:1.25rem}.cta{width:100%}}
 @media(max-width:480px){form{display:grid;grid-template-columns:1fr}input{width:100%}form svg{display:block}.sheet{padding:1.3rem}.sheet:before{right:7%;height:1.8rem;width:1.12rem}.pager button:last-child{padding-inline:.6rem}:is(#counter,.previous-count){margin-right:17%}.brand{font-size:1.4rem}}
 @media(max-width:370px){.word{font-size:7.7vw}.kicker:before{display:none}.sheet{padding:1.1rem}.pager button:last-child{font-size:.94rem}.intro strong{white-space:normal}}
 @media(forced-colors:active){button,.cta{border:2px solid}}
@@ -235,20 +236,22 @@ html.klassisch .stage .tour-link{color:white}
 <section class="first" id="anfang">
 
 <h2 class="hand">Noch nie eine KI benutzt?</h2>
-<p>Im kostenlosen Kurs für absolute Anfänger stellst du ChatGPT deine erste Frage und prüfst die Antwort. Du brauchst kein Vorwissen. Jeder Schritt wird dir erklärt.</p>
-<a class="cta" href="https://www.caie.at/kurs/" target="_blank" rel="noopener noreferrer">KI sicher im Alltag nutzen ↗</a>
+<p>Du hast schon viel über künstliche Intelligenz gehört, weißt aber nicht, wo du anfangen sollst?</p>
+<p>In meinem kostenlosen Anfängerkurs zeige ich dir Schritt für Schritt, wie du ChatGPT benutzt, die richtigen Fragen stellst und die Antworten überprüfst.</p>
+<p>Du brauchst keinerlei Vorkenntnisse.</p>
+<a class="cta" href="https://www.caie.at/kurs/" target="_blank" rel="noopener noreferrer">Kostenlos mit KI starten ↗</a>
 <small>Der Kurs öffnet sich auf caie.at in einem neuen Tab.</small>
 </section>
 <nav class="routes" aria-label="Weitere Wege durch das Lexikon">
 <a class="route" href="/suche/?bereich=Schnellstart">
 <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round" aria-hidden="true"><path d="M3 9Q14 5 24 12Q34 5 45 9V39Q34 35 24 42Q14 35 3 39ZM24 12V42"/><path d="M31 9V24L35 20L39 23V8" fill="#ecd39d"/></svg>
-<span><b>100 KI-Begriffe zum Mitreden</b>Vom Prompt bis zum KI-Agenten. Finde die Wörter, die dir im Alltag und im Beruf begegnen.<strong style="display:block;margin-top:.5rem;color:var(--bronze)">Jetzt entdecken <span aria-hidden="true">→</span></strong></span></a>
+<span><b>Die Top 100 KI-Wörter</b>Was solltest du über KI wissen, um morgen in der Kaffeepause mitreden zu können? Hier findest du die wichtigsten Wörter – auf gut Deutsch erklärt.<strong>Jetzt mitreden <span aria-hidden="true">→</span></strong></span></a>
 <a class="route" href="/fachjargon/">
 <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round" aria-hidden="true"><path d="M16 15V8H32V15M4 15H44V41H4ZM4 24L24 29L44 24"/><rect x="20" y="24" width="8" height="9" fill="#ecd39d"/></svg>
-<span><b>Was heißt das in meinem Beruf?</b>Vom Verkauf bis zur Pflege findest du Beispiele aus 36 Arbeitsbereichen.</span><i aria-hidden="true">→</i></a>
-<a class="route" href="/kurs/">
+<span><b>Was musst du über KI in deinem Job wissen?</b>Wie wird KI in deinem Beruf bereits eingesetzt? Welche Fachwörter solltest du kennen und welche Tools können dir die Arbeit erleichtern?<br>Vom Verkauf bis zur Pflege findest du Beispiele aus 36 Arbeitsbereichen. Für jeden Bereich haben wir zehn KI-Tools ausgewählt.<strong>Meinen Arbeitsbereich finden <span aria-hidden="true">→</span></strong></span></a>
+<a class="route" href="https://www.caie.at/de/kurse/angst-vor-jobverlust-ki" target="_blank" rel="noopener noreferrer">
 <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round" aria-hidden="true"><path d="M7 9L35 4L41 35L13 40Z" fill="#ecd39d"/><rect x="5" y="12" width="31" height="31" rx="4" fill="#fcf9f1"/><path d="M12 27L18 33L30 21" stroke-width="3.5"/></svg>
-<span><b>KI-Kurs</b>Starte mit dem Anfängerkurs oder lies den Ratgeber „Angst vor KI“.</span><i aria-hidden="true">→</i></a>
+<span><b>Wird KI meinen Job verändern?</b>Welche deiner Aufgaben könnte KI übernehmen? Welche Fähigkeiten werden für dich in Zukunft wichtiger? Mein kostenloser Ratgeber hilft dir, deine berufliche Situation besser einzuschätzen.<strong>Zum Ratgeber <span aria-hidden="true">↗</span></strong></span></a>
 </nav>
 </div>
 <details class="register"><summary>Alle Anfangsbuchstaben</summary><div><a href="/a-z/a/">A</a><a href="/a-z/b/">B</a><a href="/a-z/c/">C</a><a href="/a-z/d/">D</a><a href="/a-z/e/">E</a><a href="/a-z/f/">F</a><a href="/a-z/g/">G</a><a href="/a-z/h/">H</a><a href="/a-z/i/">I</a><a href="/a-z/j/">J</a><a href="/a-z/k/">K</a><a href="/a-z/l/">L</a><a href="/a-z/m/">M</a><a href="/a-z/n/">N</a><a href="/a-z/o/">O</a><a href="/a-z/p/">P</a><a href="/a-z/q/">Q</a><a href="/a-z/r/">R</a><a href="/a-z/s/">S</a><a href="/a-z/t/">T</a><a href="/a-z/u/">U</a><a href="/a-z/v/">V</a><a href="/a-z/w/">W</a><a href="/a-z/x/">X</a><a href="/a-z/y/">Y</a><a href="/a-z/z/">Z</a><a href="/a-z/0/">0–9</a></div></details>

@@ -443,18 +443,29 @@ function run(scroll=false){
  if(top&&group.value)hits=hits.filter(({x})=>x.auswahl===group.value);
  document.querySelectorAll('.navlinks a').forEach(a=>{if(top?a.hasAttribute('data-top'):basic?a.hasAttribute('data-start'):a.getAttribute('href')==='/suche/')a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
  const tools=area.value==='Werkzeuge';
- const title=selected?'Tools · '+selected[0]:tools?'Die Top KI-Tools 2026':basic?'Top 100 KI-Begriffe':top?'Top 600 KI-Begriffe':'Begriffe nachschlagen';
+ const title=selected?'Tools · '+selected[0]:tools?'Die Top KI-Tools 2026':basic?'Die Top 100 KI-Wörter':top?'Top 600 KI-Begriffe':'Begriffe nachschlagen';
  $('h1').textContent=title; document.title=title+' · KI-Lexikon';
  const guide=$('#guide');
  const selection=$('#selection');
  selection.hidden=tools;
- selection.textContent=basic||top?'Wie wurden die Begriffe ausgewählt?':'Was bedeuten Top 100 und Top 600?';
- if(basic||top){
+ selection.textContent=basic?'Wie wurden die Wörter ausgewählt?':top?'Wie wurden die Begriffe ausgewählt?':'Was bedeuten Top 100 und Top 600?';
+ if(basic){
+   const lines = [
+     "Endlich mitreden, wenn andere Fachchinesisch sprechen.",
+     "Wer sich zum ersten Mal mit KI beschäftigt, weiß oft noch gar nicht, wonach er suchen soll. Deshalb habe ich hier die Wörter zusammengestellt, die dir in Gesprächen, in den Nachrichten und im Berufsalltag immer wieder begegnen.",
+     "Zu jedem Begriff findest du eine verständliche Erklärung, ein Beispiel und einen Merksatz. So kannst du beim nächsten Gespräch leichter folgen, gezielt nachfragen und selbst mitreden.",
+     "Die Top 100 sind meine persönliche redaktionelle Auswahl und keine wissenschaftlich ermittelte Rangliste. Zusätzlich findest du unter S den Begriff Skills."
+   ];
+   guide.replaceChildren(...lines.map((text,i)=>{
+     const line=document.createElement(['strong','span','span','em'][i]);
+     line.style.cssText='display:block;max-width:76ch;margin-bottom:.5em';
+     line.textContent=text;
+     return line;
+   }));
+ }else if(top){
    const teaser=document.createElement('strong');
-   teaser.textContent=basic?'Die wichtigsten KI-Begriffe zum Mitreden und Verstehen.':'Für alle, die bei KI genauer Bescheid wissen wollen.';
-   const explanation=basic
-     ? 'Hier findest du die Top 100 und zusätzlich Skills unter S, jeweils mit Erklärung, Beispiel und Merksatz. In zehn Themen lernst du zum Beispiel, was ein Prompt ist und warum ein Chatbot manchmal Fakten erfindet.'
-     : 'Die Top 600 enthalten die Top 100 und 500 weitere Begriffe, die in der KI-Debatte und in verschiedenen Berufen wichtig sind. Zu jedem Begriff findest du eine Erklärung, ein Praxisbeispiel und eine Quelle zum Weiterlesen.';
+   teaser.textContent='Für alle, die bei KI genauer Bescheid wissen wollen.';
+   const explanation='Die Top 600 enthalten die Top 100 und 500 weitere Begriffe, die in der KI-Debatte und in verschiedenen Berufen wichtig sind. Zu jedem Begriff findest du eine Erklärung, ein Praxisbeispiel und eine Quelle zum Weiterlesen.';
    guide.replaceChildren(teaser,document.createElement('br'),explanation+' Die Liste ist eine redaktionelle Auswahl und keine Rangliste.');
  }else{
    guide.textContent=selected?'Zehn ausgewählte Werkzeuge für diesen Bereich. Links mit ↗ öffnen eine externe Seite.':tools?'Hier findest du Tools, Anbieter und Technik für unterschiedliche Aufgaben.':'Gib ein Wort ein oder wähle einen Anfangsbuchstaben.';

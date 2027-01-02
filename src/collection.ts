@@ -14,9 +14,10 @@ export function collection(path:'top-100'|'top-600'){
   const basic=path==='top-100';
   const size=basic?100:600;
   const mode=basic?'Schnellstart':'Top';
-  const title='Top '+size+' KI-Begriffe';
+  const title=basic?'Die Top 100 KI-Wörter':'Top 600 KI-Begriffe';
+  const intro='<strong style="display:block;max-width:76ch;margin-bottom:.5em">Endlich mitreden, wenn andere Fachchinesisch sprechen.</strong><span style="display:block;max-width:76ch;margin-bottom:.5em">Wer sich zum ersten Mal mit KI beschäftigt, weiß oft noch gar nicht, wonach er suchen soll. Deshalb habe ich hier die Wörter zusammengestellt, die dir in Gesprächen, in den Nachrichten und im Berufsalltag immer wieder begegnen.</span><span style="display:block;max-width:76ch;margin-bottom:.5em">Zu jedem Begriff findest du eine verständliche Erklärung, ein Beispiel und einen Merksatz. So kannst du beim nächsten Gespräch leichter folgen, gezielt nachfragen und selbst mitreden.</span><em style="display:block;max-width:76ch;margin-bottom:.5em">Die Top 100 sind meine persönliche redaktionelle Auswahl und keine wissenschaftlich ermittelte Rangliste. Zusätzlich findest du unter S den Begriff Skills.</em>';
   const description=basic
-    ? 'Die wichtigsten KI-Begriffe zum Mitreden und Verstehen. 100 Begriffe und der Zusatz Skills mit Erklärungen und Beispielen.'
+    ? 'Endlich mitreden, wenn andere Fachchinesisch sprechen. Die Top 100 KI-Wörter mit Erklärungen, Beispielen und Merksätzen. Zusätzlich unter S gibt es Skills.'
     : '600 KI-Begriffe für Alltag und Beruf, alphabetisch geordnet. Die Auswahl enthält die Top 100 und 500 weitere Begriffe mit Beispielen und Quellen.';
   const terms=entries.filter(x=>!basic||x.start).sort((a,b)=>basic?top100Order.compare(a.titel,b.titel):
     Number(/^[0-9]/.test(a.titel))-Number(/^[0-9]/.test(b.titel)) || a.titel.localeCompare(b.titel,'de'));
@@ -37,8 +38,9 @@ export function collection(path:'top-100'|'top-600'){
     .replace('class="searchpage"', 'class="searchpage" data-collection="'+mode+'"')
     .replace('<option value="'+mode+'"','<option selected value="'+mode+'"')
     .replace('<h1>Begriffe nachschlagen</h1>', '<h1>'+title+'</h1>')
-    .replace(/<p id="guide">.*?<\/p>/,'<p id="guide">'+description+'</p>')
-    .replace(/<p id="guide">.*?<\/p>/, guide => guide+'<p><a href="/vokabeltest/?stapel='+path+'">'+title.replace(' KI-Begriffe','')+': Vokabeln lernen</a></p>')
+    .replace(/<p id="guide">.*?<\/p>/,'<p id="guide">'+(basic?intro:description)+'</p>')
+    .replace(/<p id="guide">.*?<\/p>/, guide => guide+'<p><a href="/vokabeltest/?stapel='+path+'">'+(basic?'Top 100 – Vokabeln lernen':'Top 600: Vokabeln lernen')+'</a></p>')
+    .replace('Was bedeuten Top 100 und Top 600?', basic?'Wie wurden die Wörter ausgewählt?':'Was bedeuten Top 100 und Top 600?')
     .replace('<aside hidden id="ai-auftakt"', '<aside id="ai-auftakt"')
     .replace('<div hidden id="ai-erklaerung"', '<div id="ai-erklaerung"')
     .replace('</noscript></section>', '</noscript>'+register+'</section>');
