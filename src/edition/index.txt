@@ -236,8 +236,8 @@ html.klassisch .stage .tour-link{color:white}
 <section class="first" id="anfang">
 
 <h2 class="hand">Noch nie eine KI benutzt?</h2>
-<p>Du hast schon viel über künstliche Intelligenz gehört, weißt aber nicht, wo du anfangen sollst?</p>
 <p>In meinem kostenlosen Anfängerkurs zeige ich dir Schritt für Schritt, wie du ChatGPT benutzt, die richtigen Fragen stellst und die Antworten überprüfst.</p>
+<p>Du hast schon viel über künstliche Intelligenz gehört, weißt aber nicht, wo du anfangen sollst?</p>
 <p>Du brauchst keinerlei Vorkenntnisse.</p>
 <a class="cta" href="https://www.caie.at/kurs/" target="_blank" rel="noopener noreferrer">Kostenlos mit KI starten ↗</a>
 <small>Der Kurs öffnet sich auf caie.at in einem neuen Tab.</small>
@@ -251,7 +251,7 @@ html.klassisch .stage .tour-link{color:white}
 <span><b>36 Arbeitsbereiche – KI in deinem Job</b><span style="display:block;font-weight:700;margin-bottom:.35rem">Was musst du über KI in deinem Job wissen?</span>Wie wird KI in deinem Beruf bereits eingesetzt? Welche Fachwörter solltest du kennen und welche Tools können dir die Arbeit erleichtern?<br>Vom Verkauf bis zur Pflege findest du Beispiele aus 36 Arbeitsbereichen. Für jeden Bereich haben wir zehn KI-Tools ausgewählt.<strong>Meinen Arbeitsbereich finden <span aria-hidden="true">→</span></strong></span></a>
 <a class="route" href="https://www.caie.at/de/kurse/angst-vor-jobverlust-ki" target="_blank" rel="noopener noreferrer">
 <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round" aria-hidden="true"><path d="M7 9L35 4L41 35L13 40Z" fill="#ecd39d"/><rect x="5" y="12" width="31" height="31" rx="4" fill="#fcf9f1"/><path d="M12 27L18 33L30 21" stroke-width="3.5"/></svg>
-<span><b>Wird KI meinen Job verändern?</b>Welche deiner Aufgaben könnte KI übernehmen? Welche Fähigkeiten werden für dich in Zukunft wichtiger? Mein kostenloser Ratgeber hilft dir, deine berufliche Situation besser einzuschätzen.<strong>Zum Ratgeber <span aria-hidden="true">↗</span></strong></span></a>
+<span><b>Wird KI meinen Job verändern?</b>Mein kostenloser Ratgeber hilft dir, deine berufliche Situation besser einzuschätzen. Welche deiner Aufgaben könnte KI übernehmen? Welche Fähigkeiten werden für dich in Zukunft wichtiger?<strong>Zum Ratgeber <span aria-hidden="true">↗</span></strong></span></a>
 </nav>
 </div>
 <details class="register"><summary>Alle Anfangsbuchstaben</summary><div><a href="/a-z/a/">A</a><a href="/a-z/b/">B</a><a href="/a-z/c/">C</a><a href="/a-z/d/">D</a><a href="/a-z/e/">E</a><a href="/a-z/f/">F</a><a href="/a-z/g/">G</a><a href="/a-z/h/">H</a><a href="/a-z/i/">I</a><a href="/a-z/j/">J</a><a href="/a-z/k/">K</a><a href="/a-z/l/">L</a><a href="/a-z/m/">M</a><a href="/a-z/n/">N</a><a href="/a-z/o/">O</a><a href="/a-z/p/">P</a><a href="/a-z/q/">Q</a><a href="/a-z/r/">R</a><a href="/a-z/s/">S</a><a href="/a-z/t/">T</a><a href="/a-z/u/">U</a><a href="/a-z/v/">V</a><a href="/a-z/w/">W</a><a href="/a-z/x/">X</a><a href="/a-z/y/">Y</a><a href="/a-z/z/">Z</a><a href="/a-z/0/">0–9</a></div></details>
